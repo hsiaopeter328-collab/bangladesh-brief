@@ -39,7 +39,7 @@ html,body{margin:0;background:#0c0710;}
   --grad-hero: linear-gradient(135deg, var(--ink-2) 0%, #000 32%, var(--maroon) 58%, var(--red2) 78%, var(--orange) 92%, var(--amber) 100%);
   background: var(--bg); color: var(--text);
   font-family: var(--font-anthropic-sans), "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-  line-height: 1.75; overflow: hidden;
+  line-height: 1.75; overflow-x: clip;
 }
 .bx .wrap { width: min(1240px, 92%); margin: 0 auto; }
 .bx h1, .bx h2, .bx h3 { margin: 0; font-weight: 800; text-wrap: balance; }
@@ -57,6 +57,15 @@ html,body{margin:0;background:#0c0710;}
 .bx .links { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
 .bx .links a { color: var(--mute); text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
 .bx .links a:hover, .bx .links a:focus-visible { background: rgba(255,255,255,.08); color: #fff; }
+.bx section { scroll-margin-top: 64px; }
+@media (max-width: 720px) {
+  .bx .nav-in { flex-direction: column; align-items: stretch; gap: 4px; padding: 8px 0; }
+  .bx .brand { font-size: 11px; }
+  .bx .links { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; margin: 0 -4px; }
+  .bx .links::-webkit-scrollbar { display: none; }
+  .bx .links a { flex: none; padding: 5px 10px; }
+  .bx section { scroll-margin-top: 92px; }
+}
 
 /* hero */
 .bx .hero { position: relative; background: var(--grad-hero); padding: clamp(56px, 9vw, 96px) 0 clamp(64px, 10vw, 112px); overflow: hidden; }
