@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>孟加拉經濟與博弈市場簡報</title>
+<script>
+window.__DATA__ = {"econ_kpi": [{"key": "gdp_fy26", "label": "實質 GDP 成長", "value": 3.4, "unit": "%", "period": "FY2025/26", "source": "World Bank, Bangladesh Development Update (Oct 2026)"}, {"key": "inflation", "label": "通膨率", "value": 8.5, "unit": "%", "period": "2026 預估", "source": "World Bank, Bangladesh Development Update (Apr 2026)"}, {"key": "population", "label": "總人口", "value": 177.8, "unit": "百萬人", "period": "2026 推估", "source": "UN World Population Prospects 2024"}, {"key": "median_age", "label": "人口年齡中位數", "value": 26.3, "unit": "歲", "period": "2026 推估", "source": "UN World Population Prospects 2024"}, {"key": "remittances", "label": "海外匯款", "value": 35.59, "unit": "十億美元", "period": "FY2025/26", "source": "Bangladesh Bank（年增 17.34%）"}, {"key": "exports", "label": "商品出口總額", "value": 48.0, "unit": "十億美元", "period": "FY2025/26", "source": "Export Promotion Bureau（年減 0.58%）"}, {"key": "npl", "label": "銀行不良貸款率", "value": 33.2, "unit": "%", "period": "2026-06", "source": "World Bank（2024 年底為 20.2%）"}, {"key": "gni_pc", "label": "人均 GNI", "value": 2684, "unit": "美元", "period": "2024 三年期審查", "source": "UN CDP LDC 評估"}, {"key": "reserves", "label": "外匯存底（BPM6）", "value": 32.93, "unit": "十億美元", "period": "2026-06", "source": "MCCI / Bangladesh Bank"}, {"key": "labour_force", "label": "就業人口", "value": 71, "unit": "百萬人", "period": "2022", "source": "BBS Labour Force Survey 2022"}, {"key": "unemployment", "label": "官方失業率", "value": 3.6, "unit": "%", "period": "2022", "source": "BBS Labour Force Survey 2022"}, {"key": "informal", "label": "非正式部門就業比重", "value": 85, "unit": "%", "period": "LFS 歷次調查", "source": "BBS Labour Force Survey"}, {"key": "online_outflow", "label": "線上博弈資金外流（官員估計）", "value": 500, "unit": "億塔卡", "period": "2025–26", "source": "孟加拉央行官員估計約 Tk5,000 crore（約 4.25 億美元），無官方統計"}, {"key": "mfs_users", "label": "行動支付用戶", "value": 130, "unit": "百萬人以上", "period": "2025–26", "source": "Bangladesh Bank 相關報導"}], "gdp_growth": [{"fy": "FY23", "growth": 5.8, "type": "實際"}, {"fy": "FY24", "growth": 4.2, "type": "實際"}, {"fy": "FY25", "growth": 3.5, "type": "實際"}, {"fy": "FY26", "growth": 3.4, "type": "估計"}, {"fy": "FY27", "growth": 3.4, "type": "預測"}], "exports_mix": [{"category": "成衣（RMG）", "usd_bn": 38.7}, {"category": "其他商品", "usd_bn": 9.3}], "age_structure": [{"group": "0–14 歲", "pct": 27.3}, {"group": "15–64 歲", "pct": 65.9}, {"group": "65 歲以上", "pct": 6.8}], "employment": [{"sector": "農業", "emp_pct": 45.33, "gdp_pct": 11.7}, {"sector": "工業", "emp_pct": 17.02, "gdp_pct": 35.3}, {"sector": "服務業", "emp_pct": 37.65, "gdp_pct": null}], "gambling_platforms": [{"platform": "1xbet", "tk_yi": 26.0}, {"platform": "Bet365", "tk_yi": 24.5}, {"platform": "Mostbet", "tk_yi": 23.0}, {"platform": "BetWinner", "tk_yi": 14.0}, {"platform": "Betbuzz", "tk_yi": 13.3}], "law_timeline": [{"date": "1867", "event": "Public Gambling Act 施行（殖民時期法律，主要規範實體賭場）"}, {"date": "1972", "event": "憲法第 18(2) 條：國家應採取有效措施防止賭博"}, {"date": "2019-09", "event": "達卡體育俱樂部地下賭場大掃蕩；觀光部提「外國人專屬賭場」，BNP 公開反對"}, {"date": "2025", "event": "Cyber Security Ordinance 2025 納入線上博弈罰則"}, {"date": "2026-02-17", "event": "BNP 勝選，Tarique Rahman 就任總理"}, {"date": "2026-06-30", "event": "國會一致通過 Gambling Prevention Act 2026"}, {"date": "2026-07-01", "event": "新法生效（2026 年第 98 號法），1867 年舊法廢止"}, {"date": "2026-10-29", "event": "聯合國大會通過 LDC 畢業延後至 2029-11-24"}], "law_points": [{"item": "線上投注／組頭", "detail": "最高 7 年徒刑、5,000 萬塔卡（Tk5 crore）罰金，或併罰"}, {"item": "涵蓋範圍", "detail": "housy、賓果、彩券、骰子、撲克、紙牌、運彩、虛擬賭場、加密貨幣博弈、VPN 博弈"}, {"item": "金流", "detail": "經銀行、行動支付、hundi、加密貨幣移轉博弈所得，列為洗錢防制法前置犯罪"}, {"item": "法人責任", "detail": "有，公司可被追究刑責"}, {"item": "執法權限", "detail": "可封鎖網站與 App、凍結銀行及行動支付帳戶"}, {"item": "廣告推廣", "detail": "據當地律師整理已納入規範（待查證條文）"}, {"item": "彩券豁免", "detail": "報導未說明政府／公益彩券是否豁免（待查證）"}], "entry_paths": [{"path": "針對孟加拉居民的線上 B2C", "level": "不可行", "note": "明確刑事犯罪，經營、代理、金流、推廣皆可被追究"}, {"path": "在孟加拉投放博弈廣告／網紅合作", "level": "不可行", "note": "推廣行為列入規範，風險高"}, {"path": "外國人專屬實體賭場", "level": "極低", "note": "需修法；執政 BNP 2019 年即反對，2026 年一致通過禁賭法"}, {"path": "B2B 技術或支付服務", "level": "需法律盡調", "note": "法人責任與洗錢前置犯罪條款涵蓋廣"}, {"path": "技巧型遊戲／電競／非金錢獎勵", "level": "待確認", "note": "新法涵蓋「類似遊戲」，邊界不明，可列研究方向"}]};
+(function(){
+  const draws = {}, calcs = {};
+  window.d3 = {
+    format: () => v => Number(v).toLocaleString('en-US', { maximumFractionDigits: 2 }),
+    max: (a, f) => Math.max.apply(null, a.map(f))
+  };
+  window.dash = {
+    colors: ['#FEC13E', '#7ED4CE', '#F26E1B', '#6356D5'],
+    data(id) {
+      if (calcs[id]) { const c = calcs[id]; return { status: 'ok', data: c.fn.apply(null, c.inputs.map(i => window.__DATA__[i])) }; }
+      return window.__DATA__[id] ? { status: 'ok', data: window.__DATA__[id] } : { status: 'missing', data: [] };
+    },
+    draw(name, fn) { draws[name] = fn; },
+    calc(id, o) { calcs[id] = o; },
+    onData(fn) { fn(); }
+  };
+  window.__runDraws__ = () => document.querySelectorAll('[data-draw]').forEach(el => { const f = draws[el.dataset.draw]; if (f) f(el); });
+})();
+</script>
+</head>
+<body>
+<style>
+html{--font-anthropic-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;}
+html,body{margin:0;background:#0c0710;}
+.bx {
+  --bg: #0c0710; --panel: #170a1d; --panel-2: #1f0e27;
+  --ink-2: #341340; --maroon: #820007; --red: #CC1700; --red2: #DE1900;
+  --orange: #F26E1B; --amber: #F39D2D; --gold: #FEC13E; --mint: #7ED4CE; --violet: #6356D5;
+  --text: #ffffff; --soft: #f2f2f2; --mute: #c9b8ce; --dim: #8d7b93; --hair: rgba(255,255,255,.12);
+  --grad: linear-gradient(90deg, var(--gold), var(--orange) 55%, var(--red));
+  --grad-hero: linear-gradient(135deg, var(--ink-2) 0%, #000 32%, var(--maroon) 58%, var(--red2) 78%, var(--orange) 92%, var(--amber) 100%);
+  background: var(--bg); color: var(--text);
+  font-family: var(--font-anthropic-sans), "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  line-height: 1.75; overflow: hidden;
+}
+.bx .wrap { width: min(1240px, 92%); margin: 0 auto; }
+.bx h1, .bx h2, .bx h3 { margin: 0; font-weight: 800; text-wrap: balance; }
+.bx .eyebrow { font-weight: 700; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 16px; display: flex; align-items: center; gap: 10px; }
+.bx .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--grad); display: inline-block; }
+.bx .hl { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.bx .kicker { color: var(--mute); margin: 10px 0 0; font-size: clamp(13.5px, 1.1vw, 16px); }
+.bx .dim { color: var(--dim); font-size: 12px; }
+
+/* nav */
+.bx .nav { position: sticky; top: 0; z-index: 20; background: rgba(9,5,12,.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--hair); }
+.bx .nav .gl { height: 3px; background: var(--grad); }
+.bx .nav-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; }
+.bx .brand { font-weight: 800; letter-spacing: .08em; font-size: 13px; color: var(--soft); white-space: nowrap; }
+.bx .links { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.bx .links a { color: var(--mute); text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+.bx .links a:hover, .bx .links a:focus-visible { background: rgba(255,255,255,.08); color: #fff; }
+
+/* hero */
+.bx .hero { position: relative; background: var(--grad-hero); padding: clamp(56px, 9vw, 96px) 0 clamp(64px, 10vw, 112px); overflow: hidden; }
+.bx .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(1100px 460px at 105% -10%, rgba(254,193,62,.35), transparent 60%); }
+.bx .arcs { position: absolute; right: -8%; top: 4%; width: 70%; max-width: 780px; opacity: .85; pointer-events: none; }
+.bx .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+@media (max-width: 880px) { .bx .hero-grid { grid-template-columns: 1fr; } }
+.bx .hero h1 { font-size: clamp(30px, 4.4vw, 52px); line-height: 1.25; }
+.bx .lede { color: var(--soft); font-size: clamp(15px, 1.3vw, 18px); margin: 22px 0 0; }
+.bx .lede b { color: var(--gold); font-variant-numeric: tabular-nums; }
+.bx .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.bx .facts span { font-size: 12px; font-weight: 700; letter-spacing: .04em; color: #fff; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); padding: 7px 14px; border-radius: 999px; }
+.bx .facts b { font-variant-numeric: tabular-nums; }
+.bx .trio { display: flex; flex-direction: column; gap: 14px; }
+.bx .hcard { border-radius: 16px; border: 1.5px solid rgba(255,255,255,.35); background: rgba(12,7,16,.55); backdrop-filter: blur(6px); padding: 16px 18px; display: flex; gap: 14px; align-items: center; transition: transform .25s ease, border-color .25s ease; }
+.bx .hcard:hover { transform: translateY(-3px); border-color: rgba(254,193,62,.8); }
+.bx .hcard .ic { width: 46px; height: 46px; border-radius: 13px; flex: none; display: flex; align-items: center; justify-content: center; }
+.bx .hcard .ic svg { width: 22px; height: 22px; }
+.bx .hcard h4 { margin: 0; font-size: 15.5px; }
+.bx .hcard p { margin: 2px 0 0; color: var(--mute); font-size: 13px; line-height: 1.5; }
+.bx .g1 { background: linear-gradient(135deg, #D7B486, #7C2623 55%, #4B1F16); }
+.bx .g2 { background: linear-gradient(135deg, var(--mint), var(--violet) 55%, #0B5298); }
+.bx .g3 { background: linear-gradient(135deg, #F2C1AD, #F3A183 55%, #EE7F32); }
+
+/* bridge statement */
+.bx .bridge { text-align: center; padding: clamp(56px, 9vw, 104px) 0 clamp(24px, 4vw, 48px); }
+.bx .bridge .yrs { display: flex; justify-content: center; align-items: center; gap: 18px; font-weight: 800; font-size: clamp(26px, 3.6vw, 44px); letter-spacing: .04em; line-height: 1; }
+.bx .bridge .from { color: var(--dim); }
+.bx .bridge .arrow { width: clamp(40px, 6vw, 72px); height: 4px; border-radius: 2px; background: var(--grad); }
+.bx .bridge .lead { margin: 30px auto 0; width: min(760px, 92%); font-weight: 800; font-size: clamp(22px, 3.2vw, 38px); line-height: 1.4; }
+.bx .bridge .rule { width: 48px; height: 3px; border-radius: 2px; background: var(--grad); margin: 22px auto 0; }
+.bx .bridge .body { margin: 22px auto 0; width: min(760px, 92%); color: var(--mute); font-size: clamp(14.5px, 1.3vw, 17px); line-height: 1.95; }
+
+/* sections */
+.bx .sec { padding: clamp(44px, 7vw, 84px) 0; }
+.bx .sec.alt { background: var(--panel); }
+.bx .sec h2 { font-size: clamp(22px, 3.2vw, 34px); }
+.bx .kpis { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-top: clamp(22px, 4vw, 36px); }
+.bx .kpi { position: relative; overflow: hidden; border-radius: 20px; background: linear-gradient(165deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid var(--hair); padding: 20px 20px 18px; transition: transform .3s ease, border-color .3s ease; min-width: 0; }
+.bx .kpi:hover { transform: translateY(-4px); border-color: rgba(254,193,62,.45); }
+.bx .kpi .en { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--dim); font-weight: 700; }
+.bx .kpi .lab { color: var(--mute); font-size: 13px; margin-top: 2px; }
+.bx .kpi .num { display: flex; align-items: baseline; gap: 6px; margin: 8px 0 4px; flex-wrap: wrap; }
+.bx .kpi .v { font-weight: 800; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; font-variant-numeric: tabular-nums; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; min-width: 2ch; min-height: 1.1em; }
+.bx .kpi .u { color: var(--mute); font-size: 13px; font-weight: 600; }
+.bx .kpi .note { color: var(--dim); font-size: 12px; line-height: 1.5; }
+.bx .kpi.warn { border-color: rgba(222,25,0,.55); background: linear-gradient(165deg, rgba(204,23,0,.18), rgba(255,255,255,.02)); }
+.bx .kpi.warn .v { background: linear-gradient(90deg, #ff8a6b, var(--red2)); -webkit-background-clip: text; background-clip: text; }
+.bx .kpi .v.word { background: none; color: #fff; -webkit-text-fill-color: #fff; }
+
+.bx .charts { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin-top: 18px; }
+.bx .panel { background: var(--panel-2); border: 1px solid var(--hair); border-radius: 18px; padding: clamp(18px, 2.4vw, 28px); min-width: 0; }
+.bx .sec.alt .panel { background: #22102b; }
+.bx .panel h3 { font-size: clamp(16px, 1.5vw, 19px); }
+.bx .panel .sub { color: var(--dim); font-size: 12.5px; margin: 4px 0 14px; }
+.bx .panel .foot { color: var(--mute); font-size: 13px; margin: 14px 0 0; line-height: 1.6; }
+.bx .panel .foot b { color: var(--gold); font-variant-numeric: tabular-nums; }
+
+.bx .chart { position: relative; min-height: 130px; }
+.bx .row { display: grid; grid-template-columns: minmax(70px, 30%) 1fr auto; align-items: center; gap: 12px; margin: 10px 0; font-size: 13px; }
+.bx .row .l { color: var(--soft); overflow-wrap: anywhere; line-height: 1.35; }
+.bx .track { background: rgba(255,255,255,.07); border-radius: 999px; height: 12px; overflow: hidden; }
+.bx .bar { height: 100%; border-radius: 999px; }
+.bx .track.dual { height: 24px; background: none; display: flex; flex-direction: column; gap: 4px; border-radius: 0; }
+.bx .track.dual .bar { height: 10px; }
+.bx .row .val { font-variant-numeric: tabular-nums; font-weight: 700; color: #fff; white-space: nowrap; text-align: right; }
+.bx .row .val.duo div:first-child { color: var(--gold); }
+.bx .row .val.duo div:last-child { color: var(--mint); }
+.bx .stack { display: flex; height: 44px; border-radius: 12px; overflow: hidden; margin: 6px 0 14px; }
+.bx .stack div { display: flex; align-items: center; justify-content: center; color: #1a0b20; font-weight: 800; font-size: 13px; font-variant-numeric: tabular-nums; min-width: 0; overflow: hidden; white-space: nowrap; }
+.bx .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--mute); }
+.bx .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; background: var(--sw); vertical-align: -1px; }
+.bx .legend b { color: #fff; font-variant-numeric: tabular-nums; margin-left: 2px; }
+.bx .tt { position: absolute; pointer-events: none; background: #2a1433; border: 1px solid rgba(254,193,62,.4); box-shadow: 0 12px 30px -12px rgba(0,0,0,.8); border-radius: 10px; padding: 6px 10px; font-size: 12.5px; color: #fff; white-space: nowrap; z-index: 3; }
+
+/* law pillars */
+.bx .pillars { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 18px; }
+.bx .pillar { border-radius: 20px; background: linear-gradient(165deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid var(--hair); padding: 18px 20px; transition: transform .3s ease, border-color .3s ease; }
+.bx .pillar:hover { transform: translateY(-4px); border-color: rgba(254,193,62,.45); }
+.bx .pillar .no { font-size: 11px; letter-spacing: .18em; color: var(--gold); font-weight: 800; }
+.bx .pillar h4 { margin: 4px 0 6px; font-size: 17px; }
+.bx .pillar p { margin: 0; color: var(--mute); font-size: 13.5px; line-height: 1.7; }
+.bx .pillar.tbd { border-style: dashed; }
+
+/* journey */
+.bx .journey { position: relative; margin-top: clamp(22px, 4vw, 36px); padding-left: 34px; }
+.bx .journey::before { content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--gold), var(--orange) 40%, var(--red) 75%, var(--ink-2)); }
+.bx .stop { position: relative; padding-bottom: clamp(18px, 3vw, 30px); }
+.bx .stop:last-child { padding-bottom: 0; }
+.bx .stop::before { content: ""; position: absolute; left: -34px; top: 5px; width: 18px; height: 18px; border-radius: 50%; background: var(--grad); box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px rgba(242,110,27,.4); }
+.bx .stop .date { font-size: 12px; font-weight: 800; letter-spacing: .14em; color: var(--gold); font-variant-numeric: tabular-nums; }
+.bx .stop h3 { font-size: clamp(15.5px, 1.45vw, 18.5px); margin: 2px 0 0; font-weight: 700; line-height: 1.55; }
+.bx .stop.key::before { box-shadow: 0 0 0 5px var(--bg), 0 0 0 7px var(--gold), 0 0 22px rgba(254,193,62,.6); }
+
+/* entry paths */
+.bx .verdict { margin-top: 22px; border-left: 3px solid var(--red2); padding: 4px 0 4px 16px; color: var(--soft); font-size: clamp(14.5px, 1.25vw, 17px); line-height: 1.8; }
+.bx .paths { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 26px; }
+.bx .path { border-radius: 18px; padding: 18px 20px; background: var(--panel-2); border: 1px solid var(--hair); display: flex; flex-direction: column; gap: 8px; }
+.bx .path h4 { margin: 0; font-size: 16px; line-height: 1.45; }
+.bx .path p { margin: 0; color: var(--mute); font-size: 13.5px; line-height: 1.65; }
+.bx .lvl { align-self: flex-start; font-size: 12px; font-weight: 800; padding: 3px 12px; border-radius: 999px; letter-spacing: .04em; }
+.bx .lvl.no { background: rgba(222,25,0,.18); color: #ff8a6b; border: 1px solid rgba(222,25,0,.6); }
+.bx .lvl.low { background: rgba(243,157,45,.15); color: var(--amber); border: 1px solid rgba(243,157,45,.55); }
+.bx .lvl.chk { background: rgba(126,212,206,.12); color: var(--mint); border: 1px solid rgba(126,212,206,.5); }
+
+/* cta */
+.bx .cta { position: relative; text-align: center; padding: clamp(80px, 14vw, 140px) 0; overflow: hidden; background: radial-gradient(900px 500px at 50% 120%, rgba(242,110,27,.35), transparent 60%), #210B29; }
+.bx .cta h2 { font-size: clamp(24px, 3.8vw, 40px); max-width: 760px; margin: 0 auto; line-height: 1.45; }
+.bx .cta p { color: var(--mute); max-width: 640px; margin: 22px auto 0; font-size: clamp(14.5px, 1.2vw, 17px); }
+.bx .watch { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 34px; }
+.bx .watch span { font-weight: 700; font-size: clamp(14px, 1.4vw, 17px); color: var(--mute); background: var(--panel-2); border: 1px solid var(--hair); border-radius: 12px; padding: 10px 18px; }
+.bx .watch span.hot { color: #210B29; background: var(--grad); border-color: transparent; box-shadow: 0 0 30px -6px rgba(254,193,62,.5); }
+.bx .foot-note { padding: 28px 0; text-align: center; color: var(--dim); font-size: 12px; border-top: 1px solid var(--hair); line-height: 1.7; }
+
+/* reveal */
+@media (prefers-reduced-motion: no-preference) {
+  .bx .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
+  .bx .rv.in { opacity: 1; transform: none; }
+  .bx .arcs { animation: bxFloat 7s ease-in-out infinite; }
+  @keyframes bxFloat { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(3deg); } }
+}
+@media print {
+  .bx .rv { opacity: 1 !important; transform: none !important; }
+  .bx .nav { position: static; }
+}
+</style>
+
+<div class="bx">
+  <nav class="nav" id="nav">
+    <div class="gl"></div>
+    <div class="wrap nav-in">
+      <span class="brand">BANGLADESH · MARKET BRIEF</span>
+      <div class="links">
+        <a href="#economy">經濟</a>
+        <a href="#people">人口就業</a>
+        <a href="#gambling">博弈現況</a>
+        <a href="#journey">法規時間軸</a>
+        <a href="#entry">進入評估</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <svg class="arcs" viewBox="0 0 600 500" aria-hidden="true">
+      <defs><linearGradient id="bxArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#CC1700"/><stop offset="45%" stop-color="#F26E1B"/><stop offset="100%" stop-color="#FEC13E"/></linearGradient></defs>
+      <path d="M10,486 C140,486 250,196 566,18" fill="none" stroke="url(#bxArc)" stroke-width="12" stroke-linecap="round" opacity=".95"/>
+      <path d="M-30,440 C110,442 232,168 540,-14" fill="none" stroke="url(#bxArc)" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+      <path d="M-60,392 C90,398 216,150 512,-40" fill="none" stroke="url(#bxArc)" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+      <circle cx="566" cy="18" r="6" fill="#FEC13E"/>
+    </svg>
+    <div class="wrap hero-grid">
+      <div class="rv">
+        <p class="eyebrow">Market Research · 2026.12</p>
+        <h1>孟加拉：<span class="hl">年輕的市場</span>，<br>關上的大門</h1>
+        <p class="lede">人口中位數只有 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=median_age">—</b> 歲，行動支付用戶超過 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=mfs_users">—</b> 百萬人，需求真實存在；但 2026 年 7 月起，《Gambling Prevention Act 2026》把線上博弈、運彩與推廣行為全面入罪。</p>
+        <div class="facts">
+          <span>人口 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=population">—</b> 百萬</span>
+          <span>GDP 成長 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gdp_fy26">—</b>%</span>
+          <span>匯款 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=remittances">—</b> 十億美元</span>
+          <span>合法賭場：無</span>
+        </div>
+      </div>
+      <div class="trio rv">
+        <div class="hcard" id="hc-econ">
+          <span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+          <div><h4>經濟：成長放緩、匯款撐盤</h4><p>成衣出口與海外匯款是兩大支柱，銀行壞帳是最大風險</p></div>
+        </div>
+        <div class="hcard" id="hc-people">
+          <span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg></span>
+          <div><h4>人口：年輕、數位、就業不足</h4><p>Z 世代是最大族群，八成以上就業在非正式部門</p></div>
+        </div>
+        <div class="hcard" id="hc-law">
+          <span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="#4B1F16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M19 7l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M8 21h8"/></svg></span>
+          <div><h4>法規：全面禁賭、刑責加重</h4><p>線上投注最高 7 年徒刑，法人與金流一併追究</p></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="bridge" id="bridge">
+    <div class="yrs rv"><span class="from">需求</span><span class="arrow"></span><span class="hl">禁令</span></div>
+    <p class="lead rv">需求存在，<br>但<span class="hl">沒有合法的路徑</span>。</p>
+    <div class="rule"></div>
+    <p class="body rv">孟加拉擁有南亞最年輕的人口結構之一，加上手機與行動支付普及，非法線上博弈的金流規模已大到驚動央行。政府的回應不是開放管理，而是用新法全面封殺。這份簡報從經濟、人口、博弈現況到法規，一路看下去。</p>
+  </div>
+
+  <section class="sec alt" id="economy">
+    <div class="wrap">
+      <p class="eyebrow rv">01 · Economy</p>
+      <h2 class="rv">總體經濟：成長放緩，<span class="hl">匯款撐盤</span></h2>
+      <p class="kicker rv">2026 年 2 月 BNP 勝選、Tarique Rahman 就任總理，政局回穩，但經濟尚未反彈。</p>
+      <div class="kpis">
+        <div class="kpi rv" id="kpi-gdp"><div class="en">GDP Growth</div><div class="lab">實質 GDP 成長 · FY2025/26</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gdp_fy26"></span><span class="u">%</span></div><div class="note">世界銀行；南亞倒數第二</div></div>
+        <div class="kpi rv" id="kpi-infl"><div class="en">Inflation</div><div class="lab">通膨率 · 2026 預估</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=inflation"></span><span class="u">%</span></div><div class="note">世界銀行 2026 年 4 月</div></div>
+        <div class="kpi rv" id="kpi-gni"><div class="en">GNI per capita</div><div class="lab">人均 GNI</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gni_pc"></span><span class="u">美元</span></div><div class="note">聯合國 LDC 審查</div></div>
+        <div class="kpi rv" id="kpi-remit"><div class="en">Remittances</div><div class="lab">海外匯款 · FY2025/26</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=remittances"></span><span class="u">十億美元</span></div><div class="note">年增 17.34%，創新高</div></div>
+        <div class="kpi rv" id="kpi-res"><div class="en">FX Reserves</div><div class="lab">外匯存底 · 2026-06</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=reserves"></span><span class="u">十億美元</span></div><div class="note">BPM6 口徑</div></div>
+        <div class="kpi warn rv" id="kpi-npl"><div class="en">Risk · NPL</div><div class="lab">銀行不良貸款率 · 2026-06</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=npl"></span><span class="u">%</span></div><div class="note">2024 年底為 20.2%；最大系統風險</div></div>
+      </div>
+      <div class="charts">
+        <div class="panel rv" id="gdp-card">
+          <h3>GDP 成長率走勢（%）</h3>
+          <p class="sub">FY26 為估計、FY27 為世界銀行預測</p>
+          <div class="chart" data-draw="gdp" data-source="gdp_growth" role="img" aria-label="孟加拉 FY23 至 FY27 實質 GDP 成長率長條圖"></div>
+        </div>
+        <div class="panel rv" id="export-card">
+          <h3>出口結構 · FY2025/26（十億美元）</h3>
+          <p class="sub">出口總額 <span data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=exports">—</span> 十億美元</p>
+          <div class="chart" data-draw="exports" data-source="exports_mix" role="img" aria-label="成衣與其他商品出口金額長條圖"></div>
+          <p class="foot">成衣占出口 <b data-draw="rmgshare" data-source="rmg_share">—</b>%。LDC 畢業已獲聯合國延後至 2029-11-24，免關稅待遇再延三年。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="people">
+    <div class="wrap">
+      <p class="eyebrow rv">02 · Demographics &amp; Jobs</p>
+      <h2 class="rv">人口與就業：<span class="hl">年輕、數位、就業不足</span></h2>
+      <p class="kicker rv">這正是非法線上博弈擴張的土壤，也是政府把它當治安問題處理的原因。</p>
+      <div class="kpis">
+        <div class="kpi rv" id="kpi-pop"><div class="en">Population</div><div class="lab">總人口 · 2026 推估</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=population"></span><span class="u">百萬人</span></div><div class="note">聯合國人口展望</div></div>
+        <div class="kpi rv" id="kpi-age"><div class="en">Median Age</div><div class="lab">年齡中位數</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=median_age"></span><span class="u">歲</span></div><div class="note">全球平均約 31 歲</div></div>
+        <div class="kpi rv" id="kpi-lab"><div class="en">Workforce</div><div class="lab">就業人口 · 2022</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=labour_force"></span><span class="u">百萬人</span></div><div class="note">BBS 勞動力調查</div></div>
+        <div class="kpi rv" id="kpi-unemp"><div class="en">Unemployment</div><div class="lab">官方失業率 · 2022</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=unemployment"></span><span class="u">%</span></div><div class="note">無失業救濟，數字偏低</div></div>
+        <div class="kpi warn rv" id="kpi-inf"><div class="en">Informal</div><div class="lab">非正式部門就業</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=informal"></span><span class="u">%</span></div><div class="note">BBS 歷次調查約 84–85%</div></div>
+      </div>
+      <div class="charts">
+        <div class="panel rv" id="age-card">
+          <h3>人口年齡分佈 · 2026（%）</h3>
+          <p class="sub">聯合國人口展望 2024 推估</p>
+          <div class="chart" data-draw="age" data-source="age_structure" role="img" aria-label="0 至 14 歲、15 至 64 歲、65 歲以上人口比重堆疊條"></div>
+          <p class="foot">Z 世代約占 <b>29%</b>，15–29 歲約 4,700 萬人。</p>
+        </div>
+        <div class="panel rv" id="emp-card">
+          <h3>就業比重 vs. GDP 比重（%）· 2022</h3>
+          <div class="legend" data-draw="emplegend"></div>
+          <div class="chart" data-draw="employment" data-source="employment" role="img" aria-label="農業、工業、服務業的就業比重與 GDP 比重對照"></div>
+          <p class="foot">農業吸納近半就業卻只占約 12% GDP；服務業 GDP 比重未取得。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="gambling">
+    <div class="wrap">
+      <p class="eyebrow rv">03 · Gambling Market</p>
+      <h2 class="rv">博弈現況：<span class="hl">地下化、境外化</span></h2>
+      <p class="kicker rv">沒有官方市場統計。玩家透過 VPN 連上境外網站，以 bKash、Nagad 等行動支付付款，代理再換成加密貨幣把錢轉出境外。</p>
+      <div class="kpis">
+        <div class="kpi warn rv" id="kpi-outflow"><div class="en">Capital Outflow</div><div class="lab">線上博弈資金外流（官員估計）</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=online_outflow"></span><span class="u">億塔卡</span></div><div class="note">約 4.25 億美元，非官方統計</div></div>
+        <div class="kpi rv" id="kpi-mfs"><div class="en">Mobile Money</div><div class="lab">行動支付用戶</div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=mfs_users"></span><span class="u">百萬人以上</span></div><div class="note">博弈主要金流管道</div></div>
+        <div class="kpi rv" id="kpi-casino"><div class="en">Land-based Casino</div><div class="lab">合法實體賭場</div><div class="num"><span class="v word">無</span></div><div class="note">2019 年掃蕩達卡俱樂部地下賭場；「外國人專屬賭場」提案未落實</div></div>
+      </div>
+      <div class="charts">
+        <div class="panel rv" id="platform-card">
+          <h3>境外博弈平台年交易額估計（億塔卡）</h3>
+          <p class="sub">刑事調查局（CID）2024 年估計</p>
+          <div class="chart" data-draw="platforms" data-source="gambling_platforms" role="img" aria-label="1xbet、Bet365、Mostbet、BetWinner、Betbuzz 年交易額估計長條圖"></div>
+        </div>
+        <div class="panel rv" id="law-intro">
+          <h3>《Gambling Prevention Act 2026》</h3>
+          <p class="sub">2026 年第 98 號法 · 2026-07-01 生效 · 國會一致通過</p>
+          <p class="foot">取代 1867 年殖民時期舊法，第一次把線上博弈、運彩、虛擬賭場、加密貨幣博弈與 VPN 博弈寫進刑法框架，並賦予政府封鎖網站與凍結帳戶的權力。下方是七個重點。</p>
+        </div>
+      </div>
+      <div class="pillars" data-draw="lawpoints" data-source="law_points"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="journey">
+    <div class="wrap">
+      <p class="eyebrow rv">04 · Timeline</p>
+      <h2 class="rv">法規與政治時間軸</h2>
+      <p class="kicker rv">從殖民時期舊法到 2026 年新法，禁賭的方向從未改變，只是越收越緊。</p>
+      <div class="journey" data-draw="timeline" data-source="law_timeline"></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="entry">
+    <div class="wrap">
+      <p class="eyebrow rv">05 · Market Entry</p>
+      <h2 class="rv">市場進入路徑評估</h2>
+      <p class="verdict rv">結論：人口與數位條件顯示需求存在，但現行法規與政治環境下沒有合法的進入路徑。這份報告比較適合定位成「法規風險與市場監測」，而不是「進入策略」。</p>
+      <div class="paths" data-draw="entry" data-source="entry_paths"></div>
+      <p class="dim" style="margin-top:18px">非法律意見；任何實際行動前請先取得孟加拉當地律師意見。</p>
+    </div>
+  </section>
+
+  <section class="cta" id="cta">
+    <div class="wrap">
+      <h2 class="rv">接下來不是進場，<br>而是<span class="hl">持續監測</span></h2>
+      <p class="rv">新法剛上路半年，施行細則與執法力道仍在成形。以下三個訊號一旦出現變化，才是重新評估的時機。</p>
+      <div class="watch rv">
+        <span>施行細則與判例</span>
+        <span>政府彩券是否豁免</span>
+        <span class="hot">觀光特區政策鬆動</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot-note">資料整理自世界銀行、孟加拉央行、BBS、聯合國、MCCI 及當地媒體公開報導，截至 2026 年 12 月。各數字出處見「資料來源」面板。</div>
+</div>
+
+<script>
+window.BD = {
+  enc(v) { return String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D'); },
+  get(id, el) {
+    const d = dash.data(id);
+    if (d.status === 'ok') return d.data;
+    if (el) {
+      if (d.status === 'error') { el.classList.remove('dash-skeleton'); el.textContent = '資料載入失敗'; }
+      else if (d.status !== 'loading') { el.classList.remove('dash-skeleton'); el.textContent = '—'; }
+    }
+    return null;
+  },
+  fmt(v) { return (v == null || isNaN(+v)) ? '—' : d3.format(',')(+v); },
+  tip(el) {
+    let t = el.querySelector(':scope > .tt');
+    if (!t) { t = document.createElement('div'); t.className = 'tt'; t.hidden = true; el.appendChild(t); }
+    return {
+      show(ev, text) {
+        t.textContent = text; t.hidden = false;
+        const r = el.getBoundingClientRect();
+        let x = ev.clientX - r.left + 12, y = ev.clientY - r.top - 36;
+        if (x + t.offsetWidth > el.clientWidth) x = Math.max(0, el.clientWidth - t.offsetWidth);
+        t.style.left = x + 'px'; t.style.top = Math.max(0, y) + 'px';
+      },
+      hide() { t.hidden = true; }
+    };
+  },
+  grad: 'linear-gradient(90deg, #FEC13E, #F26E1B 55%, #CC1700)',
+  bars(el, rows, o) {
+    el.replaceChildren();
+    const max = o.max || d3.max(rows, r => +r[o.value]) || 1;
+    const tip = BD.tip(el);
+    rows.forEach((r, i) => {
+      const row = document.createElement('div'); row.className = 'row';
+      const l = document.createElement('div'); l.className = 'l'; l.textContent = r[o.label] + (o.suffix ? o.suffix(r) : '');
+      const tr = document.createElement('div'); tr.className = 'track';
+      const b = document.createElement('div'); b.className = 'bar';
+      b.style.width = (Math.max(0, +r[o.value]) / max * 100) + '%';
+      b.style.background = o.color ? o.color(r, i) : BD.grad;
+      tr.appendChild(b);
+      const v = document.createElement('div'); v.className = 'val'; v.textContent = BD.fmt(r[o.value]) + (o.unit || '');
+      v.dataset.source = o.source; v.dataset.field = o.value; v.dataset.where = o.label + '=' + BD.enc(r[o.label]);
+      row.append(l, tr, v);
+      row.addEventListener('mousemove', ev => tip.show(ev, r[o.label] + '：' + BD.fmt(r[o.value]) + (o.unit || '')));
+      row.addEventListener('mouseleave', () => tip.hide());
+      el.appendChild(row);
+    });
+    el.appendChild(el.querySelector(':scope > .tt'));
+  },
+  fail(el, id) {
+    const d = dash.data(id);
+    el.replaceChildren();
+    const p = document.createElement('p'); p.className = 'dim';
+    p.textContent = d.status === 'error' ? '資料載入失敗' : '—';
+    el.appendChild(p);
+  }
+};
+</script>
+
+<script>
+(function () {
+  const els = document.querySelectorAll('.bx .rv');
+  const reduce = !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { root: document, threshold: 0.12 });
+  els.forEach(e => io.observe(e));
+  window.addEventListener('beforeprint', () => els.forEach(e => e.classList.add('in')));
+})();
+</script>
+
+<script>
+dash.calc('rmg_share', {
+  title: '成衣占出口比重',
+  description: '成衣出口金額除以商品出口總額',
+  inputs: ['exports_mix', 'econ_kpi'],
+  fn: (exportsMix, econKpi) => {
+    const rmg = exportsMix.find(r => r.category === '成衣（RMG）');
+    const tot = econKpi.find(r => r.key === 'exports');
+    if (!rmg || !tot) return null;
+    return Math.round(rmg.usd_bn / tot.value * 1000) / 10;
+  }
+});
+
+dash.draw('kpi', el => {
+  const rows = BD.get('econ_kpi', el);
+  if (!rows) return;
+  const key = decodeURIComponent((el.dataset.where || '').split('=')[1] || '');
+  const r = rows.find(x => x.key === key);
+  el.classList.remove('dash-skeleton');
+  el.textContent = r ? BD.fmt(r.value) : '—';
+});
+
+dash.draw('rmgshare', el => {
+  const d = dash.data('rmg_share');
+  el.textContent = d.status === 'ok' && d.data != null ? String(d.data) : '—';
+});
+
+dash.draw('gdp', el => {
+  const rows = BD.get('gdp_growth');
+  if (!rows) return BD.fail(el, 'gdp_growth');
+  BD.bars(el, rows, {
+    source: 'gdp_growth', label: 'fy', value: 'growth', unit: '%', max: 7,
+    suffix: r => r.type === '實際' ? '' : '（' + r.type + '）',
+    color: r => r.type === '實際' ? BD.grad : 'rgba(255,255,255,.28)'
+  });
+});
+
+dash.draw('exports', el => {
+  const rows = BD.get('exports_mix');
+  if (!rows) return BD.fail(el, 'exports_mix');
+  BD.bars(el, rows, { source: 'exports_mix', label: 'category', value: 'usd_bn', color: (r, i) => i === 0 ? BD.grad : 'linear-gradient(90deg, #7ED4CE, #6356D5)' });
+});
+
+dash.draw('age', el => {
+  const rows = BD.get('age_structure');
+  if (!rows) return BD.fail(el, 'age_structure');
+  const cols = ['#7ED4CE', '#FEC13E', '#F26E1B'];
+  el.replaceChildren();
+  const tip = BD.tip(el);
+  const stack = document.createElement('div'); stack.className = 'stack';
+  const leg = document.createElement('div'); leg.className = 'legend';
+  rows.forEach((r, i) => {
+    const s = document.createElement('div');
+    s.style.width = r.pct + '%'; s.style.background = cols[i % cols.length];
+    s.textContent = r.pct >= 10 ? r.pct + '%' : '';
+    s.addEventListener('mousemove', ev => tip.show(ev, r.group + '：' + r.pct + '%'));
+    s.addEventListener('mouseleave', () => tip.hide());
+    stack.appendChild(s);
+    const lg = document.createElement('span'); lg.style.setProperty('--sw', cols[i % cols.length]);
+    lg.appendChild(document.createTextNode(r.group));
+    const v = document.createElement('b'); v.textContent = r.pct + '%';
+    v.dataset.source = 'age_structure'; v.dataset.field = 'pct'; v.dataset.where = 'group=' + BD.enc(r.group);
+    lg.appendChild(v); leg.appendChild(lg);
+  });
+  el.append(stack, leg);
+  el.appendChild(el.querySelector(':scope > .tt'));
+});
+
+dash.draw('emplegend', el => {
+  el.replaceChildren();
+  [['就業比重', '#FEC13E'], ['GDP 比重', '#7ED4CE']].forEach(([n, c]) => {
+    const s = document.createElement('span'); s.style.setProperty('--sw', c); s.textContent = n; el.appendChild(s);
+  });
+});
+
+dash.draw('employment', el => {
+  const rows = BD.get('employment');
+  if (!rows) return BD.fail(el, 'employment');
+  el.replaceChildren();
+  const tip = BD.tip(el);
+  const fills = { emp_pct: 'linear-gradient(90deg, #FEC13E, #F26E1B)', gdp_pct: 'linear-gradient(90deg, #7ED4CE, #6356D5)' };
+  rows.forEach(r => {
+    const row = document.createElement('div'); row.className = 'row';
+    const l = document.createElement('div'); l.className = 'l'; l.textContent = r.sector;
+    const tr = document.createElement('div'); tr.className = 'track dual';
+    const vals = document.createElement('div'); vals.className = 'val duo';
+    ['emp_pct', 'gdp_pct'].forEach(f => {
+      const b = document.createElement('div'); b.className = 'bar';
+      b.style.width = (r[f] == null ? 0 : r[f]) + '%'; b.style.background = fills[f];
+      tr.appendChild(b);
+      const s = document.createElement('div');
+      s.textContent = r[f] == null ? '—' : r[f] + '%';
+      if (r[f] != null) { s.dataset.source = 'employment'; s.dataset.field = f; s.dataset.where = 'sector=' + BD.enc(r.sector); }
+      vals.appendChild(s);
+    });
+    row.append(l, tr, vals);
+    row.addEventListener('mousemove', ev => tip.show(ev, r.sector + '：就業 ' + r.emp_pct + '%／GDP ' + (r.gdp_pct == null ? '未取得' : r.gdp_pct + '%')));
+    row.addEventListener('mouseleave', () => tip.hide());
+    el.appendChild(row);
+  });
+  el.appendChild(el.querySelector(':scope > .tt'));
+});
+
+dash.draw('platforms', el => {
+  const rows = BD.get('gambling_platforms');
+  if (!rows) return BD.fail(el, 'gambling_platforms');
+  BD.bars(el, rows, { source: 'gambling_platforms', label: 'platform', value: 'tk_yi', unit: ' 億', color: () => 'linear-gradient(90deg, #F26E1B, #DE1900)' });
+});
+
+dash.draw('lawpoints', el => {
+  const rows = BD.get('law_points');
+  if (!rows) return BD.fail(el, 'law_points');
+  el.replaceChildren();
+  rows.forEach((r, i) => {
+    const c = document.createElement('div');
+    c.className = 'pillar' + (/待查證/.test(r.detail) ? ' tbd' : '');
+    const no = document.createElement('div'); no.className = 'no'; no.textContent = String(i + 1).padStart(2, '0');
+    const h = document.createElement('h4'); h.textContent = r.item;
+    const p = document.createElement('p'); p.textContent = r.detail;
+    c.append(no, h, p); el.appendChild(c);
+  });
+});
+
+dash.draw('timeline', el => {
+  const rows = BD.get('law_timeline');
+  if (!rows) return BD.fail(el, 'law_timeline');
+  el.replaceChildren();
+  rows.forEach(r => {
+    const s = document.createElement('div');
+    s.className = 'stop' + (/^2026-0[67]/.test(r.date) ? ' key' : '');
+    const d = document.createElement('div'); d.className = 'date'; d.textContent = r.date;
+    const h = document.createElement('h3'); h.textContent = r.event;
+    s.append(d, h); el.appendChild(s);
+  });
+});
+
+dash.draw('entry', el => {
+  const rows = BD.get('entry_paths');
+  if (!rows) return BD.fail(el, 'entry_paths');
+  el.replaceChildren();
+  rows.forEach(r => {
+    const c = document.createElement('div'); c.className = 'path';
+    const b = document.createElement('span');
+    b.className = 'lvl ' + (r.level === '不可行' ? 'no' : r.level === '極低' ? 'low' : 'chk');
+    b.textContent = r.level;
+    const h = document.createElement('h4'); h.textContent = r.path;
+    const p = document.createElement('p'); p.textContent = r.note;
+    c.append(b, h, p); el.appendChild(c);
+  });
+});
+</script>
+
+<script>window.__runDraws__();</script>
+</body>
+</html>
