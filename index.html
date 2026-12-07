@@ -1,4 +1,6 @@
-<!DOCTYPE html><html lang="zh-Hant"><head>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>孟加拉經濟與博弈市場簡報</title>
@@ -181,6 +183,30 @@ html,body{margin:0;background:#0c0710;}
 .bx a.sl { color: inherit; text-decoration: underline; text-decoration-color: rgba(254,193,62,.45); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .bx a.sl::after { content: "↗"; font-size: .75em; margin-left: 3px; color: var(--gold); opacity: .8; }
 .bx a.sl:hover, .bx a.sl:focus-visible { color: #fff; text-decoration-color: var(--gold); }
+.bx .matrix { display: grid; grid-template-columns: 28px 1fr 1fr; gap: 12px; margin-top: 28px; }
+.bx .mx-y { grid-row: 1 / 3; writing-mode: vertical-rl; text-align: center; color: var(--dim); font-size: 12px; letter-spacing: .1em; }
+.bx .mx-x { grid-column: 2 / 4; text-align: center; color: var(--dim); font-size: 12px; letter-spacing: .1em; }
+.bx .quad { border-radius: 18px; padding: 18px 20px; background: var(--panel-2); border: 1px solid var(--hair); min-width: 0; }
+.bx .quad.hot { background: linear-gradient(165deg, rgba(204,23,0,.24), rgba(255,255,255,.02)); border-color: rgba(222,25,0,.6); box-shadow: 0 0 40px -18px rgba(222,25,0,.7); }
+.bx .quad .qn { font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--dim); margin-bottom: 12px; }
+.bx .quad.hot .qn { color: #ff8a6b; }
+.bx .quad.warn .qn { color: var(--amber); }
+.bx .quad ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.bx .quad li { display: flex; gap: 10px; align-items: baseline; font-size: 14.5px; line-height: 1.5; color: var(--soft); }
+.bx .quad li::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--dim); flex: none; transform: translateY(-1px); }
+.bx .quad.hot li { font-weight: 700; color: #fff; }
+.bx .quad.hot li::before { background: var(--red2); }
+.bx .quad.warn li::before { background: var(--amber); }
+.bx .chain4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: start; }
+@media (min-width: 1100px) { .bx .chain4 { grid-template-columns: repeat(4, 1fr); } }
+.bx .spec3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
+.bx .sub-h { margin: 40px 0 0; font-size: clamp(17px, 1.7vw, 21px); }
+@media (max-width: 720px) {
+  .bx .matrix { grid-template-columns: 1fr; }
+  .bx .mx-y { display: none; }
+  .bx .mx-x { grid-column: auto; }
+  .bx .quad.hot { order: -1; }
+}
 .bx .sec.deep { background: #120814; }
 .bx .games { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 18px; }
 .bx .gcard { border-radius: 18px; padding: 18px 20px; background: linear-gradient(165deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid var(--hair); display: flex; flex-direction: column; gap: 8px; transition: transform .3s ease, border-color .3s ease; }
@@ -197,47 +223,8 @@ html,body{margin:0;background:#0c0710;}
 .bx .insight { margin: 0; padding-left: 20px; color: var(--mute); font-size: 13.5px; line-height: 1.75; }
 .bx .insight li { margin-bottom: 8px; }
 .bx .insight b { color: #fff; }
-/* JDB market-entry viewpoints */
-.bx #strategy { --strategy-line: rgba(126,212,206,.28); }
-.bx #strategy .strategy-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
-.bx #strategy .strategy-meta span { border: 1px solid var(--hair); border-radius: 999px; padding: 4px 12px; color: var(--mute); font-size: .875rem; }
-.bx #strategy .strategy-thesis { margin: 24px 0; padding: 24px; border: 1px solid var(--strategy-line); border-left: 4px solid var(--mint); border-radius: 0 18px 18px 0; background: linear-gradient(110deg, rgba(126,212,206,.09), rgba(99,86,213,.05)); }
-.bx #strategy .strategy-thesis h3 { font-size: clamp(20px, 2.2vw, 28px); line-height: 1.5; }
-.bx #strategy .strategy-thesis p { color: var(--mute); margin: 12px 0 0; font-size: 1rem; }
-.bx #strategy .strategy-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 24px 0; }
-.bx #strategy .strategy-card { border: 1px solid var(--hair); border-radius: 18px; padding: 24px; background: var(--panel-2); min-width: 0; }
-.bx #strategy .strategy-tag { color: var(--mint); font-size: .875rem; font-weight: 700; margin: 0 0 10px; }
-.bx #strategy .strategy-card h3 { font-size: 1.25rem; line-height: 1.5; }
-.bx #strategy .strategy-card p:not(.strategy-tag), .bx #strategy .strategy-card li { font-size: 1rem; color: var(--mute); }
-.bx #strategy .strategy-card ul { margin: 14px 0 0; padding-left: 20px; }
-.bx #strategy .strategy-card li + li { margin-top: 8px; }
-.bx #strategy .strategy-card strong { color: var(--text); }
-.bx #strategy .strategy-outcome { border-top: 1px solid var(--hair); padding-top: 14px; margin-bottom: 0; }
-.bx #strategy .strategy-evidence { margin: 30px 0; padding: 20px 24px; border: 1px solid var(--hair); border-radius: 18px; background: rgba(255,255,255,.025); }
-.bx #strategy .strategy-evidence summary { cursor: pointer; color: var(--gold); font-size: 1.125rem; font-weight: 700; line-height: 1.6; }
-.bx #strategy .strategy-evidence summary:focus-visible, .bx #strategy .strategy-table-wrap:focus-visible { outline: 2px solid var(--mint); outline-offset: 6px; }
-.bx #strategy .strategy-note { font-size: 1rem; color: var(--mute); line-height: 1.8; }
-.bx #strategy .strategy-note strong { color: var(--text); }
-.bx #strategy .strategy-table-wrap { overflow-x: auto; margin: 18px 0; }
-.bx #strategy table { width: 100%; border-collapse: collapse; font-size: 1rem; text-align: left; }
-.bx #strategy caption { text-align: left; color: var(--mute); padding: 0 0 12px; font-size: .875rem; }
-.bx #strategy th, .bx #strategy td { padding: 16px 14px; border-bottom: 1px solid var(--hair); vertical-align: top; line-height: 1.75; }
-.bx #strategy th { color: var(--mint); font-size: .875rem; }
-.bx #strategy td { color: var(--mute); }
-.bx #strategy td:first-child { color: var(--text); font-weight: 700; white-space: nowrap; }
-.bx #strategy .strategy-plan { margin-top: 36px; }
-.bx #strategy .strategy-plan > h3 { font-size: 1.5rem; }
-.bx #strategy .strategy-plan .strategy-card { border-top: 3px solid var(--mint); }
-.bx #strategy .strategy-plan .strategy-card:nth-child(2) { border-top-color: var(--gold); }
-.bx #strategy .strategy-plan .strategy-card:nth-child(3) { border-top-color: var(--orange); }
-.bx #strategy .strategy-decision { margin-top: 24px; padding: 24px; border: 1px solid rgba(254,193,62,.35); border-radius: 18px; background: rgba(254,193,62,.04); }
-.bx #strategy .strategy-decision h3 { font-size: 1.25rem; }
-.bx #strategy .strategy-decision p { font-size: 1rem; color: var(--mute); margin: 12px 0 0; }
-.bx #strategy .strategy-decision strong { color: var(--gold); }
-@media (max-width: 900px) { .bx #strategy .strategy-grid { grid-template-columns: 1fr; } }
-@media (max-width: 520px) { .bx #strategy .strategy-card, .bx #strategy .strategy-thesis, .bx #strategy .strategy-decision { padding: 20px; } .bx #strategy .strategy-evidence { padding: 18px; } .bx #strategy table { min-width: 650px; } }
 @media (prefers-reduced-motion: no-preference) {
-  .bx .rv { opacity: 1; transform: none; }
+  .bx .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
   .bx .rv.in { opacity: 1; transform: none; }
   .bx .arcs { animation: bxFloat 7s ease-in-out infinite; }
   @keyframes bxFloat { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(3deg); } }
@@ -246,44 +233,6 @@ html,body{margin:0;background:#0c0710;}
   .bx .rv { opacity: 1 !important; transform: none !important; }
   .bx .nav { position: static; }
 }
-.bx #research { --strategy-line: rgba(126,212,206,.28); }
-.bx #research .strategy-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
-.bx #research .strategy-meta span { border: 1px solid var(--hair); border-radius: 999px; padding: 4px 12px; color: var(--mute); font-size: .875rem; }
-.bx #research .strategy-thesis { margin: 24px 0; padding: 24px; border: 1px solid var(--strategy-line); border-left: 4px solid var(--mint); border-radius: 0 18px 18px 0; background: linear-gradient(110deg, rgba(126,212,206,.09), rgba(99,86,213,.05)); }
-.bx #research .strategy-thesis h3 { font-size: clamp(20px, 2.2vw, 28px); line-height: 1.5; }
-.bx #research .strategy-thesis p { color: var(--mute); margin: 12px 0 0; font-size: 1rem; }
-.bx #research .strategy-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 24px 0; }
-.bx #research .strategy-card { border: 1px solid var(--hair); border-radius: 18px; padding: 24px; background: var(--panel-2); min-width: 0; }
-.bx #research .strategy-tag { color: var(--mint); font-size: .875rem; font-weight: 700; margin: 0 0 10px; }
-.bx #research .strategy-card h3 { font-size: 1.25rem; line-height: 1.5; }
-.bx #research .strategy-card p:not(.strategy-tag), .bx #research .strategy-card li { font-size: 1rem; color: var(--mute); }
-.bx #research .strategy-card ul { margin: 14px 0 0; padding-left: 20px; }
-.bx #research .strategy-card li + li { margin-top: 8px; }
-.bx #research .strategy-card strong { color: var(--text); }
-.bx #research .strategy-outcome { border-top: 1px solid var(--hair); padding-top: 14px; margin-bottom: 0; }
-.bx #research .strategy-evidence { margin: 30px 0; padding: 20px 24px; border: 1px solid var(--hair); border-radius: 18px; background: rgba(255,255,255,.025); }
-.bx #research .strategy-evidence summary { cursor: pointer; color: var(--gold); font-size: 1.125rem; font-weight: 700; line-height: 1.6; }
-.bx #research .strategy-evidence summary:focus-visible, .bx #research .strategy-table-wrap:focus-visible { outline: 2px solid var(--mint); outline-offset: 6px; }
-.bx #research .strategy-note { font-size: 1rem; color: var(--mute); line-height: 1.8; }
-.bx #research .strategy-note strong { color: var(--text); }
-.bx #research .strategy-table-wrap { overflow-x: auto; margin: 18px 0; }
-.bx #research table { width: 100%; border-collapse: collapse; font-size: 1rem; text-align: left; }
-.bx #research caption { text-align: left; color: var(--mute); padding: 0 0 12px; font-size: .875rem; }
-.bx #research th, .bx #research td { padding: 16px 14px; border-bottom: 1px solid var(--hair); vertical-align: top; line-height: 1.75; }
-.bx #research th { color: var(--mint); font-size: .875rem; }
-.bx #research td { color: var(--mute); }
-.bx #research td:first-child { color: var(--text); font-weight: 700; white-space: nowrap; }
-.bx #research .strategy-plan { margin-top: 36px; }
-.bx #research .strategy-plan > h3 { font-size: 1.5rem; }
-.bx #research .strategy-plan .strategy-card { border-top: 3px solid var(--mint); }
-.bx #research .strategy-plan .strategy-card:nth-child(2) { border-top-color: var(--gold); }
-.bx #research .strategy-plan .strategy-card:nth-child(3) { border-top-color: var(--orange); }
-.bx #research .strategy-decision { margin-top: 24px; padding: 24px; border: 1px solid rgba(254,193,62,.35); border-radius: 18px; background: rgba(254,193,62,.04); }
-.bx #research .strategy-decision h3 { font-size: 1.25rem; }
-.bx #research .strategy-decision p { font-size: 1rem; color: var(--mute); margin: 12px 0 0; }
-.bx #research .strategy-decision strong { color: var(--gold); }
-@media (max-width: 900px) { .bx #research .strategy-grid { grid-template-columns: 1fr; } }
-@media (max-width: 520px) { .bx #research .strategy-card, .bx #research .strategy-thesis, .bx #research .strategy-decision { padding: 20px; } .bx #research .strategy-evidence { padding: 18px; } .bx #research table { min-width: 650px; } }
 </style>
 
 <div class="bx">
@@ -295,46 +244,49 @@ html,body{margin:0;background:#0c0710;}
         <a href="#economy">經濟</a>
         <a href="#people">人口就業</a>
         <a href="#gambling">博弈現況</a>
-        <a href="#illegal">玩家與遊戲</a>
+        <a href="#spectrum">合法光譜</a>
+        <a href="#illegal">遊戲類型</a>
+        <a href="#players">玩家側寫</a>
+        <a href="#traffic">流量與 GEO</a>
         <a href="#journey">法規時間軸</a>
         <a href="#entry">進入評估</a>
-        <a href="#strategy">JDB 切入觀點</a>
-        <a href="#research">商品與研究計畫</a>
+        <a href="#risk">風險與曝險</a>
+        <a href="#events">展會</a>
       </div>
     </div>
   </nav>
 
   <header class="hero" id="top">
     <svg class="arcs" viewBox="0 0 600 500" aria-hidden="true">
-      <defs><linearGradient id="bxArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#CC1700"></stop><stop offset="45%" stop-color="#F26E1B"></stop><stop offset="100%" stop-color="#FEC13E"></stop></linearGradient></defs>
-      <path d="M10,486 C140,486 250,196 566,18" fill="none" stroke="url(#bxArc)" stroke-width="12" stroke-linecap="round" opacity=".95"></path>
-      <path d="M-30,440 C110,442 232,168 540,-14" fill="none" stroke="url(#bxArc)" stroke-width="7" stroke-linecap="round" opacity=".5"></path>
-      <path d="M-60,392 C90,398 216,150 512,-40" fill="none" stroke="url(#bxArc)" stroke-width="4" stroke-linecap="round" opacity=".3"></path>
-      <circle cx="566" cy="18" r="6" fill="#FEC13E"></circle>
+      <defs><linearGradient id="bxArc" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#CC1700"/><stop offset="45%" stop-color="#F26E1B"/><stop offset="100%" stop-color="#FEC13E"/></linearGradient></defs>
+      <path d="M10,486 C140,486 250,196 566,18" fill="none" stroke="url(#bxArc)" stroke-width="12" stroke-linecap="round" opacity=".95"/>
+      <path d="M-30,440 C110,442 232,168 540,-14" fill="none" stroke="url(#bxArc)" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+      <path d="M-60,392 C90,398 216,150 512,-40" fill="none" stroke="url(#bxArc)" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+      <circle cx="566" cy="18" r="6" fill="#FEC13E"/>
     </svg>
     <div class="wrap hero-grid">
-      <div class="rv in">
+      <div class="rv">
         <p class="eyebrow">Market Research · 2026.12</p>
         <h1>孟加拉：<span class="hl">年輕的市場</span>，<br>關上的大門</h1>
-        <p class="lede">人口中位數只有 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=median_age">26.3</b> 歲，行動支付用戶超過 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=mfs_users">130</b> 百萬人，需求真實存在；但 2026 年 7 月起，《Gambling Prevention Act 2026》把線上博弈、運彩與推廣行為全面入罪。</p>
+        <p class="lede">人口中位數只有 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=median_age">—</b> 歲，行動支付用戶超過 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=mfs_users">—</b> 百萬人，需求真實存在；但 2026 年 7 月起，《Gambling Prevention Act 2026》把線上博弈、運彩與推廣行為全面入罪。</p>
         <div class="facts">
-          <span>人口 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=population">177.8</b> 百萬</span>
-          <span>GDP 成長 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gdp_fy26">3.4</b>%</span>
-          <span>匯款 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=remittances">35.59</b> 十億美元</span>
+          <span>人口 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=population">—</b> 百萬</span>
+          <span>GDP 成長 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gdp_fy26">—</b>%</span>
+          <span>匯款 <b data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=remittances">—</b> 十億美元</span>
           <span>合法賭場：無</span>
         </div>
       </div>
-      <div class="trio rv in">
+      <div class="trio rv">
         <div class="hcard" id="hc-econ">
-          <span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></span>
+          <span class="ic g1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
           <div><h4>經濟：成長放緩、匯款撐盤</h4><p>成衣出口與海外匯款是兩大支柱，銀行壞帳是最大風險</p></div>
         </div>
         <div class="hcard" id="hc-people">
-          <span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17" cy="9" r="2.4"></circle><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"></path></svg></span>
+          <span class="ic g2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg></span>
           <div><h4>人口：年輕、數位、就業不足</h4><p>Z 世代是最大族群，八成以上就業在非正式部門</p></div>
         </div>
         <div class="hcard" id="hc-law">
-          <span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="#4B1F16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M5 7h14"></path><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0z"></path><path d="M19 7l-3 7a3.5 3.5 0 0 0 6 0z"></path><path d="M8 21h8"></path></svg></span>
+          <span class="ic g3"><svg viewBox="0 0 24 24" fill="none" stroke="#4B1F16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M19 7l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M8 21h8"/></svg></span>
           <div><h4>法規：全面禁賭、刑責加重</h4><p>線上投注最高 7 年徒刑，法人與金流一併追究</p></div>
         </div>
       </div>
@@ -342,36 +294,36 @@ html,body{margin:0;background:#0c0710;}
   </header>
 
   <div class="bridge" id="bridge">
-    <div class="yrs rv in"><span class="from">需求</span><span class="arrow"></span><span class="hl">禁令</span></div>
-    <p class="lead rv in">需求存在，<br>但<span class="hl">沒有合法的路徑</span>。</p>
+    <div class="yrs rv"><span class="from">需求</span><span class="arrow"></span><span class="hl">禁令</span></div>
+    <p class="lead rv">需求存在，<br>但<span class="hl">沒有合法的路徑</span>。</p>
     <div class="rule"></div>
-    <p class="body rv in">孟加拉擁有南亞最年輕的人口結構之一，加上手機與行動支付普及，非法線上博弈的金流規模已大到驚動央行。政府的回應不是開放管理，而是用新法全面封殺。這份簡報從經濟、人口、博弈現況到法規，一路看下去。</p>
+    <p class="body rv">孟加拉擁有南亞最年輕的人口結構之一，加上手機與行動支付普及，非法線上博弈的金流規模已大到驚動央行。政府的回應不是開放管理，而是用新法全面封殺。這份簡報從經濟、人口、博弈現況到法規，一路看下去。</p>
   </div>
 
   <section class="sec alt" id="economy">
     <div class="wrap">
-      <p class="eyebrow rv in">01 · Economy</p>
-      <h2 class="rv in">總體經濟：成長放緩，<span class="hl">匯款撐盤</span></h2>
-      <p class="kicker rv in">2026 年 2 月 BNP 勝選、<a class="sl" href="https://www.pbs.org/newshour/world/new-bangladesh-prime-minister-sworn-in-after-partys-landslide-win" target="_blank" rel="noopener noreferrer">Tarique Rahman 就任總理</a>，政局回穩，但經濟尚未反彈。</p>
+      <p class="eyebrow rv">01 · Economy</p>
+      <h2 class="rv">總體經濟：成長放緩，<span class="hl">匯款撐盤</span></h2>
+      <p class="kicker rv">2026 年 2 月 BNP 勝選、<a class="sl" href="https://www.pbs.org/newshour/world/new-bangladesh-prime-minister-sworn-in-after-partys-landslide-win" target="_blank" rel="noopener noreferrer">Tarique Rahman 就任總理</a>，政局回穩，但經濟尚未反彈。</p>
       <div class="kpis">
-        <div class="kpi rv in" id="kpi-gdp"><div class="en">GDP Growth</div><div class="lab"><a class="sl" href="https://en.prothomalo.com/business/local/qgylemzmn1" target="_blank" rel="noopener noreferrer">實質 GDP 成長 · FY2025/26</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gdp_fy26">3.4</span><span class="u">%</span></div><div class="note">世界銀行；南亞倒數第二</div></div>
-        <div class="kpi rv in" id="kpi-infl"><div class="en">Inflation</div><div class="lab"><a class="sl" href="https://www.internationalaffairs.org.au/?p=39641" target="_blank" rel="noopener noreferrer">通膨率 · 2026 預估</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=inflation">8.5</span><span class="u">%</span></div><div class="note">世界銀行 2026 年 4 月</div></div>
-        <div class="kpi rv in" id="kpi-gni"><div class="en">GNI per capita</div><div class="lab"><a class="sl" href="https://policy.desa.un.org/themes/least-developed-countries-category/least-developed-country-category-bangladesh-profile" target="_blank" rel="noopener noreferrer">人均 GNI</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gni_pc">2,684</span><span class="u">美元</span></div><div class="note">聯合國 LDC 審查</div></div>
-        <div class="kpi rv in" id="kpi-remit"><div class="en">Remittances</div><div class="lab"><a class="sl" href="https://bdnews24.com/economy/ayy7itk0mi" target="_blank" rel="noopener noreferrer">海外匯款 · FY2025/26</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=remittances">35.59</span><span class="u">十億美元</span></div><div class="note">年增 17.34%，創新高</div></div>
-        <div class="kpi rv in" id="kpi-res"><div class="en">FX Reserves</div><div class="lab"><a class="sl" href="https://www.dhakatribune.com/business/421027/mcci-remittances-other-inflows-lead-bangladesh" target="_blank" rel="noopener noreferrer">外匯存底 · 2026-06</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=reserves">32.93</span><span class="u">十億美元</span></div><div class="note">BPM6 口徑</div></div>
-        <div class="kpi warn rv in" id="kpi-npl"><div class="en">Risk · NPL</div><div class="lab"><a class="sl" href="https://en.prothomalo.com/business/local/qgylemzmn1" target="_blank" rel="noopener noreferrer">銀行不良貸款率 · 2026-06</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=npl">33.2</span><span class="u">%</span></div><div class="note">2024 年底為 20.2%；最大系統風險</div></div>
+        <div class="kpi rv" id="kpi-gdp"><div class="en">GDP Growth</div><div class="lab"><a class="sl" href="https://en.prothomalo.com/business/local/qgylemzmn1" target="_blank" rel="noopener noreferrer">實質 GDP 成長 · FY2025/26</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gdp_fy26"></span><span class="u">%</span></div><div class="note">世界銀行；南亞倒數第二</div></div>
+        <div class="kpi rv" id="kpi-infl"><div class="en">Inflation</div><div class="lab"><a class="sl" href="https://www.internationalaffairs.org.au/?p=39641" target="_blank" rel="noopener noreferrer">通膨率 · 2026 預估</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=inflation"></span><span class="u">%</span></div><div class="note">世界銀行 2026 年 4 月</div></div>
+        <div class="kpi rv" id="kpi-gni"><div class="en">GNI per capita</div><div class="lab"><a class="sl" href="https://policy.desa.un.org/themes/least-developed-countries-category/least-developed-country-category-bangladesh-profile" target="_blank" rel="noopener noreferrer">人均 GNI</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=gni_pc"></span><span class="u">美元</span></div><div class="note">聯合國 LDC 審查</div></div>
+        <div class="kpi rv" id="kpi-remit"><div class="en">Remittances</div><div class="lab"><a class="sl" href="https://bdnews24.com/economy/ayy7itk0mi" target="_blank" rel="noopener noreferrer">海外匯款 · FY2025/26</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=remittances"></span><span class="u">十億美元</span></div><div class="note">年增 17.34%，創新高</div></div>
+        <div class="kpi rv" id="kpi-res"><div class="en">FX Reserves</div><div class="lab"><a class="sl" href="https://www.dhakatribune.com/business/421027/mcci-remittances-other-inflows-lead-bangladesh" target="_blank" rel="noopener noreferrer">外匯存底 · 2026-06</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=reserves"></span><span class="u">十億美元</span></div><div class="note">BPM6 口徑</div></div>
+        <div class="kpi warn rv" id="kpi-npl"><div class="en">Risk · NPL</div><div class="lab"><a class="sl" href="https://en.prothomalo.com/business/local/qgylemzmn1" target="_blank" rel="noopener noreferrer">銀行不良貸款率 · 2026-06</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=npl"></span><span class="u">%</span></div><div class="note">2024 年底為 20.2%；最大系統風險</div></div>
       </div>
       <div class="charts">
-        <div class="panel rv in" id="gdp-card">
+        <div class="panel rv" id="gdp-card">
           <h3><a class="sl" href="https://en.prothomalo.com/business/local/qgylemzmn1" target="_blank" rel="noopener noreferrer">GDP 成長率走勢（%）</a></h3>
           <p class="sub">FY26 為估計、FY27 為世界銀行預測</p>
-          <div class="chart" data-draw="gdp" data-source="gdp_growth" role="img" aria-label="孟加拉 FY23 至 FY27 實質 GDP 成長率長條圖"><div class="row"><div class="l">FY23</div><div class="track"><div class="bar" style="width: 82.8571%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="gdp_growth" data-field="growth" data-where="fy=FY23">5.8%</div></div><div class="row"><div class="l">FY24</div><div class="track"><div class="bar" style="width: 60%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="gdp_growth" data-field="growth" data-where="fy=FY24">4.2%</div></div><div class="row"><div class="l">FY25</div><div class="track"><div class="bar" style="width: 50%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="gdp_growth" data-field="growth" data-where="fy=FY25">3.5%</div></div><div class="row"><div class="l">FY26（估計）</div><div class="track"><div class="bar" style="width: 48.5714%; background: rgba(255, 255, 255, 0.28);"></div></div><div class="val" data-source="gdp_growth" data-field="growth" data-where="fy=FY26">3.4%</div></div><div class="row"><div class="l">FY27（預測）</div><div class="track"><div class="bar" style="width: 48.5714%; background: rgba(255, 255, 255, 0.28);"></div></div><div class="val" data-source="gdp_growth" data-field="growth" data-where="fy=FY27">3.4%</div></div><div class="tt" hidden=""></div></div>
+          <div class="chart" data-draw="gdp" data-source="gdp_growth" role="img" aria-label="孟加拉 FY23 至 FY27 實質 GDP 成長率長條圖"></div>
         </div>
-        <div class="panel rv in" id="export-card">
+        <div class="panel rv" id="export-card">
           <h3><a class="sl" href="https://www.dhakatribune.com/business/415621/industrial-capital-slump-challenges-bangladesh%E2%80%99s" target="_blank" rel="noopener noreferrer">出口結構 · FY2025/26（十億美元）</a></h3>
-          <p class="sub">出口總額 <span data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=exports">48</span> 十億美元</p>
-          <div class="chart" data-draw="exports" data-source="exports_mix" role="img" aria-label="成衣與其他商品出口金額長條圖"><div class="row"><div class="l">成衣（RMG）</div><div class="track"><div class="bar" style="width: 100%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="exports_mix" data-field="usd_bn" data-where="category=成衣（RMG）">38.7</div></div><div class="row"><div class="l">其他商品</div><div class="track"><div class="bar" style="width: 24.031%; background: linear-gradient(90deg, rgb(126, 212, 206), rgb(99, 86, 213));"></div></div><div class="val" data-source="exports_mix" data-field="usd_bn" data-where="category=其他商品">9.3</div></div><div class="tt" hidden=""></div></div>
-          <p class="foot">成衣占出口 <b data-draw="rmgshare" data-source="rmg_share">80.6</b>%。<a class="sl" href="https://www.bssnews.net/news/440232" target="_blank" rel="noopener noreferrer">LDC 畢業已獲聯合國延後至 2029-11-24</a>，免關稅待遇再延三年。</p>
+          <p class="sub">出口總額 <span data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=exports">—</span> 十億美元</p>
+          <div class="chart" data-draw="exports" data-source="exports_mix" role="img" aria-label="成衣與其他商品出口金額長條圖"></div>
+          <p class="foot">成衣占出口 <b data-draw="rmgshare" data-source="rmg_share">—</b>%。<a class="sl" href="https://www.bssnews.net/news/440232" target="_blank" rel="noopener noreferrer">LDC 畢業已獲聯合國延後至 2029-11-24</a>，免關稅待遇再延三年。</p>
         </div>
       </div>
     </div>
@@ -379,27 +331,27 @@ html,body{margin:0;background:#0c0710;}
 
   <section class="sec" id="people">
     <div class="wrap">
-      <p class="eyebrow rv in">02 · Demographics &amp; Jobs</p>
-      <h2 class="rv in">人口與就業：<span class="hl">年輕、數位、就業不足</span></h2>
-      <p class="kicker rv in">這正是非法線上博弈擴張的土壤，也是政府把它當治安問題處理的原因。</p>
+      <p class="eyebrow rv">02 · Demographics &amp; Jobs</p>
+      <h2 class="rv">人口與就業：<span class="hl">年輕、數位、就業不足</span></h2>
+      <p class="kicker rv">這正是非法線上博弈擴張的土壤，也是政府把它當治安問題處理的原因。</p>
       <div class="kpis">
-        <div class="kpi rv in" id="kpi-pop"><div class="en">Population</div><div class="lab"><a class="sl" href="https://www.populationpyramids.org/bangladesh" target="_blank" rel="noopener noreferrer">總人口 · 2026 推估</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=population">177.8</span><span class="u">百萬人</span></div><div class="note">聯合國人口展望</div></div>
-        <div class="kpi rv in" id="kpi-age"><div class="en">Median Age</div><div class="lab"><a class="sl" href="https://www.populationpyramids.org/bangladesh" target="_blank" rel="noopener noreferrer">年齡中位數</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=median_age">26.3</span><span class="u">歲</span></div><div class="note">全球平均約 31 歲</div></div>
-        <div class="kpi rv in" id="kpi-lab"><div class="en">Workforce</div><div class="lab"><a class="sl" href="https://bdnews24.com/economy/x4iao9lhsm" target="_blank" rel="noopener noreferrer">就業人口 · 2022</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=labour_force">71</span><span class="u">百萬人</span></div><div class="note">BBS 勞動力調查</div></div>
-        <div class="kpi rv in" id="kpi-unemp"><div class="en">Unemployment</div><div class="lab"><a class="sl" href="https://bdnews24.com/economy/x4iao9lhsm" target="_blank" rel="noopener noreferrer">官方失業率 · 2022</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=unemployment">3.6</span><span class="u">%</span></div><div class="note">無失業救濟，數字偏低</div></div>
-        <div class="kpi warn rv in" id="kpi-inf"><div class="en">Informal</div><div class="lab"><a class="sl" href="https://www.daily-sun.com/opinion/911116" target="_blank" rel="noopener noreferrer">非正式部門就業</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=informal">85</span><span class="u">%</span></div><div class="note">BBS 歷次調查約 84–85%</div></div>
+        <div class="kpi rv" id="kpi-pop"><div class="en">Population</div><div class="lab"><a class="sl" href="https://www.populationpyramids.org/bangladesh" target="_blank" rel="noopener noreferrer">總人口 · 2026 推估</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=population"></span><span class="u">百萬人</span></div><div class="note">聯合國人口展望</div></div>
+        <div class="kpi rv" id="kpi-age"><div class="en">Median Age</div><div class="lab"><a class="sl" href="https://www.populationpyramids.org/bangladesh" target="_blank" rel="noopener noreferrer">年齡中位數</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=median_age"></span><span class="u">歲</span></div><div class="note">全球平均約 31 歲</div></div>
+        <div class="kpi rv" id="kpi-lab"><div class="en">Workforce</div><div class="lab"><a class="sl" href="https://bdnews24.com/economy/x4iao9lhsm" target="_blank" rel="noopener noreferrer">就業人口 · 2022</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=labour_force"></span><span class="u">百萬人</span></div><div class="note">BBS 勞動力調查</div></div>
+        <div class="kpi rv" id="kpi-unemp"><div class="en">Unemployment</div><div class="lab"><a class="sl" href="https://bdnews24.com/economy/x4iao9lhsm" target="_blank" rel="noopener noreferrer">官方失業率 · 2022</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=unemployment"></span><span class="u">%</span></div><div class="note">無失業救濟，數字偏低</div></div>
+        <div class="kpi warn rv" id="kpi-inf"><div class="en">Informal</div><div class="lab"><a class="sl" href="https://www.daily-sun.com/opinion/911116" target="_blank" rel="noopener noreferrer">非正式部門就業</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=informal"></span><span class="u">%</span></div><div class="note">BBS 歷次調查約 84–85%</div></div>
       </div>
       <div class="charts">
-        <div class="panel rv in" id="age-card">
+        <div class="panel rv" id="age-card">
           <h3><a class="sl" href="https://www.populationpyramids.org/bangladesh" target="_blank" rel="noopener noreferrer">人口年齡分佈 · 2026（%）</a></h3>
           <p class="sub">聯合國人口展望 2024 推估</p>
-          <div class="chart" data-draw="age" data-source="age_structure" role="img" aria-label="0 至 14 歲、15 至 64 歲、65 歲以上人口比重堆疊條"><div class="stack"><div style="width: 27.3%; background: rgb(126, 212, 206);">27.3%</div><div style="width: 65.9%; background: rgb(254, 193, 62);">65.9%</div><div style="width: 6.8%; background: rgb(242, 110, 27);"></div></div><div class="legend"><span style="--sw: #7ED4CE;">0–14 歲<b data-source="age_structure" data-field="pct" data-where="group=0–14 歲">27.3%</b></span><span style="--sw: #FEC13E;">15–64 歲<b data-source="age_structure" data-field="pct" data-where="group=15–64 歲">65.9%</b></span><span style="--sw: #F26E1B;">65 歲以上<b data-source="age_structure" data-field="pct" data-where="group=65 歲以上">6.8%</b></span></div><div class="tt" hidden=""></div></div>
+          <div class="chart" data-draw="age" data-source="age_structure" role="img" aria-label="0 至 14 歲、15 至 64 歲、65 歲以上人口比重堆疊條"></div>
           <p class="foot">Z 世代約占 <b>29%</b>，<a class="sl" href="https://www.thedailystar.net/opinion/views/news/time-running-out-our-demographic-dividend-4220901" target="_blank" rel="noopener noreferrer">15–29 歲約 4,700 萬人</a>。</p>
         </div>
-        <div class="panel rv in" id="emp-card">
+        <div class="panel rv" id="emp-card">
           <h3><a class="sl" href="https://www.tbsnews.net/analysis/labour-force-survey-2022-stats-thought-612934?amp" target="_blank" rel="noopener noreferrer">就業比重 vs. GDP 比重（%）· 2022</a></h3>
-          <div class="legend" data-draw="emplegend"><span style="--sw: #FEC13E;">就業比重</span><span style="--sw: #7ED4CE;">GDP 比重</span></div>
-          <div class="chart" data-draw="employment" data-source="employment" role="img" aria-label="農業、工業、服務業的就業比重與 GDP 比重對照"><div class="row"><div class="l">農業</div><div class="track dual"><div class="bar" style="width: 45.33%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27));"></div><div class="bar" style="width: 11.7%; background: linear-gradient(90deg, rgb(126, 212, 206), rgb(99, 86, 213));"></div></div><div class="val duo"><div data-source="employment" data-field="emp_pct" data-where="sector=農業">45.33%</div><div data-source="employment" data-field="gdp_pct" data-where="sector=農業">11.7%</div></div></div><div class="row"><div class="l">工業</div><div class="track dual"><div class="bar" style="width: 17.02%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27));"></div><div class="bar" style="width: 35.3%; background: linear-gradient(90deg, rgb(126, 212, 206), rgb(99, 86, 213));"></div></div><div class="val duo"><div data-source="employment" data-field="emp_pct" data-where="sector=工業">17.02%</div><div data-source="employment" data-field="gdp_pct" data-where="sector=工業">35.3%</div></div></div><div class="row"><div class="l">服務業</div><div class="track dual"><div class="bar" style="width: 37.65%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27));"></div><div class="bar" style="width: 0%; background: linear-gradient(90deg, rgb(126, 212, 206), rgb(99, 86, 213));"></div></div><div class="val duo"><div data-source="employment" data-field="emp_pct" data-where="sector=服務業">37.65%</div><div>—</div></div></div><div class="tt" hidden=""></div></div>
+          <div class="legend" data-draw="emplegend"></div>
+          <div class="chart" data-draw="employment" data-source="employment" role="img" aria-label="農業、工業、服務業的就業比重與 GDP 比重對照"></div>
           <p class="foot">農業吸納近半就業卻只占約 12% GDP；服務業 GDP 比重未取得。</p>
         </div>
       </div>
@@ -408,50 +360,160 @@ html,body{margin:0;background:#0c0710;}
 
   <section class="sec alt" id="gambling">
     <div class="wrap">
-      <p class="eyebrow rv in">03 · Gambling Market</p>
-      <h2 class="rv in">博弈現況：<span class="hl">地下化、境外化</span></h2>
-      <p class="kicker rv in">沒有官方市場統計。玩家透過 VPN 連上境外網站，以 bKash、Nagad 等行動支付付款，代理再換成加密貨幣把錢轉出境外。</p>
+      <p class="eyebrow rv">03 · Gambling Market</p>
+      <h2 class="rv">博弈現況：<span class="hl">地下化、境外化</span></h2>
+      <p class="kicker rv">沒有官方市場統計。玩家透過 VPN 連上境外網站，以 bKash、Nagad 等行動支付付款，代理再換成加密貨幣把錢轉出境外。</p>
       <div class="kpis">
-        <div class="kpi warn rv in" id="kpi-outflow"><div class="en">Capital Outflow</div><div class="lab"><a class="sl" href="https://sigma.world/news/bangladesh-bank-directive-mfs-operators-gambling-transactions/" target="_blank" rel="noopener noreferrer">線上博弈資金外流（官員估計）</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=online_outflow">500</span><span class="u">億塔卡</span></div><div class="note">約 4.25 億美元，非官方統計</div></div>
-        <div class="kpi rv in" id="kpi-mfs"><div class="en">Mobile Money</div><div class="lab"><a class="sl" href="https://sigma.world/news/bangladesh-bank-directive-mfs-operators-gambling-transactions/" target="_blank" rel="noopener noreferrer">行動支付用戶</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=mfs_users">130</span><span class="u">百萬人以上</span></div><div class="note">博弈主要金流管道</div></div>
-        <div class="kpi rv in" id="kpi-casino"><div class="en">Land-based Casino</div><div class="lab"><a class="sl" href="https://www.tbsnews.net/bangladesh/crime/unlawful-casino-league" target="_blank" rel="noopener noreferrer">合法實體賭場</a></div><div class="num"><span class="v word">無</span></div><div class="note">2019 年掃蕩達卡俱樂部地下賭場；<a class="sl" href="https://www.thedailystar.net/node/1804759" target="_blank" rel="noopener noreferrer">「外國人專屬賭場」提案未落實</a></div></div>
+        <div class="kpi warn rv" id="kpi-outflow"><div class="en">Capital Outflow</div><div class="lab"><a class="sl" href="https://sigma.world/news/bangladesh-bank-directive-mfs-operators-gambling-transactions/" target="_blank" rel="noopener noreferrer">線上博弈資金外流（官員估計）</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=online_outflow"></span><span class="u">億塔卡</span></div><div class="note">約 4.25 億美元，非官方統計</div></div>
+        <div class="kpi rv" id="kpi-mfs"><div class="en">Mobile Money</div><div class="lab"><a class="sl" href="https://sigma.world/news/bangladesh-bank-directive-mfs-operators-gambling-transactions/" target="_blank" rel="noopener noreferrer">行動支付用戶</a></div><div class="num"><span class="v" data-draw="kpi" data-source="econ_kpi" data-field="value" data-where="key=mfs_users"></span><span class="u">百萬人以上</span></div><div class="note">博弈主要金流管道</div></div>
+        <div class="kpi rv" id="kpi-casino"><div class="en">Land-based Casino</div><div class="lab"><a class="sl" href="https://www.tbsnews.net/bangladesh/crime/unlawful-casino-league" target="_blank" rel="noopener noreferrer">合法實體賭場</a></div><div class="num"><span class="v word">無</span></div><div class="note">2019 年掃蕩達卡俱樂部地下賭場；<a class="sl" href="https://www.thedailystar.net/node/1804759" target="_blank" rel="noopener noreferrer">「外國人專屬賭場」提案未落實</a></div></div>
       </div>
       <div class="charts">
-        <div class="panel rv in" id="platform-card">
+        <div class="panel rv" id="platform-card">
           <h3><a class="sl" href="https://images.thedailystar.net/node/3899056" target="_blank" rel="noopener noreferrer">境外博弈平台年交易額估計（億塔卡）</a></h3>
           <p class="sub">刑事調查局（CID）2024 年估計</p>
-          <div class="chart" data-draw="platforms" data-source="gambling_platforms" role="img" aria-label="1xbet、Bet365、Mostbet、BetWinner、Betbuzz 年交易額估計長條圖"><div class="row"><div class="l">1xbet</div><div class="track"><div class="bar" style="width: 100%; background: linear-gradient(90deg, rgb(242, 110, 27), rgb(222, 25, 0));"></div></div><div class="val" data-source="gambling_platforms" data-field="tk_yi" data-where="platform=1xbet">26 億</div></div><div class="row"><div class="l">Bet365</div><div class="track"><div class="bar" style="width: 94.2308%; background: linear-gradient(90deg, rgb(242, 110, 27), rgb(222, 25, 0));"></div></div><div class="val" data-source="gambling_platforms" data-field="tk_yi" data-where="platform=Bet365">24.5 億</div></div><div class="row"><div class="l">Mostbet</div><div class="track"><div class="bar" style="width: 88.4615%; background: linear-gradient(90deg, rgb(242, 110, 27), rgb(222, 25, 0));"></div></div><div class="val" data-source="gambling_platforms" data-field="tk_yi" data-where="platform=Mostbet">23 億</div></div><div class="row"><div class="l">BetWinner</div><div class="track"><div class="bar" style="width: 53.8462%; background: linear-gradient(90deg, rgb(242, 110, 27), rgb(222, 25, 0));"></div></div><div class="val" data-source="gambling_platforms" data-field="tk_yi" data-where="platform=BetWinner">14 億</div></div><div class="row"><div class="l">Betbuzz</div><div class="track"><div class="bar" style="width: 51.1538%; background: linear-gradient(90deg, rgb(242, 110, 27), rgb(222, 25, 0));"></div></div><div class="val" data-source="gambling_platforms" data-field="tk_yi" data-where="platform=Betbuzz">13.3 億</div></div><div class="tt" hidden=""></div></div>
+          <div class="chart" data-draw="platforms" data-source="gambling_platforms" role="img" aria-label="1xbet、Bet365、Mostbet、BetWinner、Betbuzz 年交易額估計長條圖"></div>
         </div>
-        <div class="panel rv in" id="law-intro">
+        <div class="panel rv" id="law-intro">
           <h3><a class="sl" href="https://www.tbsnews.net/bangladesh/bangladesh-enacts-new-anti-online-gambling-law-1477991" target="_blank" rel="noopener noreferrer">《Gambling Prevention Act 2026》</a></h3>
           <p class="sub"><a class="sl" href="https://bdlaws.minlaw.gov.bd/act-1727.html" target="_blank" rel="noopener noreferrer">2026 年第 98 號法</a> · 2026-07-01 生效 · 國會一致通過</p>
           <p class="foot">取代 1867 年殖民時期舊法，第一次把線上博弈、運彩、虛擬賭場、加密貨幣博弈與 VPN 博弈寫進刑法框架，並賦予政府封鎖網站與凍結帳戶的權力。下方是七個重點。</p>
         </div>
       </div>
-      <div class="pillars" data-draw="lawpoints" data-source="law_points"><div class="pillar"><div class="no">01</div><h4><a class="sl" href="https://www.tbsnews.net/bangladesh/bangladesh-enacts-new-anti-online-gambling-law-1477991" target="_blank" rel="noopener noreferrer">線上投注／組頭</a></h4><p>最高 7 年徒刑、5,000 萬塔卡（Tk5 crore）罰金，或併罰</p></div><div class="pillar"><div class="no">02</div><h4><a class="sl" href="https://asianews.network/?p=284383" target="_blank" rel="noopener noreferrer">涵蓋範圍</a></h4><p>housy、賓果、彩券、骰子、撲克、紙牌、運彩、虛擬賭場、加密貨幣博弈、VPN 博弈</p></div><div class="pillar"><div class="no">03</div><h4><a class="sl" href="https://www.tbsnews.net/bangladesh/bangladesh-enacts-new-anti-online-gambling-law-1477991" target="_blank" rel="noopener noreferrer">金流</a></h4><p>經銀行、行動支付、hundi、加密貨幣移轉博弈所得，列為洗錢防制法前置犯罪</p></div><div class="pillar"><div class="no">04</div><h4><a class="sl" href="https://unb.com.bd/category/Bangladesh/parliament-passes-bill-to-tackle-online-gambling-betting/189540" target="_blank" rel="noopener noreferrer">法人責任</a></h4><p>有，公司可被追究刑責</p></div><div class="pillar"><div class="no">05</div><h4><a class="sl" href="https://sigma.world/news/bangladesh-gambling-act-2026/" target="_blank" rel="noopener noreferrer">執法權限</a></h4><p>可封鎖網站與 App、凍結銀行及行動支付帳戶</p></div><div class="pillar tbd"><div class="no">06</div><h4>廣告推廣</h4><p>據當地律師整理已納入規範（待查證條文）</p></div><div class="pillar tbd"><div class="no">07</div><h4><a class="sl" href="https://bdlaws.minlaw.gov.bd/act-1727.html" target="_blank" rel="noopener noreferrer">彩券豁免</a></h4><p>報導未說明政府／公益彩券是否豁免（待查證）</p></div></div>
+      <div class="pillars" data-draw="lawpoints" data-source="law_points"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="spectrum">
+    <div class="wrap">
+      <p class="eyebrow rv">04 · Legal Spectrum</p>
+      <h2 class="rv">合法 · 灰色 · 非法：<span class="hl">光譜上各有哪些社群與操作</span></h2>
+      <p class="kicker rv">合法區只剩國家彩券、有獎債券與受管制的賽馬；2026 年新法上路後，原本的灰色地帶大多已被劃入非法。非法區整理執法紀錄中的管道與生態鏈，作為內部分析用途；不附平台或群組的連結。</p>
+      <div class="charts spec3">
+        <div class="panel rv">
+          <span class="lvl chk">合法</span>
+          <h3 style="margin-top:10px">國家授權或法律明文例外</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://bdlaws.minlaw.gov.bd/act-11/section-3113.html" target="_blank" rel="noopener noreferrer">政府核准的彩券</a>：</b>刑法第 294A 條禁止私設彩券，但政府或經政府授權的彩券不在此限。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/thoughts/legality-lotteries-152368" target="_blank" rel="noopener noreferrer">有獎債券（Prize Bond）</a>：</b>政府發行、定期開獎，評論文章視其為合法的彩券形式。</li>
+            <li><b><a class="sl" href="https://bdlaws.minlaw.gov.bd/act-print-16.html" target="_blank" rel="noopener noreferrer">賽馬投注</a>：</b>1867 年舊法對特定條件下的賽馬投注設有例外；新法下是否延續<b>待查證</b>（<a class="sl" href="https://asgam.com/?p=138554" target="_blank" rel="noopener noreferrer">有產業媒體仍列為例外</a>）。</li>
+            <li><b><a class="sl" href="https://igda.org/chapters/bangladesh/" target="_blank" rel="noopener noreferrer">一般遊戲與電競社群</a>：</b>開發者聚會、電競賽事與手遊社群屬一般娛樂，不涉金錢投注。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <span class="lvl low">灰色（多已收緊）</span>
+          <h3 style="margin-top:10px">法律定義模糊或執法落差</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://lawsofbangladesh.github.io/laws/volume-1/act-details-16" target="_blank" rel="noopener noreferrer">技巧型遊戲</a>：</b>舊法豁免「技巧遊戲」；新法以「類似遊戲」擴大涵蓋，能否主張技巧豁免<b>待查證</b>。</li>
+            <li><b><a class="sl" href="https://www.thedailystar.net/tech-startup/news/betting-ads-target-bangladeshi-gamers-despite-ban-study-finds-3743711" target="_blank" rel="noopener noreferrer">免費休閒遊戲內的博弈廣告</a>：</b>Ludo、運動、模擬類熱門手遊透過廣告聯播網出現借殼博弈廣告；遊戲本身合法，廣告違法。</li>
+            <li><b><a class="sl" href="https://www.scmp.com/week-asia/people/article/3212285/dhakas-poor-bet-their-bottom-dollars-ludo-cost-living-surges-amid-ukraine-war" target="_blank" rel="noopener noreferrer">Ludo 小額對賭</a>：</b>合法遊戲 App 被當作玩家間私下對賭工具，常見於達卡低收入勞工。</li>
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">自稱「運動或遊戲 App」的境外平台</a>：</b>以運動、遊戲 App 包裝，伺服器在境外；新法生效後已屬非法。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <span class="lvl no">非法（已遭查禁）</span>
+          <h3 style="margin-top:10px">執法機關已封鎖或查緝的管道</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://www.dhakatribune.com/bangladesh/295616/btrc-blocks-331-gambling-betting-websites" target="_blank" rel="noopener noreferrer">博弈網站</a>：</b>電信管理局一次封鎖 331 個網站，此前已封鎖約 6,000 個。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/node/511142" target="_blank" rel="noopener noreferrer">Google Play 上的 App</a>：</b>電信管理局通報 150 個博弈 App，Google 下架其中 14 個。</li>
+            <li><b><a class="sl" href="https://online-d11.thedailystar.net/business/telecom/news/331-betting-sites-blocked-3139536" target="_blank" rel="noopener noreferrer">Facebook 與 YouTube 推廣影片</a>：</b>同一波行動移除 17 個 Facebook、17 個 YouTube 連結，含推廣與「教學」內容。</li>
+            <li><b><a class="sl" href="https://www.dhakatribune.com/bangladesh/394533/btrc-holds-meeting-to-curb-online-gambling" target="_blank" rel="noopener noreferrer">NTMC 追蹤的 App</a>：</b>國家通訊監控中心列出 123 個 App，並把廣告入口網站列為目標。</li>
+            <li><b><a class="sl" href="https://bdnews24.com/bangladesh/38a23b45c8a2" target="_blank" rel="noopener noreferrer">CID 點名網站（2026）</a>：</b>刑事調查局 2026 年公布 116 個網站。</li>
+            <li><b><a class="sl" href="https://www.bssnews.net/others/389782" target="_blank" rel="noopener noreferrer">行動支付代理</a>：</b>代理帳戶、銀行與加密錢包被列為查緝重點。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/node/1542301" target="_blank" rel="noopener noreferrer">人頭 SIM 與帳戶</a>：</b>以代理 SIM 與人頭帳戶收款的集團，14 人被捕。</li>
+            <li><b><a class="sl" href="https://www.dhakatribune.com/bangladesh/crime/418369/online-gambling-site-admin-arrested" target="_blank" rel="noopener noreferrer">平台虛擬幣「超級代理」</a>：</b>經營平台虛擬幣兌換的管理者被捕。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/node/488210" target="_blank" rel="noopener noreferrer">加密貨幣換匯</a>：</b>CID 查出經由加密貨幣交易所把賭資換成美元外移。</li>
+            <li><b><a class="sl" href="https://en.prothomalo.com/bangladesh/f311bhwnv1" target="_blank" rel="noopener noreferrer">政府網站被植入博弈頁</a>：</b>11 個 gov.bd 網站共 3,295 個頁面被用來導流。</li>
+            <li><b><a class="sl" href="https://www.ucanews.com/news/bangladeshs-moral-police-turn-the-screw/84604" target="_blank" rel="noopener noreferrer">直播與短影音平台</a>：</b>2019 年封鎖 2,235 個博弈網站，同時封鎖 TikTok 與 Bigo（後恢復）。</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-h rv">非法生態鏈：執法與調查紀錄中的運作方式</h3>
+      <p class="dim rv" style="margin-top:8px">依新聞與研究機構揭露的案件整理，用於內部分析與主管簡報；描述的是已被查獲的模式，不是操作建議。</p>
+      <div class="charts chain4">
+        <div class="panel rv">
+          <span class="lvl no">① 獲客</span>
+          <h3 style="margin-top:10px">廣告與導流</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">社群與影音廣告</a>：</b>Facebook、YouTube、通訊軟體，以及盜版影片與成人網站上的廣告；搭配推薦獎金與網紅。</li>
+            <li><b><a class="sl" href="https://en.dismislab.com/thousands-of-gambling-ads-target-bangladeshi-audience-on-facebook-violating-rules/" target="_blank" rel="noopener noreferrer">空殼粉專</a>：</b>無貼文、無追蹤者的粉專專門投放博弈廣告，部分持續數月到一年。</li>
+            <li><b><a class="sl" href="https://www.thedailystar.net/tech-startup/news/deepfake-videos-exploit-bangladeshi-figures-facebook-gambling-ads-3770366" target="_blank" rel="noopener noreferrer">深偽代言</a>：</b>偽造政府首長、新聞主播與板球明星背書。</li>
+            <li><b><a class="sl" href="https://en.dismislab.com/?p=7141" target="_blank" rel="noopener noreferrer">遊戲內借殼廣告</a>：</b>透過廣告聯播網出現在熱門手遊中，偽裝成一般遊戲或 App。</li>
+            <li><b><a class="sl" href="https://en.prothomalo.com/bangladesh/f311bhwnv1" target="_blank" rel="noopener noreferrer">政府網站 SEO 寄生</a>：</b>被入侵的 gov.bd 網站頁面用來導流到博弈站。</li>
+            <li><b><a class="sl" href="https://www.thedailystar.net/tech-startup/news/fake-groom-wanted-fb-posts-lure-users-gambling-sites-research-finds-3724861" target="_blank" rel="noopener noreferrer">假徵婚貼文</a>：</b>以聯盟推薦碼把流量導向博弈或外匯網站。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <span class="lvl no">② 入金</span>
+          <h3 style="margin-top:10px">代理與行動支付</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">行動支付與在地代理</a>：</b>以行動支付帳戶、銀行轉帳與在地代理收款，再快速分散到多個帳戶。</li>
+            <li><b><a class="sl" href="https://www.jagonews24.com/en/national/news/86873" target="_blank" rel="noopener noreferrer">鄉鎮代理網絡</a>：</b>代理在城鎮與村莊經營網絡，經手行動支付交易。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/node/1542301" target="_blank" rel="noopener noreferrer">人頭 SIM 與帳戶</a>：</b>以代理 SIM 和他人身分開戶收款。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811" target="_blank" rel="noopener noreferrer">帳戶凍結</a>：</b>金融情報單位累計凍結數萬個行動支付帳戶。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <span class="lvl no">③ 留存</span>
+          <h3 style="margin-top:10px">遊戲體驗與詐騙模式</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">先贏後套</a>：</b>新玩家先拿到小額獲利，之後出金延遲、帳號受限或被要求再付款。</li>
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">包裝成運動或遊戲 App</a>：</b>伺服器在境外，以運動或遊戲 App 名義上架與宣傳。</li>
+            <li><b><a class="sl" href="https://www.dhakatribune.com/bangladesh/crime/418369/online-gambling-site-admin-arrested" target="_blank" rel="noopener noreferrer">平台虛擬幣</a>：</b>以平台虛擬幣與「超級代理」做兌換層。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <span class="lvl no">④ 出金外流</span>
+          <h3 style="margin-top:10px">換匯與洗錢</h3>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://www.tbsnews.net/node/488210" target="_blank" rel="noopener noreferrer">加密貨幣</a>：</b>賭資在平台錢包轉成 USDT，再經交易所換美元外移。</li>
+            <li><b><a class="sl" href="https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811" target="_blank" rel="noopener noreferrer">地下匯兌</a>：</b>凍結帳戶與 hundi 地下匯兌網絡相關。</li>
+            <li><b><a class="sl" href="https://thefinancialexpress.com.bd/public/national/three-betwinner-agents-smuggle-tk-40m-out-of-bangladesh-in-four-months-1662117942" target="_blank" rel="noopener noreferrer">代理佣金外流</a>：</b>三名代理四個月移出約 4,000 萬塔卡。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="charts">
+        <div class="panel rv">
+          <h3><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">媒體點名的境外平台</a></h3>
+          <p class="sub">2026-08 報導列出，在孟加拉均屬非法經營</p>
+          <p class="foot">1xBet、Melbet、Nagad88、Crickex、Jeetbuzz、Betwinner、22Bet、Mostbet、Betjili。另有 <a class="sl" href="https://en.dismislab.com/?p=7141" target="_blank" rel="noopener noreferrer">1XBet、Babu88、Batery</a> 被研究點名在遊戲內投放借殼廣告。報導強調行動支付業者是遭犯罪濫用，並非業者違規。</p>
+        </div>
+        <div class="panel rv">
+          <h3>需求與規模訊號</h3>
+          <p class="sub">非官方數據，用於判斷規模量級</p>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">達卡 18–30 歲參與率</a>：</b>當地研究顯示約 32% 曾以某種形式參與線上博弈。</li>
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">每人每月損失</a>：</b>平均約 5,000–50,000 塔卡。</li>
+            <li><b><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">社群博弈頁面</a>：</b>超過 500 個。</li>
+            <li><b><a class="sl" href="https://www.seoptimer.com/top-google-searches/bangladesh" target="_blank" rel="noopener noreferrer">品牌名稱搜尋量</a>：</b>第三方工具估計 1xbet、777bd 每月各約 122 萬次搜尋，與板球賽事、天氣同級；資料月份未標示，<b>待查證</b>。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="dim rv" style="margin-top:10px">非法區資料來自新聞與研究機構，作為風險辨識與內部簡報用途；非法律意見。</p>
     </div>
   </section>
 
   <section class="sec deep" id="illegal">
     <div class="wrap">
-      <p class="eyebrow rv in">03b · Illegal Market</p>
-      <h2 class="rv in">非法市場：<span class="hl">玩家都在玩什麼</span></h2>
-      <p class="kicker rv in">主力是板球投注和 Aviator 這類 crash 快速遊戲，老虎機和南亞牌桌緊跟在後；捕魚機在這裡不是主流，和東南亞市場很不一樣。</p>
+      <p class="eyebrow rv">05 · Illegal Market</p>
+      <h2 class="rv">非法市場：<span class="hl">玩家都在玩什麼</span></h2>
+      <p class="kicker rv">主力是板球投注和 Aviator 這類 crash 快速遊戲，老虎機和南亞牌桌緊跟在後；捕魚機在這裡不是主流，和東南亞市場很不一樣。</p>
       <div class="kpis">
-        <div class="kpi rv in" id="kpi-pl-gov"><div class="en">Players · Gov</div><div class="lab"><a class="sl" href="https://images.thedailystar.net/node/3641826" target="_blank" rel="noopener noreferrer">參與人數（政府說法）</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=players_gov">500</span><span class="u">萬人</span></div><div class="note">ICT 部長級官員公開說法</div></div>
-        <div class="kpi rv in" id="kpi-pl-ind"><div class="en">Players · Industry</div><div class="lab"><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">玩家數（產業估計，2024）</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=players_ind">1,500</span><span class="u">萬人</span></div><div class="note">方法未公開，與政府數字落差大</div></div>
-        <div class="kpi rv in" id="kpi-pl-age"><div class="en">Age 18–30</div><div class="lab"><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">18–30 歲占活躍玩家</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=age_18_30">40</span><span class="u">%</span></div><div class="note">產業估計</div></div>
-        <div class="kpi rv in" id="kpi-pl-male"><div class="en">Male</div><div class="lab"><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">男性占比</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=male">70</span><span class="u">%</span></div><div class="note">產業估計；行動裝置流量過半</div></div>
+        <div class="kpi rv" id="kpi-pl-gov"><div class="en">Players · Gov</div><div class="lab"><a class="sl" href="https://images.thedailystar.net/node/3641826" target="_blank" rel="noopener noreferrer">參與人數（政府說法）</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=players_gov"></span><span class="u">萬人</span></div><div class="note">ICT 部長級官員公開說法</div></div>
+        <div class="kpi rv" id="kpi-pl-ind"><div class="en">Players · Industry</div><div class="lab"><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">玩家數（產業估計，2024）</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=players_ind"></span><span class="u">萬人</span></div><div class="note">方法未公開，與政府數字落差大</div></div>
+        <div class="kpi rv" id="kpi-pl-age"><div class="en">Age 18–30</div><div class="lab"><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">18–30 歲占活躍玩家</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=age_18_30"></span><span class="u">%</span></div><div class="note">產業估計</div></div>
+        <div class="kpi rv" id="kpi-pl-male"><div class="en">Male</div><div class="lab"><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">男性占比</a></div><div class="num"><span class="v" data-draw="prof" data-source="player_profile" data-field="value" data-where="key=male"></span><span class="u">%</span></div><div class="note">產業估計；行動裝置流量過半</div></div>
       </div>
-      <div class="games" data-draw="games" data-source="game_types"><div class="gcard top"><div class="heat"><span class="dots" aria-label="熱度 5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lv">最高</span></div><h4><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">運動投注（以板球為主）</a></h4><p>BPL、IPL 與國際賽期間投注最熱；境外平台以板球盤口為核心，足球、卡巴迪次之</p><div class="src">來源：iGamingToday 產業報告、當地媒體</div></div><div class="gcard"><div class="heat"><span class="dots" aria-label="熱度 4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="lv">高</span></div><h4><a class="sl" href="https://nubiapage.com/top-casino-games-you-can-play-at-krikya-in-bangladesh/" target="_blank" rel="noopener noreferrer">Crash 快速遊戲（Aviator 等）</a></h4><p>多數境外平台設獨立分類，並以 Aviator 免費投注作為新客促銷</p><div class="src">來源：境外平台與聯盟網站內容（非獨立統計）</div></div><div class="gcard"><div class="heat"><span class="dots" aria-label="熱度 4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="lv">高</span></div><h4><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">老虎機 Slot</a></h4><p>產業報告列為線上娛樂城參與度最高的類別；JILI、Pragmatic Play 等供應商內容常見</p><div class="src">來源：iGamingToday 產業報告（未提供占比）</div></div><div class="gcard"><div class="heat"><span class="dots" aria-label="熱度 3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="lv">中高</span></div><h4><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">真人荷官／南亞牌桌</a></h4><p>Andar Bahar、Teen Patti、Dragon Tiger 等南亞玩家熟悉的牌桌</p><div class="src">來源：iGamingToday 產業報告、平台遊戲清單</div></div><div class="gcard"><div class="heat"><span class="dots" aria-label="熱度 3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="lv">中</span></div><h4><a class="sl" href="https://www.thedailystar.net/news/bangladesh/news/online-gaming-site-indian-firm-sells-poker-chips-instead-3151186" target="_blank" rel="noopener noreferrer">線上牌類／撲克籌碼</a></h4><p>反恐暨跨國犯罪單位（CTTC）查獲印度公司以虛擬撲克籌碼經代理販售，約 16.8 億塔卡流出</p><div class="src">來源：The Daily Star</div></div><div class="gcard"><div class="heat"><span class="dots" aria-label="熱度 2 / 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="lv">低至中（證據有限）</span></div><h4><a class="sl" href="https://europeangaming.eu/portal/latest-news/2025/09/08/190979/8mbets-online-casino-bangladesh-announces-a-mobile-first-upgrade-centered-on-its-casino-app-and-an-expanded-game-lineup-for-local-players/" target="_blank" rel="noopener noreferrer">捕魚機 Fishing</a></h4><p>部分平台大廳設有捕魚分類，但查無公開資料顯示是主要類別</p><div class="src">來源：平台公告；待進一步查證</div></div><div class="gcard"><div class="heat"><span class="dots" aria-label="熱度 2 / 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="lv">待觀察</span></div><h4><a class="sl" href="https://images.thedailystar.net/node/3899056" target="_blank" rel="noopener noreferrer">遊戲幣／社交型博弈</a></h4><p>金融情報單位（BFIU）2021-22 年報：半年約 59 萬美元匯往馬來西亞公司購買遊戲幣</p><div class="src">來源：The Daily Star 引述 BFIU</div></div></div>
-      <p class="dim rv in" style="margin-top:10px">熱度條是依公開資料所做的定性評估（1–5），不是統計數據；多數遊戲層面的資訊來自境外平台與聯盟行銷網站，可信度有限。</p>
+      <div class="games" data-draw="games" data-source="game_types"></div>
+      <p class="dim rv" style="margin-top:10px">熱度條是依公開資料所做的定性評估（1–5），不是統計數據；多數遊戲層面的資訊來自境外平台與聯盟行銷網站，可信度有限。</p>
       <div class="charts">
-        <div class="panel rv in" id="operator-card">
+        <div class="panel rv" id="operator-card">
           <h3><a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">境外平台市占估計</a></h3>
           <p class="sub">iGamingToday 產業報告的估計區間；報告自承精確數字難以取得</p>
-          <div class="chart" data-draw="operators" data-source="operators_share" role="img" aria-label="1xBet、Baji、BetWinner、MostBet、Bet365 市占估計區間長條圖"><div class="row"><div class="l">1xBet（國際）</div><div class="track"><div class="bar" style="width: 91.6667%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="operators_share" data-field="share" data-where="operator=1xBet">25–30%</div></div><div class="row"><div class="l">Baji（在地）</div><div class="track"><div class="bar" style="width: 58.3333%; background: linear-gradient(90deg, rgb(126, 212, 206), rgb(99, 86, 213));"></div></div><div class="val" data-source="operators_share" data-field="share" data-where="operator=Baji">15–20%</div></div><div class="row"><div class="l">BetWinner（國際）</div><div class="track"><div class="bar" style="width: 58.3333%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="operators_share" data-field="share" data-where="operator=BetWinner">15–20%</div></div><div class="row"><div class="l">MostBet（國際）</div><div class="track"><div class="bar" style="width: 41.6667%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="operators_share" data-field="share" data-where="operator=MostBet">10–15%</div></div><div class="row"><div class="l">Bet365（國際）</div><div class="track"><div class="bar" style="width: 25%; background: linear-gradient(90deg, rgb(254, 193, 62), rgb(242, 110, 27) 55%, rgb(204, 23, 0));"></div></div><div class="val" data-source="operators_share" data-field="share" data-where="operator=Bet365">5–10%</div></div><div class="tt" hidden=""></div></div>
+          <div class="chart" data-draw="operators" data-source="operators_share" role="img" aria-label="1xBet、Baji、BetWinner、MostBet、Bet365 市占估計區間長條圖"></div>
         </div>
-        <div class="panel rv in" id="insight-card">
+        <div class="panel rv" id="insight-card">
           <h3>對遊戲內容供應商的意涵</h3>
           <p class="sub">研判，非法律意見</p>
           <ul class="insight">
@@ -464,151 +526,218 @@ html,body{margin:0;background:#0c0710;}
     </div>
   </section>
 
+  <section class="sec alt" id="players">
+    <div class="wrap">
+      <p class="eyebrow rv">06 · Player Profile</p>
+      <h2 class="rv">玩家側寫：<span class="hl">年輕男性為主，從大學生延伸到鄉村與勞工</span></h2>
+      <p class="kicker rv">孟加拉沒有官方的博弈人口統計。以下是學術研究、媒體調查與社群平台人口資料拼出的輪廓，樣本小、方法不一，應視為方向而非精確數字。</p>
+      <div class="kpis">
+        <div class="kpi rv"><div class="en">Addicted (reported)</div><div class="lab"><a class="sl" href="https://unb.com.bd/news/tag/120729" target="_blank" rel="noopener noreferrer">沉迷人數（媒體彙整）</a></div><div class="num"><span class="v">500</span><span class="u">萬人</span></div><div class="note">「各報報導」約 50 lakh，非調查數據</div></div>
+        <div class="kpi rv"><div class="en">Facebook · Male</div><div class="lab"><a class="sl" href="https://napoleoncat.com/stats/social-media-users-in-bangladesh/" target="_blank" rel="noopener noreferrer">Facebook 用戶男性占比</a></div><div class="num"><span class="v">62.5</span><span class="u">%</span></div><div class="note">NapoleonCat；觸及面參考</div></div>
+        <div class="kpi rv"><div class="en">Facebook · 18–24</div><div class="lab"><a class="sl" href="https://napoleoncat.com/stats/social-media-users-in-bangladesh/" target="_blank" rel="noopener noreferrer">Facebook 最大年齡層</a></div><div class="num"><span class="v">39.5</span><span class="u">%</span></div><div class="note">18–24 歲；Instagram 同年齡層約 54%</div></div>
+        <div class="kpi warn rv"><div class="en">Daily via banks</div><div class="lab"><a class="sl" href="https://www.dhakatribune.com/bangladesh/380235/bangladesh-caught-in-gambling-wave" target="_blank" rel="noopener noreferrer">每日經銀行的博弈交易</a></div><div class="num"><span class="v">3–5</span><span class="u">千萬塔卡</span></div><div class="note">僅銀行管道，不含行動支付</div></div>
+      </div>
+      <h3 class="sub-h rv">四類主要族群</h3>
+      <div class="paths">
+        <div class="path rv"><span class="lvl chk">學生</span><h4><a class="sl" href="https://www.cambridge.org/engage/coe/article-details/64a349fdba3e99daef76a046" target="_blank" rel="noopener noreferrer">大學生（18–25 歲）</a></h4><p>錫爾赫特大學生研究指出板球投注動機以賺錢為主；<a class="sl" href="https://vu.edu.bd/publications/1464/online-betting-addiction-in-higher-education-effects-on-academic-and-mental-health" target="_blank" rel="noopener noreferrer">私立大學研究</a>關注學業與心理影響；另有 <a class="sl" href="https://data.mendeley.com/datasets/bj9sbbndyd/1" target="_blank" rel="noopener noreferrer">Z 世代投注意圖資料集</a>。</p></div>
+        <div class="path rv"><span class="lvl no">鄉村青少年</span><h4><a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">鄉村青少年與失業青年</a></h4><p>媒體報導境外平台深入偏遠村莊；<a class="sl" href="https://en.dismislab.com/gambling-ads-persist-on-meta-now-boosted-by-ai-videos/" target="_blank" rel="noopener noreferrer">Dismislab</a>指廣告鎖定貧窮、失業青年。包含未成年人，屬最高風險族群。</p></div>
+        <div class="path rv"><span class="lvl low">勞工</span><h4><a class="sl" href="https://www.scmp.com/week-asia/people/article/3212285/dhakas-poor-bet-their-bottom-dollars-ludo-cost-living-surges-amid-ukraine-war" target="_blank" rel="noopener noreferrer">日薪與低收入勞工</a></h4><p>人力車夫、建築工、清潔工、保全以 Ludo App 小額對賭；<a class="sl" href="https://en.ittefaq.com.bd/9939/a-growing-threat-to-bangladeshi-youth" target="_blank" rel="noopener noreferrer">Ittefaq</a>也提到小店主。</p></div>
+        <div class="path rv"><span class="lvl low">跨階層</span><h4><a class="sl" href="https://en.ittefaq.com.bd/11730/online-gambling-bet-now-cry-later" target="_blank" rel="noopener noreferrer">學生到嘟嘟車司機</a></h4><p>2026 年報導描述參與者橫跨大學生、嘟嘟車司機甚至中小學生，動機是「快速致富」。</p></div>
+      </div>
+      <div class="charts">
+        <div class="panel rv">
+          <h3>行為特徵</h3>
+          <p class="sub">媒體與研究反覆出現的共同點</p>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://unb.com.bd/category/Special/online-gambling-a-dangerous-addiction-for-bangladeshs-youths/148660" target="_blank" rel="noopener noreferrer">從運動切入</a>：</b>板球、足球迷自認懂球而下注，再延伸到 Ludo 與賭場遊戲。</li>
+            <li><b><a class="sl" href="https://www.jagonews24.com/en/national/news/86873" target="_blank" rel="noopener noreferrer">朋友與網紅帶入</a>：</b>多數人出於好奇，由朋友或社群網紅推薦開始。</li>
+            <li><b><a class="sl" href="https://en.wikipedia.org/wiki/Gambling_in_Bangladesh" target="_blank" rel="noopener noreferrer">BPL 帶動</a>：</b>2012 年孟加拉超級聯賽後線上運彩明顯增加。</li>
+            <li><b><a class="sl" href="https://www.dhakatribune.com/bangladesh/nation/421581/online-gambling-spreads-families-pay-the-price" target="_blank" rel="noopener noreferrer">家庭代價</a>：</b>2026 年 10 月報導：賣地、借債、家庭積蓄流失。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <h3>對品牌的解讀</h3>
+          <p class="sub">研判，非法律意見</p>
+          <ul class="insight">
+            <li><b>受眾高度重疊：</b>博弈受害族群與一般手遊、電競受眾都以 18–24 歲男性為主，品牌一旦和博弈內容同框，很難切割。</li>
+            <li><b>未成年風險：</b>中小學生與鄉村青少年被反覆報導，任何可能觸及未成年人的露出都是最高敏感度。</li>
+            <li><b>資料缺口：</b>沒有官方的年齡、職業分布統計；正式決策前若需要量化，應委託當地研究機構做合規調查。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec deep" id="traffic">
+    <div class="wrap">
+      <p class="eyebrow rv">07 · Search, Social &amp; GEO</p>
+      <h2 class="rv">流量版圖：<span class="hl">Google 與 Facebook 幾乎壟斷入口</span></h2>
+      <p class="kicker rv">搜尋看 Google，社群看 Facebook，AI 助理看 ChatGPT。以下只整理一般流量與聲量環境；博弈關鍵字清單屬於針對禁止市場的推廣素材，這份報告不提供。</p>
+      <div class="kpis">
+        <div class="kpi rv"><div class="en">Internet users</div><div class="lab"><a class="sl" href="https://datareportal.com/reports/digital-2026-bangladesh" target="_blank" rel="noopener noreferrer">網路用戶 · 2025-10</a></div><div class="num"><span class="v">82.8</span><span class="u">百萬人</span></div><div class="note">DataReportal Digital 2026</div></div>
+        <div class="kpi rv"><div class="en">Social identities</div><div class="lab"><a class="sl" href="https://datareportal.com/reports/digital-2027-bangladesh" target="_blank" rel="noopener noreferrer">社群帳號身分 · 2026-10</a></div><div class="num"><span class="v">68.3</span><span class="u">百萬</span></div><div class="note">DataReportal Digital 2027</div></div>
+        <div class="kpi rv"><div class="en">Google share</div><div class="lab"><a class="sl" href="https://gs.statcounter.com/search-engine-market-share/all/bangladesh" target="_blank" rel="noopener noreferrer">Google 搜尋市占</a></div><div class="num"><span class="v">97–98</span><span class="u">%</span></div><div class="note">StatCounter 2026 年各月</div></div>
+        <div class="kpi rv"><div class="en">Facebook share</div><div class="lab"><a class="sl" href="https://gs.statcounter.com/social-media-stats/all/bangladesh" target="_blank" rel="noopener noreferrer">Facebook 社群流量占比</a></div><div class="num"><span class="v">84.3</span><span class="u">%</span></div><div class="note">StatCounter 2026-06；YouTube 7.8%</div></div>
+        <div class="kpi rv"><div class="en">ChatGPT share</div><div class="lab"><a class="sl" href="https://gs.statcounter.com/ai-chatbot-market-share/all/bangladesh" target="_blank" rel="noopener noreferrer">AI 聊天機器人市占</a></div><div class="num"><span class="v">76.9</span><span class="u">%</span></div><div class="note">2026-08；Gemini 18.8%</div></div>
+      </div>
+      <div class="charts">
+        <div class="panel rv">
+          <h3>搜尋與社群</h3>
+          <p class="sub">一般流量環境</p>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://gs.statcounter.com/platform-market-share/search-engine/bangladesh" target="_blank" rel="noopener noreferrer">行動優先</a>：</b>搜尋流量約一半來自行動裝置。</li>
+            <li><b><a class="sl" href="https://napoleoncat.com/stats/social-media-users-in-bangladesh/" target="_blank" rel="noopener noreferrer">Facebook 規模</a>：</b>用戶約 7,200 萬至 7,700 萬，Instagram 約 1,100 萬至 1,300 萬。</li>
+            <li><b><a class="sl" href="https://trends.google.com/trending?geo=BD&hl=en-US" target="_blank" rel="noopener noreferrer">熱門搜尋</a>：</b>Google Trends 即時趨勢以板球賽事、手機、天氣與時事為主；<a class="sl" href="https://www.seoptimer.com/top-google-searches/bangladesh" target="_blank" rel="noopener noreferrer">第三方關鍵字工具</a>的高搜尋量清單中也出現境外博弈品牌名稱，反映需求存在。</li>
+            <li><b><a class="sl" href="https://worldbank.github.io/bangladesh-crisis-economic-monitoring/notebooks/google-trends/google-trends-api.html" target="_blank" rel="noopener noreferrer">研究用趨勢資料</a>：</b>世界銀行以 Google Trends 追蹤物價、匯率等民生議題，可作為方法參考。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <h3>GEO：生成式 AI 搜尋</h3>
+          <p class="sub">起步階段，城市年輕族群為主</p>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://futurestartup.com/2026/09/28/bangladesh-has-barely-started-using-ai/" target="_blank" rel="noopener noreferrer">普及度仍低</a>：</b>Gallup 調查只有約 10% 成年人用過 AI，近三分之二不知道 AI。</li>
+            <li><b><a class="sl" href="https://www.thedailystar.net/business/news/90-people-use-ai-some-form-44-work-3889451" target="_blank" rel="noopener noreferrer">連網族群高度使用</a>：</b>Telenor Asia 調查 1,000 名連網者，約九成以某種形式使用 AI，社群是最大用途。</li>
+            <li><b><a class="sl" href="https://gs.statcounter.com/ai-chatbot-market-share/mobile/bangladesh" target="_blank" rel="noopener noreferrer">行動端 ChatGPT 更強</a>：</b>行動端 ChatGPT 市占約 85%（2026-07）。</li>
+            <li><b>品牌意涵：</b>GEO 可用於合法遊戲與電競品牌的知名度經營；AI 助理同樣遵循各平台的博弈內容政策，不應作為禁止市場的導流管道。</li>
+          </ul>
+        </div>
+        <div class="panel rv">
+          <h3>平台政策與執法</h3>
+          <p class="sub">廣告平台在孟加拉禁止博弈廣告</p>
+          <ul class="insight">
+            <li><b><a class="sl" href="https://www.tbsnews.net/bangladesh/ai-generated-videos-fuel-surge-gambling-ads-bangladesh-despite-meta-ban-report-1225521" target="_blank" rel="noopener noreferrer">Meta</a>：</b>政策禁止在孟加拉投放博弈廣告，Dismislab 仍在單日找到 4,161 則、連到 225 個粉專。</li>
+            <li><b><a class="sl" href="https://www.thedailystar.net/tech-startup/news/betting-ads-target-bangladeshi-gamers-despite-ban-study-finds-3743711" target="_blank" rel="noopener noreferrer">Google</a>：</b>博弈廣告僅限特定國家的認證廣告主，孟加拉不在名單內。</li>
+            <li><b><a class="sl" href="https://sigma.world/?p=1179235" target="_blank" rel="noopener noreferrer">政府要求</a>：</b>國家網路安全局要求電信業者、AdSense 與 Meta Ads 配合過濾博弈廣告，並呼籲網紅不要接案。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="journey">
     <div class="wrap">
-      <p class="eyebrow rv in">04 · Timeline</p>
-      <h2 class="rv in">法規與政治時間軸</h2>
-      <p class="kicker rv in">從殖民時期舊法到 2026 年新法，禁賭的方向從未改變，只是越收越緊。</p>
-      <div class="journey" data-draw="timeline" data-source="law_timeline"><div class="stop"><div class="date">1867</div><h3><a class="sl" href="https://bdlaws.minlaw.gov.bd/act-print-16.html" target="_blank" rel="noopener noreferrer">Public Gambling Act 施行（殖民時期法律，主要規範實體賭場）</a></h3></div><div class="stop"><div class="date">1972</div><h3><a class="sl" href="https://www.albawaba.com/opinion/rise-and-fall-casinos-bangladesh-1311888" target="_blank" rel="noopener noreferrer">憲法第 18(2) 條：國家應採取有效措施防止賭博</a></h3></div><div class="stop"><div class="date">2019-09</div><h3><a class="sl" href="https://www.tbsnews.net/bangladesh/crime/unlawful-casino-league" target="_blank" rel="noopener noreferrer">達卡體育俱樂部地下賭場大掃蕩；觀光部提「外國人專屬賭場」，BNP 公開反對</a></h3></div><div class="stop"><div class="date">2025</div><h3><a class="sl" href="https://www.thedailystar.net/tech-startup/news/nationwide-crackdown-begins-online-gambling-and-betting-3904846" target="_blank" rel="noopener noreferrer">Cyber Security Ordinance 2025 納入線上博弈罰則</a></h3></div><div class="stop"><div class="date">2026-02-17</div><h3><a class="sl" href="https://www.pbs.org/newshour/world/new-bangladesh-prime-minister-sworn-in-after-partys-landslide-win" target="_blank" rel="noopener noreferrer">BNP 勝選，Tarique Rahman 就任總理</a></h3></div><div class="stop key"><div class="date">2026-06-30</div><h3><a class="sl" href="https://asianews.network/?p=284383" target="_blank" rel="noopener noreferrer">國會一致通過 Gambling Prevention Act 2026</a></h3></div><div class="stop key"><div class="date">2026-07-01</div><h3><a class="sl" href="https://www.tbsnews.net/bangladesh/bangladesh-enacts-new-anti-online-gambling-law-1477991" target="_blank" rel="noopener noreferrer">新法生效（2026 年第 98 號法），1867 年舊法廢止</a></h3></div><div class="stop"><div class="date">2026-10-29</div><h3><a class="sl" href="https://www.bssnews.net/news/440232" target="_blank" rel="noopener noreferrer">聯合國大會通過 LDC 畢業延後至 2029-11-24</a></h3></div></div>
+      <p class="eyebrow rv">08 · Timeline</p>
+      <h2 class="rv">法規與政治時間軸</h2>
+      <p class="kicker rv">從殖民時期舊法到 2026 年新法，禁賭的方向從未改變，只是越收越緊。</p>
+      <div class="journey" data-draw="timeline" data-source="law_timeline"></div>
     </div>
   </section>
 
   <section class="sec alt" id="entry">
     <div class="wrap">
-      <p class="eyebrow rv in">05 · Market Entry</p>
-      <h2 class="rv in">市場進入路徑評估</h2>
-      <p class="verdict rv in">針對孟加拉居民的現金博弈營運與推廣，目前不具備可確認的合法進場條件。JDB 的下一步是釐清准入、驗證商品需求，並在確認合法的市場累積品牌與產品證據；下方將這些準備工作轉成可執行的切入觀點。</p>
-      <div class="paths" data-draw="entry" data-source="entry_paths"><div class="path"><span class="lvl no">不可行</span><h4><a class="sl" href="https://www.tbsnews.net/bangladesh/bangladesh-enacts-new-anti-online-gambling-law-1477991" target="_blank" rel="noopener noreferrer">針對孟加拉居民的線上 B2C</a></h4><p>明確刑事犯罪，經營、代理、金流、推廣皆可被追究</p></div><div class="path"><span class="lvl no">不可行</span><h4><a class="sl" href="https://sigma.world/news/bangladesh-gambling-act-2026/" target="_blank" rel="noopener noreferrer">在孟加拉投放博弈廣告／網紅合作</a></h4><p>推廣行為列入規範，風險高</p></div><div class="path"><span class="lvl low">極低</span><h4><a class="sl" href="https://www.thedailystar.net/node/1805581" target="_blank" rel="noopener noreferrer">外國人專屬實體賭場</a></h4><p>需修法；執政 BNP 2019 年即反對，2026 年一致通過禁賭法</p></div><div class="path"><span class="lvl chk">需法律盡調</span><h4><a class="sl" href="https://www.tbsnews.net/bangladesh/bangladesh-enacts-new-anti-online-gambling-law-1477991" target="_blank" rel="noopener noreferrer">B2B 技術或支付服務</a></h4><p>法人責任與洗錢前置犯罪條款涵蓋廣</p></div><div class="path"><span class="lvl chk">待確認</span><h4><a class="sl" href="https://asianews.network/?p=284383" target="_blank" rel="noopener noreferrer">技巧型遊戲／電競／非金錢獎勵</a></h4><p>新法涵蓋「類似遊戲」，邊界不明，可列研究方向</p></div></div>
+      <p class="eyebrow rv">09 · Market Entry</p>
+      <h2 class="rv">市場進入路徑評估</h2>
+      <p class="verdict rv">結論：人口與數位條件顯示需求存在，但現行法規與政治環境下沒有合法的進入路徑。這份報告比較適合定位成「法規風險與市場監測」，而不是「進入策略」。</p>
+      <div class="paths" data-draw="entry" data-source="entry_paths"></div>
       <p class="dim" style="margin-top:18px">非法律意見；任何實際行動前請先取得孟加拉當地律師意見。</p>
     </div>
   </section>
 
-  <section class="sec deep" id="strategy" aria-labelledby="strategy-heading">
+  <section class="sec deep" id="risk">
     <div class="wrap">
-      <p class="eyebrow rv in">06 · JDB Market Perspective</p>
-      <h2 class="rv in" id="strategy-heading">JDB 市場切入觀點：<span class="hl">先建立產品理解與文化適配的證據</span></h2>
-      <div class="strategy-meta">
-        <span>策略建議 · 2026-12-07</span>
-        <span>對象：遊戲內容供應商</span>
-        <span>實證、假設與提案分開判讀</span>
+      <p class="eyebrow rv">10 · Risk &amp; Marketing Exposure</p>
+      <h2 class="rv">風險與行銷曝險：<span class="hl">推廣的人也被追究</span></h2>
+      <p class="kicker rv">新法把經營、推廣、金流與法人都納入刑責。孟加拉的執法已從平台延伸到網紅、廣告、代理與收款帳戶；最大的損失則會外溢到公司其他市場的牌照、合作夥伴與銀行關係。以下只列孟加拉案例。</p>
+      <div class="matrix rv" id="risk-matrix" role="img" aria-label="風險矩陣：依發生可能性與影響程度分成四區">
+        <div class="mx-y">影響程度（上高 · 下中）</div>
+        <div class="quad warn" id="q-guard"><div class="qn">高衝擊 · 中可能｜需防範</div><ul><li>其他市場牌照受損或撤照</li><li>銀行帳戶與支付通道中斷</li><li>行銷人員個人刑責與出入境風險</li></ul></div>
+        <div class="quad hot" id="q-avoid"><div class="qn">高衝擊 · 高可能｜優先避免</div><ul><li>孟加拉刑事追訴</li><li>法人責任與資產凍結</li><li>合作夥伴與聚合商終止合作</li></ul></div>
+        <div class="quad" id="q-watch"><div class="qn">中衝擊 · 中可能｜持續觀察</div><ul><li>內部舉報與人才流失</li></ul></div>
+        <div class="quad" id="q-frequent"><div class="qn">中衝擊 · 高可能｜頻繁發生</div><ul><li>當地媒體點名、品牌受損</li><li>網站與 App 遭封鎖、投入歸零</li></ul></div>
+        <div class="mx-x">發生可能性（中 → 高）</div>
+      </div>
+      <p class="dim rv" style="margin-top:10px">各項位置是依公開資訊所做的定性判斷，不是量化評分。</p>
+
+      <h3 class="sub-h rv">孟加拉行銷相關執法與揭露</h3>
+      <div class="paths">
+        <div class="path rv"><span class="lvl no">網紅</span><h4><a class="sl" href="https://www.dhakatribune.com/bangladesh/305559/prottoy-heron-among-3-youtubers-arrested-over" target="_blank" rel="noopener noreferrer">YouTuber 因博弈廣告被捕</a></h4><p>2023 年達卡警方逮捕 3 名 YouTuber，指其每集收取約 11 萬塔卡置入博弈廣告。</p></div>
+        <div class="path rv"><span class="lvl no">網紅</span><h4><a class="sl" href="https://www.banglanews24.com/english/national/news/bd/172473.details" target="_blank" rel="noopener noreferrer">TikToker 推廣被捕</a></h4><p>2025 年 4 月，TikTok 創作者因在 TikTok 與 Facebook 宣稱小額投資可獲利而被捕。</p></div>
+        <div class="path rv"><span class="lvl no">名人代言</span><h4><a class="sl" href="https://sigma.world/news/bangladesh-court-directs-govt-to-form-committee-on-gambling-ads/" target="_blank" rel="noopener noreferrer">高等法院追查名人推廣</a></h4><p>2025 年下令成立七人委員會，調查名人與網紅參與博弈推廣的情形。</p></div>
+        <div class="path rv"><span class="lvl no">社群廣告</span><h4><a class="sl" href="https://www.dhakatribune.com/bangladesh/crime/419088/four-arrested-in-online-betting-money-laundering" target="_blank" rel="noopener noreferrer">社群廣告招攬賭客</a></h4><p>CID 逮捕 4 人，指控包括在社群與網路平台投放廣告招攬。</p></div>
+        <div class="path rv"><span class="lvl low">社群廣告</span><h4><a class="sl" href="https://en.dismislab.com/thousands-of-gambling-ads-target-bangladeshi-audience-on-facebook-violating-rules/" target="_blank" rel="noopener noreferrer">Facebook 廣告持續氾濫</a></h4><p>Dismislab 找到 4,000 則以上孟加拉語博弈廣告，多由無貼文的空殼粉專投放。</p></div>
+        <div class="path rv"><span class="lvl low">深偽</span><h4><a class="sl" href="https://www.thedailystar.net/tech-startup/news/deepfake-videos-exploit-bangladeshi-figures-facebook-gambling-ads-3770366" target="_blank" rel="noopener noreferrer">深偽名人與官員代言</a></h4><p>9 支深偽影片用於 140 則以上廣告，假稱政府首長背書；<a class="sl" href="https://www.thedailystar.net/news/bangladesh/news/over-4000-bangla-gambling-ads-facebook-dismislab-3581616" target="_blank" rel="noopener noreferrer">板球明星影像也被盜用</a>。</p></div>
+        <div class="path rv"><span class="lvl no">借殼廣告</span><h4><a class="sl" href="https://images.thedailystar.net/node/3743711" target="_blank" rel="noopener noreferrer">遊戲 App 內的借殼廣告</a></h4><p>研究揭露博弈廣告偽裝成其他遊戲或 App，投放在手機遊戲中。</p></div>
+        <div class="path rv"><span class="lvl low">假貼文導流</span><h4><a class="sl" href="https://www.thedailystar.net/tech-startup/news/fake-groom-wanted-fb-posts-lure-users-gambling-sites-research-finds-3724861" target="_blank" rel="noopener noreferrer">「徵婚」假貼文導流</a></h4><p>430 則假徵婚貼文中 92% 導向博弈或外匯網站。</p></div>
+        <div class="path rv"><span class="lvl no">代理佣金</span><h4><a class="sl" href="https://thefinancialexpress.com.bd/public/national/three-betwinner-agents-smuggle-tk-40m-out-of-bangladesh-in-four-months-1662117942" target="_blank" rel="noopener noreferrer">代理與佣金制度</a></h4><p>警方逮捕向平台領佣的代理，四個月約 4,000 萬塔卡流出。</p></div>
+        <div class="path rv"><span class="lvl no">收款帳戶</span><h4><a class="sl" href="https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811" target="_blank" rel="noopener noreferrer">行動支付帳戶凍結</a></h4><p>金融情報單位凍結約 55,000 個、再加約 14,000 個帳戶，並阻止同一身分證重開。</p></div>
       </div>
 
+      <h3 class="sub-h rv">常見「灰色切入」為何都無法全身而退</h3>
+      <div class="paths">
+        <div class="path rv"><span class="lvl no">高風險</span><h4><a class="sl" href="https://images.thedailystar.net/node/3899056" target="_blank" rel="noopener noreferrer">供應內容給境外平台</a></h4><p>法人責任與洗錢前置犯罪涵蓋上游；平台被查時，合作與結算紀錄會成為證據。</p></div>
+        <div class="path rv"><span class="lvl no">高風險</span><h4><a class="sl" href="https://www.thedailystar.net/news/bangladesh/news/online-gaming-site-indian-firm-sells-poker-chips-instead-3151186" target="_blank" rel="noopener noreferrer">在地代理或分銷網</a></h4><p>代理是查緝第一環；反恐單位曾從 14 個代理追查到上游的印度公司。</p></div>
+        <div class="path rv"><span class="lvl no">高風險</span><h4><a class="sl" href="https://images.thedailystar.net/node/3743711" target="_blank" rel="noopener noreferrer">網紅與社群廣告</a></h4><p>推廣行為本身入罪；投放帳號、合約與金流全部留痕。</p></div>
+        <div class="path rv"><span class="lvl no">高風險</span><h4>私人 Telegram 群組或隱蔽論壇</h4><p>私密不改變推廣與招攬的本質，反而可能被視為刻意規避；成員或玩家糾紛常讓截圖、對話與收款帳號外流，直接連回經營者。</p></div>
+        <div class="path rv"><span class="lvl no">高風險</span><h4><a class="sl" href="https://www.jagonews24.com/en/national/news/86873" target="_blank" rel="noopener noreferrer">白牌、代號遊戲或「賺錢 App」</a></h4><p>新法以「類似遊戲」涵蓋，改名不改本質，結果可能被視為刻意規避。</p></div>
+        <div class="path rv"><span class="lvl low">中高風險</span><h4><a class="sl" href="https://images.thedailystar.net/node/3899056" target="_blank" rel="noopener noreferrer">社交型博弈、遊戲幣</a></h4><p>虛擬幣只要能換現或轉賣，就可能被認定為博弈；金融情報單位已追蹤遊戲幣跨境匯款。</p></div>
+      </div>
 
-      <div class="strategy-plan" id="cricket-culture" aria-labelledby="cricket-heading">
-        <h3 id="cricket-heading">認識孟加拉板球：從國家隊到日常體育文化</h3>
-        <p class="strategy-note"><a class="sl" href="https://www.youtube.com/watch?v=vFW2JDIP3uo" target="_blank" rel="noopener noreferrer">觀看板球介紹影片（YouTube）</a></p>
-        <p class="strategy-note">板球是理解孟加拉大眾體育文化的重要入口。ICC 記錄指出，板球在殖民時期傳入，並於 1971 年獨立後逐漸普及。這裡先介紹運動本身與賽事脈絡，不把球迷熱情直接解讀成博弈產品需求。</p>
-        <div class="strategy-grid">
-          <article class="strategy-card"><p class="strategy-tag">歷史與國家隊</p><h3>走上國際舞台的三個節點</h3><p><strong>1997：</strong>贏得 ICC Trophy，取得世界盃參賽資格。<br><strong>1999：</strong>首次參加板球世界盃。<br><strong>2000：</strong>成為第十個具 Test 資格的國家，同年首次出賽。</p><p class="strategy-outcome">這些里程碑有助理解板球與國家代表性的連結；不代表所有居民都關注板球。</p></article>
-          <article class="strategy-card"><p class="strategy-tag">運動入門</p><h3>同樣是板球，節奏差很多</h3><p><strong>Test：</strong>國際長賽制，通常最多五天，每隊兩局。<br><strong>ODI：</strong>每隊一局、最多 50 overs（輪）。<br><strong>T20：</strong>每隊一局、最多 20 overs，國際比賽通常約三小時。</p><p class="strategy-outcome">先區分賽制，才能理解新聞中的世界盃、國際系列賽與短賽制聯賽。</p></article>
-          <article class="strategy-card"><p class="strategy-tag">更完整的體育視角</p><h3>不只成年男子國家隊</h3><p>孟加拉女子隊在 <strong>2018 年女子亞洲盃</strong>決賽擊敗印度奪冠；U19 隊於 <strong>2020 年</strong>贏得 U19 世界盃。</p><p class="strategy-outcome">介紹當地板球時也應涵蓋女子與青年體育成就，避免把整個運動文化縮減為單一球星或男子賽事。</p></article>
+      <div class="charts">
+        <div class="panel rv" id="cases-check">
+          <h3>給行銷團隊的檢查重點</h3>
+          <p class="sub">依上述案例歸納，非法律意見</p>
+          <ul class="insight">
+            <li><b>代言與網紅：</b>簽約前確認合作品牌在目標市場是否持有牌照；代言人也可能被傳喚。</li>
+            <li><b>廣告與贊助：</b>不接受博弈品牌的借殼廣告、偽裝 App 或贊助露出，也不在禁止市場投放。</li>
+            <li><b>代理與聯盟：</b>不以代理、聯盟佣金或分潤方式在禁止市場招攬玩家。</li>
+            <li><b>金流與紀錄：</b>行銷預算與收款不經第三方代收，並保留每次合規審核紀錄。</li>
+          </ul>
         </div>
-        <div class="strategy-table-wrap" role="region" aria-label="孟加拉板球賽事脈絡" tabindex="0"><table>
-          <caption>三種常見賽事脈絡：國家隊、孟加拉聯賽與鄰國聯賽應分開理解。</caption>
-          <thead><tr><th scope="col">賽事脈絡</th><th scope="col">如何理解</th><th scope="col">資料判讀提醒</th></tr></thead>
-          <tbody>
-            <tr><td>國家隊國際賽</td><td>孟加拉代表隊參與的國際系列賽與 ICC 賽事；需區分 Test、ODI 與 T20。</td><td>國家隊比賽與俱樂部聯賽不同；查閱報導時先確認隊伍、性別、年齡組與賽制。</td></tr>
-            <tr><td>BPL<br>Bangladesh Premier League</td><td>2012 年創辦的孟加拉本土加盟制 T20 聯賽，具有本地球隊與職業聯賽脈絡。</td><td><strong>賽季狀態提醒：</strong>2026 年 8 月當地報導引述 BCB 主席表示，2026–27 賽季將暫停以進行整頓。不可把往年的冬季賽程當作已確認的新賽季安排。</td></tr>
-            <tr><td>IPL<br>Indian Premier League</td><td>名稱中的 Indian 指印度，應與孟加拉的 BPL 分開。</td><td>印度文化題材、印度球迷調查或 IPL 的成效，不能直接代表孟加拉受眾。</td></tr>
-          </tbody>
-        </table></div>
-        <div class="strategy-decision"><h3>放回本報告：文化背景能支持什麼？</h3><p>它能幫助研究團隊理解板球圖像、賽事名稱與語言背景。對 CRICKET BURST 等板球題材畫面，仍須另外確認受訪者是否看懂圖示、是否誤認為真實賽事資訊。<strong>熟悉板球、喜歡某個題材、理解遊戲介面，是三個不同問題。</strong></p></div>
-        <p class="strategy-note">資料查閱：2026-12-07。歷史與男女／青年隊成就：<a class="sl" href="https://www.icc-cricket.com/news/bangladesh" target="_blank" rel="noopener noreferrer">ICC：Bangladesh</a>；賽制：<a class="sl" href="https://www.icc-cricket.com/about/cricket/game-formats/the-three-formats" target="_blank" rel="noopener noreferrer">ICC：Formats of the Game</a>；BPL 創辦與停辦說明：<a class="sl" href="https://bdnews24.com/sport/85aeeda3f910" target="_blank" rel="noopener noreferrer">bdnews24／Reuters</a>、<a class="sl" href="https://www.dhakatribune.com/sport/cricket/417960/bpl-to-be-put-on-hold-as-bcb-moves-to-rework" target="_blank" rel="noopener noreferrer">Dhaka Tribune（2026-08-20）</a>。賽程與復辦狀態仍以 BCB 後續公告為準。</p>
-      </div>
-
-      <div class="strategy-thesis">
-        <h3>先釐清文化與介面理解，再判斷研究證據是否充分。</h3>
-        <p>JDB 要回答的核心問題是：<strong>受訪者能否正確理解介面、文字與文化符號？</strong>人口規模與板球熱度不能證明特定產品的需求。以下以公開資料、靜態畫面及不含投注功能的介面原型進行研究，不據此推估營收或決定上市。</p>
-        <p>前提依據：孟加拉《Gambling Prevention Act 2026》將博弈廣告、推廣與贊助列入犯罪章節。B2B 身分或使用「體育新聞」名稱，均不能自行視為豁免。<a class="sl" href="https://bdlaws.minlaw.gov.bd/act-1727.html" target="_blank" rel="noopener noreferrer">官方法條目錄：第 11、22、26、27 條</a></p>
-      </div>
-
-      <div class="strategy-grid">
-        <article class="strategy-card"><p class="strategy-tag">產品理解</p><h3>把「看得懂」拆成可觀察任務</h3><p>比較說明文字、狀態提示與圖示是否造成誤解。使用去除投注與獎勵功能的畫面，不測試投注行為。</p><p class="strategy-outcome">交付：任務成功與誤解紀錄。</p></article>
-        <article class="strategy-card"><p class="strategy-tag">文化與語言</p><h3>由在地語言專業者審查</h3><p>檢查孟加拉語譯文、文化符號與命名。印度題材或其他亞洲市場的熟悉度不能直接外推孟加拉。</p><p class="strategy-outcome">交付：術語表、文化疑慮與修訂依據。</p></article>
-        <article class="strategy-card"><p class="strategy-tag">技術與可近用性</p><h3>先確認文字與操作可用</h3><p>比較手機尺寸下的文字可讀性、觸控誤觸、對比與動態效果；裝置效能須以指定版本實測。</p><p class="strategy-outcome">交付：裝置矩陣、缺陷清單與複測結果。</p></article>
-      </div>
-
-      <details class="strategy-evidence">
-        <summary>研究依據：七個品牌如何建立曝光</summary>
-        <p class="strategy-note">以下是可核實的合作或品牌公開資訊。歷史案例不代表合作持續至今；國際曝光不等於孟加拉當地觸及，也未提供足以比較各品牌投資報酬的獨立數據。</p>
-        <div class="strategy-table-wrap" role="region" aria-label="品牌曝光案例比較，可橫向捲動" tabindex="0">
-          <table>
-            <caption>品牌活動事實與證據限制</caption>
-            <thead><tr><th scope="col">品牌</th><th scope="col">可查證案例</th><th scope="col">證據限制（分析）</th></tr></thead>
-            <tbody>
-              <tr><td>Baji</td><td>2024 賽季冠名贊助南非板球隊 Sunrisers Eastern Cape，球隊社群公布合作。<a class="sl" href="https://sportsmintmedia.com/sunrisers-eastern-cape-forge-commercial-alliances-with-multiple-brands-for-sa20-2024/" target="_blank" rel="noopener noreferrer">球隊合作報導</a></td><td>可確認歷史合作，不能由此推算孟加拉觸及人數或產品需求。</td></tr>
-              <tr><td>1xBet</td><td>2024 年與 FC Barcelona 續約至 2029 年，包含俱樂部國際數位版位與球員宣傳內容權利。<a class="sl" href="https://www.fcbarcelona.es/es/club/noticias/4045810/1xbet-renueva-su-patrocinio-con-el-fc-barcelona" target="_blank" rel="noopener noreferrer">俱樂部公告</a></td><td>公告列明合作權利，但未提供孟加拉市場的獨立成效數據。</td></tr>
-              <tr><td>BetWinner</td><td>2022 年 Shakib Al Hasan 與 Betwinner News 合作，隨後在孟加拉板球委員會要求下終止。<a class="sl" href="https://www.unb.com.bd/category/sports/shakib-cancels-contract-with-betwinner-news-after-bcb-warning/98668" target="_blank" rel="noopener noreferrer">UNB 採訪報導</a></td><td>名人帶來話題，也可能讓合作中斷；新聞品牌名稱不能代替准入審查。</td></tr>
-              <tr><td>22Bet</td><td>經營體育新聞、賽前分析與球隊知識內容的 22Bet News。<a class="sl" href="https://news.22bet.com/about-us/" target="_blank" rel="noopener noreferrer">內容站介紹</a></td><td>內容站的存在可以核實；流量來源與當地成效仍缺乏獨立證據。</td></tr>
-              <tr><td>Mostbet</td><td>Mostbet Partners 公開招募 SEO、付費搜尋、網紅與 Facebook 等來源的合作方，提供素材與分潤制度。<a class="sl" href="https://www.linkedin.com/company/mostbet-partners" target="_blank" rel="noopener noreferrer">品牌合作計畫資訊</a></td><td>外部合作方可放大傳播，也會增加素材與流量來源的查核需求；不代表可在孟加拉採用。</td></tr>
-              <tr><td>bet365</td><td>2024–2027 歐冠全球贊助，包含場邊 LED、媒體背板及官方數位渠道。<a class="sl" href="https://www.uefa.com/news-media/news/0290-1ba825ca8978-d0f5fdf84dfa-1000--bet365-becomes-official-global-partner-of-the-uefa-champi/" target="_blank" rel="noopener noreferrer">UEFA 公告</a></td><td>可確認國際賽事合作，不能據此認定孟加拉市場的品牌認知或營收。</td></tr>
-              <tr><td>Parimatch</td><td>2022 年 Parimatch News 冠名贊助阿布達比 T10 聯賽的 Bangla Tigers，Logo 置於球衣正面。<a class="sl" href="https://www.dhakatribune.com/business/279320/parimatch-news-inks-deal-to-sponsor-bangla-tigers" target="_blank" rel="noopener noreferrer">合作新聞稿報導</a></td><td>海外活動可以連結特定球迷文化；不能把活動發生地與可服務市場混為一談。</td></tr>
-            </tbody>
-          </table>
+        <div class="panel rv" id="risk-license">
+          <h3>跨市場與牌照：損失外溢到合法業務</h3>
+          <p class="sub">受監管市場的一般實務，具體條款需依各牌照查證</p>
+          <ul class="insight">
+            <li><b>牌照揭露：</b>監管機關在申請、續期與稽核時要求揭露是否服務禁止市場，紀錄可能導致駁回或撤照。</li>
+            <li><b>合作夥伴盡調：</b>營運商與聚合商普遍要求供應商聲明不服務黑名單市場，違反可終止合約並求償。</li>
+            <li><b>銀行與支付：</b>相關金流會被列為高風險，可能凍結或關閉帳戶，連帶影響合法市場結算。</li>
+            <li><b>公司所在地法律：</b>台灣刑法賭博罪與洗錢防制法是否適用，需台灣律師確認。</li>
+          </ul>
         </div>
-        <p class="strategy-note"><strong>孟加拉數位廣告的補充證據：</strong>Dismislab 於 2025-08-12 以十組關鍵字在 Meta 廣告資料庫找到 4,161 則博弈廣告、來自 225 個粉專。這是整體樣本，不是單一品牌的投放量；廣告存在也不代表合法或具有正向成效。<a class="sl" href="https://en.dismislab.com/gambling-ads-persist-on-meta-now-boosted-by-ai-videos/" target="_blank" rel="noopener noreferrer">調查與方法</a></p>
-        <p class="strategy-note"><strong>數據限制：</strong>本頁前段引用的 iGamingToday 市占區間未公開估算方法，且原文對 bet365 的進入狀態與市占敘述不一致。建議僅作競品名單線索，不作市場容量、投放預算或營收推估的基礎。<a class="sl" href="https://www.igamingtoday.com/bangladesh-igaming-market-research-report/" target="_blank" rel="noopener noreferrer">原始文章</a></p>
-      </details>
-
-      <div class="strategy-decision"><h3>目前能做出的判斷</h3><p>公開資料足以建立產品與競品研究名單；尚不足以判定哪款 JDB 遊戲最適合孟加拉，也不足以提出市場銷售預測。下一節將研究問題落成具體活動、分工與交付物。</p></div>
+        <div class="panel rv" id="risk-people">
+          <h3>品牌與個人：執行的人最先曝光</h3>
+          <p class="sub">行銷團隊是最直接的執行者</p>
+          <ul class="insight">
+            <li><b>個人刑責：</b>投放帳號、網紅合約與對話紀錄都留下個人足跡，公司指示不會免除個人責任。</li>
+            <li><b>出入境與職涯：</b>被列入調查者入境孟加拉或司法互助國家有風險，也影響受監管業者的適格審查。</li>
+            <li><b>媒體點名：</b>當地媒體與 Dismislab 持續追蹤<a class="sl" href="https://observerbd.com/news/586824" target="_blank" rel="noopener noreferrer">境外博弈 App 深入鄉村</a>，品牌一旦被點名會被國際產業媒體轉載。</li>
+            <li><b>內部風險：</b>員工拒絕執行或內部檢舉，可能觸發合規調查與人才流失。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="dim" style="margin-top:18px">非法律意見；決策前應取得孟加拉與公司所在地律師的書面意見，並經法務簽核與管理層書面核准。</p>
     </div>
   </section>
 
-
-  <section class="sec deep" id="research" aria-labelledby="research-heading">
+  <section class="sec alt" id="events">
     <div class="wrap">
-      <p class="eyebrow rv in">07 · Product &amp; User Research</p>
-      <h2 class="rv in" id="research-heading">JDB 商品比較與<span class="hl">線上、線下研究計畫</span></h2>
-      <div class="strategy-meta"><span>更新 · 2026-12-07</span><span>研究提案 · 尚未執行</span><span>不含投注、獎金或平台導流</span></div>
-      <div class="strategy-thesis"><h3>三款研究樣本，三個不同的理解問題</h3><p>以下依官方公開特徵選取跨類型樣本，目的為比較文化理解與介面可用性，<strong>不是適合度排名或上市推薦</strong>。沒有孟加拉受訪者測試結果前，三款的市場適配結論均為「未驗證」。</p></div>
-      <div class="strategy-table-wrap" role="region" aria-label="JDB 三款產品研究比較" tabindex="0">
-        <table><caption>官方產品事實與本報告提出的研究問題分開列示；查閱日期：2026-12-07。</caption><thead><tr><th scope="col">研究樣本</th><th scope="col">官方可核對特徵</th><th scope="col">待回答的問題</th><th scope="col">研究方式與限制</th></tr></thead><tbody>
-        <tr><td>CRICKET BURST<br><span class="strategy-tag">板球題材／Arcade</span></td><td>官方將其描述為板球題材的 crash 類型，產品敘述以印度板球文化為背景。<br><a class="sl" href="https://www.jdbgaming.com/en/games/arcade/cricket-burst-" target="_blank" rel="noopener noreferrer">JDB 官方產品資料</a></td><td>受訪者會把板球圖像誤認為真實賽事資訊嗎？術語與畫面狀態能否區分？</td><td>用去除數值獎勵與操作入口的截圖做分類與口述理解測試。題材熟悉不等於理解機制，也不等於產品需求。</td></tr>
-        <tr><td>FORTUNE NEKO<br><span class="strategy-tag">招財貓題材／Slot</span></td><td>官方索引描述招財貓角色、五線形式，以及重轉等畫面狀態。<br><a class="sl" href="https://www.jdbgaming.com/en/games/slot/fortune-neko" target="_blank" rel="noopener noreferrer">JDB 官方產品資料</a></td><td>招財貓符號被如何理解？英文名稱與孟加拉語說明是否有歧義？</td><td>使用角色與文字卡片，記錄自發解讀；不能預設亞洲符號跨文化通用。官方頁直開遇地區限制，特徵來自搜尋索引，須由產品團隊再核版本。</td></tr>
-        <tr><td>FISHING DISCO<br><span class="strategy-tag">音樂題材／Fish Shooting</span></td><td>官方介紹以迪斯可音樂、魚角色及特殊工具構成介面。<br><a class="sl" href="https://www.jdbgaming.com/en/games/fish-shooting/fishing-disco" target="_blank" rel="noopener noreferrer">JDB 官方產品資料</a></td><td>多個動態元素是否妨礙讀取指示？靜音或減少動態後能否理解狀態？</td><td>以無投注功能的介面原型測試找圖示、讀提示與返回說明。尚無證據支持捕魚類在孟加拉的需求強弱。</td></tr>
-        </tbody></table>
+      <p class="eyebrow rv">11 · Events</p>
+      <h2 class="rv">展會：<span class="hl">沒有博弈展，只有遊戲與電競活動</span></h2>
+      <p class="kicker rv">我們沒有找到在孟加拉舉辦的 iGaming 或博弈產業展會，在禁賭法下也不會出現。市場關注的是遊戲開發、電競與數位科技，以下是近一年可查到的活動。</p>
+      <div class="paths">
+        <div class="path rv"><span class="lvl chk">開發者</span><h4><a class="sl" href="https://www.thedailystar.net/news/tech-startup/news/game-developers-meetup-draws-capacity-crowd-dhaka-4169976" target="_blank" rel="noopener noreferrer">IGDA 孟加拉開發者聚會</a></h4><p>2026-05-02 於達卡舉辦，報名額滿；<a class="sl" href="https://igda.org/chapters/bangladesh/" target="_blank" rel="noopener noreferrer">IGDA 孟加拉分會</a>。</p></div>
+        <div class="path rv"><span class="lvl chk">電競</span><h4><a class="sl" href="https://tds-images.thedailystar.net/campus/noticeboard/news/yunet-bangladesh-gaming-and-esports-summit-2025-held-4060731" target="_blank" rel="noopener noreferrer">YUNet 遊戲與電競高峰會</a></h4><p>2025-12-12 舉辦，以大學生與青年社群為主。</p></div>
+        <div class="path rv"><span class="lvl chk">電競</span><h4><a class="sl" href="https://observerbd.com/news/575444" target="_blank" rel="noopener noreferrer">Esports Nations Cup 首度參賽</a></h4><p>孟加拉首次參與國家隊形式的電競賽事。</p></div>
+        <div class="path rv"><span class="lvl chk">手遊</span><h4><a class="sl" href="https://bdnews24.com/technology/cee833bb1836" target="_blank" rel="noopener noreferrer">PUBG Mobile 嘉年華</a></h4><p>手遊品牌在地舉辦的玩家活動。</p></div>
+        <div class="path rv"><span class="lvl chk">產業</span><h4><a class="sl" href="https://online91.thedailystar.net/tech-startup/news/tencent-and-bipf-organise-seminar-gaming-bangladesh-3835281" target="_blank" rel="noopener noreferrer">騰訊與 BIPF 遊戲產業座談</a></h4><p>討論孟加拉遊戲產業與政策。</p></div>
+        <div class="path rv"><span class="lvl chk">科技展</span><h4><a class="sl" href="https://www.thedailystar.net/business/news/digital-device-and-innovation-expo-2026-kicks-tomorrow-dhaka-4091736" target="_blank" rel="noopener noreferrer">數位裝置與創新博覽會 2026</a></h4><p>政府主辦的數位科技展，聚焦裝置與在地製造。</p></div>
       </div>
-      <p class="strategy-note"><strong>共同缺口：</strong>本次未確認各遊戲目前是否支援孟加拉語、指定版本的下載量／載入時間、當地需求或商業准入。官方行銷文字只能作產品自述；不當作獨立成效證據。</p>
-
-      <div class="strategy-plan"><h3>線上研究：讓問題可以重現</h3>
-      <div class="strategy-grid">
-        <article class="strategy-card"><p class="strategy-tag">遠端訪談 · 第 3–4 週</p><h3>文字與畫面理解訪談</h3><p>建議先邀 6–8 名成年、孟加拉語使用者，每人 30–40 分鐘；依手機使用熟悉度分組，目的為發現問題，不能代表全國偏好。</p><ul><li>先看靜態畫面，請受訪者以自己的話說明圖示與狀態。</li><li>輪替三款素材順序，避免先看順序影響回答。</li><li>不詢問投注意願、不提供可玩的博弈連結。</li></ul><p class="strategy-outcome"><strong>負責：</strong>研究主持＋孟加拉語協作者。<br><strong>交付：</strong>匿名誤解清單、逐項證據與修訂建議。</p></article>
-        <article class="strategy-card"><p class="strategy-tag">語言審查 · 第 2–3 週</p><h3>翻譯與文化解讀</h3><p>由一名譯者與另一名獨立審查者核對同一批說明文字，記錄不同解讀與原因。</p><ul><li>核對術語、截字、字級及英文混用。</li><li>記錄宗教、動物與財富符號的可能歧義，避免將個別意見當成文化定論。</li><li>保留原文、譯文與修訂理由。</li></ul><p class="strategy-outcome"><strong>負責：</strong>在地語言專業者＋產品。<br><strong>交付：</strong>雙語詞彙表與待決問題。</p></article>
-        <article class="strategy-card"><p class="strategy-tag">裝置檢查 · 第 3–5 週</p><h3>手機可用性檢查</h3><p>由 QA 選擇至少三種實際裝置或畫面尺寸，對相同非投注原型執行一致任務。</p><ul><li>找說明、返回前頁、辨識目前狀態。</li><li>記錄字體溢出、遮擋、誤觸及動畫干擾。</li><li>記錄版本、裝置與網路條件；原型效能不代表正式遊戲效能。</li></ul><p class="strategy-outcome"><strong>負責：</strong>QA＋設計。<br><strong>交付：</strong>可重現缺陷與複測結果。</p></article>
-      </div></div>
-
-      <div class="strategy-plan"><h3>線下研究：把觀察轉成產品問題</h3>
-      <div class="strategy-grid">
-        <article class="strategy-card"><p class="strategy-tag">內部工作坊 · 90 分鐘</p><h3>產品證據盤點</h3><p>產品、設計、研究與法務共同參與。15 分鐘看來源、30 分鐘拆解三款畫面、30 分鐘標記假設、15 分鐘分派待確認事項。</p><p class="strategy-outcome"><strong>產出：</strong>每項說法都標示「已確認／推測／缺資料」，列負責人與完成日。</p></article>
-        <article class="strategy-card"><p class="strategy-tag">小型訪談 · 每人 45 分鐘</p><h3>文化與介面評估</h3><p>在研究場所邀請 4–6 名成年孟加拉語使用者逐一訪談，避免團體壓力。使用列印卡片與無投注介面原型，不設排行榜、抽獎或獎金。</p><p class="strategy-outcome"><strong>產出：</strong>誤解發生的畫面、任務與用語；不把少數人的偏好換算成市占。</p></article>
-        <article class="strategy-card"><p class="strategy-tag">成果評審 · 60 分鐘</p><h3>修訂與複測決策</h3><p>逐一檢視嚴重問題，決定修訂、補證據或停止該研究假設。只展示匿名觀察，不蒐集可用於招攬玩家的名單。</p><p class="strategy-outcome"><strong>產出：</strong>缺陷優先序、下一輪研究題目與負責人。</p></article>
-      </div>
-      <p class="strategy-note">活動均為封閉研究，不是公開推廣。外部研究開始前確認適用規範、知情同意與資料保存方式；如提供訪談酬勞，採固定時間補償，與表現、遊戲結果或後續參與無關。</p></div>
-
-      <div class="strategy-table-wrap" role="region" aria-label="六週研究時程與分工" tabindex="0"><table><caption>六週起始計畫：供內部排程討論，非已安排活動。</caption><thead><tr><th scope="col">週次</th><th scope="col">工作與負責角色</th><th scope="col">交付物／完成條件</th></tr></thead><tbody>
-      <tr><td>第 1 週</td><td>Peter 統整來源與簡報；產品確認版本；法務確認研究範圍。</td><td>三款資料卡、研究問題、執行前提。未確認外部研究條件則只做資料盤點。</td></tr>
-      <tr><td>第 2 週</td><td>設計製作靜態素材；譯者與審查者核對文字；主持人試訪。</td><td>不含投注功能的原型、訪綱、同意說明；完成一次內部試跑。</td></tr>
-      <tr><td>第 3–4 週</td><td>研究主持遠端與現場訪談；QA 完成裝置檢查。</td><td>匿名逐項觀察、裝置矩陣；如樣本重複，分開標示，不能當獨立驗證。</td></tr>
-      <tr><td>第 5 週</td><td>產品與設計修訂；研究與 QA 複測主要問題。</td><td>嚴重缺陷有處理決定；修訂前後使用一致任務比較。</td></tr>
-      <tr><td>第 6 週</td><td>Peter 統整 10 分鐘報告；跨部門評審。</td><td>產品比較一頁、研究結果一頁、限制與下一步一頁。</td></tr>
-      </tbody></table></div>
-      <div class="strategy-decision"><h3>如何判讀結果與安排資源</h3><p><strong>觀察指標：</strong>無提示任務完成數／總任務數、說明誤解次數、誤觸次數、嚴重缺陷與複測是否解決。小樣本以人數與具體事件呈現，不宣稱統計顯著或市場偏好。</p><p><strong>內部排程估算：</strong>協調與報告 12–16 小時、設計 12–20 小時、研究與整理 20–28 小時、QA 8–12 小時，合計 52–76 人時。這是工作假設，非報價；翻譯、法務、受訪補償及場地另詢價後排入。</p><p><strong>決策門檻：</strong>可重現的理解或可用性問題未解決，就先修訂；資料不足則補研究。任何一款即使通過介面研究，也不能因此判定適合在孟加拉營運或推廣。</p></div>
+      <p class="dim rv" style="margin-top:14px">合法的參與方式是一般遊戲或電競品牌身分；在這些場合露出任何博弈品牌、代號或導流資訊，都會落入新法的推廣罪責。</p>
     </div>
   </section>
 
   <section class="cta" id="cta">
     <div class="wrap">
-      <h2 class="rv in">讓每一次市場研究，<br>累積<span class="hl">下一步的判斷依據</span></h2>
-      <p class="rv in">以可追溯的來源、文化理解與介面研究累積判斷。把觀察與假設分開，讓下一次討論有證據可用。</p>
-      <div class="watch rv in">
-        <span>准入依據與判例</span>
-        <span>商品適配證據</span>
-        <span class="hot">可核驗的合作條件</span>
+      <h2 class="rv">接下來不是進場，<br>而是<span class="hl">持續監測</span></h2>
+      <p class="rv">新法剛上路半年，施行細則與執法力道仍在成形。以下三個訊號一旦出現變化，才是重新評估的時機。</p>
+      <div class="watch rv">
+        <span>施行細則與判例</span>
+        <span>政府彩券是否豁免</span>
+        <span class="hot">觀光特區政策鬆動</span>
       </div>
     </div>
   </section>
 
-  <div class="foot-note">資料整理自世界銀行、孟加拉央行、BBS、聯合國、MCCI 及當地媒體公開報導，截至 2026 年 12 月。JDB 商品與研究計畫更新：2026-12-07；六週安排屬研究建議，非已執行活動。點擊帶 ↗ 的標題可開啟原始報導。</div>
+  <div class="foot-note">資料整理自世界銀行、孟加拉央行、BBS、聯合國、MCCI 及當地媒體公開報導，截至 2026 年 12 月。點擊帶 ↗ 的標題可開啟原始報導。</div>
 </div>
 
 <script>
@@ -887,8 +1016,6 @@ dash.draw('operators', el => {
   el.appendChild(el.querySelector(':scope > .tt'));
 });
 </script>
-
 <script>window.__runDraws__();</script>
-
-
-</body></html>
+</body>
+</html>
