@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 ICE Barcelona Pre-event Briefing</title>
+<style>
+/* VOICE: 行前說明簡報的網頁版，沿用 JDB 深色品牌樣式與里斯本版六大區段
+   IDEA: 一本可以往下捲的行前手冊，每段對應簡報一個章節
+   PICTURE: 首屏右側六個章節卡；基本資訊段放大會平面圖
+   COLOUR and TYPE: JDB 金橘紅漸層於深紫黑底；系統無襯線
+   LAYOUT: 置頂章節導覽、Hero、六段內容，待補處以虛線框標示 */
+html{--f:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;scroll-padding-top:72px;color-scheme:dark}
+html,body{margin:0;background:#0c0710}
+*{box-sizing:border-box;min-width:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.bx{--bg:#0c0710;--panel:#170a1d;--panel-2:#22102b;--ink-2:#341340;--maroon:#820007;--red:#CC1700;--red2:#DE1900;--orange:#F26E1B;--amber:#F39D2D;--gold:#FEC13E;--mint:#7ED4CE;--text:#fff;--soft:#f2f2f2;--mute:#c9b8ce;--dim:#9c8aa2;--hair:rgba(255,255,255,.12);--grad:linear-gradient(90deg,var(--gold),var(--orange) 55%,var(--red));--grad-hero:linear-gradient(135deg,var(--ink-2) 0%,#000 32%,var(--maroon) 58%,var(--red2) 78%,var(--orange) 92%,var(--amber) 100%);background:var(--bg);color:var(--text);font-family:var(--f);line-height:1.75;overflow-x:clip}
+.bx .wrap{width:min(1240px,92%);margin:0 auto}
+.bx h1,.bx h2,.bx h3,.bx h4{margin:0;font-weight:800;text-wrap:balance}
+.bx .eyebrow{font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.bx .eyebrow::before{content:"";width:22px;height:2px;background:var(--grad)}
+.bx .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bx .kicker{color:var(--mute);margin:10px 0 0;font-size:clamp(14px,1.1vw,16px)}
+.bx .dim{color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<div class="bx">
+
+<style>
+.bx .nav{position:sticky;top:0;z-index:20;background:rgba(9,5,12,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.bx .lang{flex:none;align-self:center;font-size:13px;font-weight:800;padding:6px 14px;border-radius:999px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;white-space:nowrap}
+.bx .lang:hover{background:var(--gold);color:#1a0a00}
+.bx .lang:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.bx .nav .gl{height:3px;background:var(--grad)}
+.bx .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.bx .brand{font-weight:800;letter-spacing:.08em;font-size:13px;color:var(--soft);white-space:nowrap}
+.bx .links{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.bx .links a{color:var(--mute);text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.bx .links a:hover,.bx .links a:focus-visible{background:rgba(255,255,255,.08);color:#fff}
+.bx section{scroll-margin-top:64px}
+@media (max-width:760px){.bx .nav-in{flex-direction:column;align-items:stretch;gap:4px;padding:8px 0}.bx .brand{font-size:11px}.bx .links{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}.bx .links::-webkit-scrollbar{display:none}.bx .links a{flex:none;padding:5px 10px}.bx section{scroll-margin-top:92px}}
+</style>
+<nav class="nav">
+  <div class="gl"></div>
+  <div class="wrap nav-in">
+    <span class="brand">2027 ICE BARCELONA · PRE-EVENT BRIEFING</span>
+    <div class="links">
+      <a href="#info">Info</a>
+      <a href="#design">Booth</a>
+      <a href="#activity">Activity & Gifts</a>
+      <a href="#staff">Staff Assignments</a>
+      <a href="#brochure">Brochure & Video</a>
+      <a href="#remind">Reminders</a>
+    </div>
+    <a class="lang" href="index.html" lang="zh-Hant" aria-label="切換為中文" onclick="this.href='index.html'+location.hash">中文</a>
+  </div>
+</nav>
+
+<style>
+.bx .hero{position:relative;background:var(--grad-hero);padding:clamp(52px,8vw,92px) 0 clamp(56px,9vw,100px);overflow:hidden}
+.bx .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(1100px 460px at 105% -10%,rgba(254,193,62,.35),transparent 60%)}
+.bx .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media (max-width:900px){.bx .hero-grid{grid-template-columns:1fr}}
+.bx .hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.2}
+.bx .hero .en{display:block;font-size:clamp(16px,1.6vw,20px);font-weight:600;color:var(--soft);margin-top:10px}
+.bx .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.bx .facts span{font-size:12.5px;font-weight:700;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;white-space:nowrap}
+.bx .by{margin-top:22px;color:var(--soft);font-size:14px}
+.bx .toc{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bx .toc a{display:flex;gap:14px;align-items:center;text-decoration:none;color:#fff;border-radius:14px;border:1.5px solid rgba(255,255,255,.3);background:rgba(12,7,16,.55);backdrop-filter:blur(6px);padding:12px 16px;transition:transform .2s,border-color .2s}
+.bx .toc a:hover,.bx .toc a:focus-visible{transform:translateX(4px);border-color:rgba(254,193,62,.8)}
+.bx .toc .no{flex:none;width:34px;height:34px;border-radius:10px;background:var(--grad);color:#210B29;font-weight:900;display:grid;place-content:center;font-size:15px}
+.bx .toc b{display:block;font-size:15.5px}
+.bx .toc small{display:block;color:var(--mute);font-size:12.5px;line-height:1.4}
+</style>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Pre-event Briefing</p>
+      <h1>2027 <span class="hl">ICE Barcelona</span><br>Pre-event Briefing</h1>
+      <div class="facts">
+        <span>2027/1/18–1/20</span>
+        <span>Fira Barcelona Gran Via</span>
+        <span>Hall 2 · 2G25</span>
+      </div>
+      <p class="by">Peter</p>
+    </div>
+    <ol class="toc">
+      <li><a href="#info"><span class="no">1</span><span><b>Exhibition Information</b></span></a></li>
+      <li><a href="#design"><span class="no">2</span><span><b>Booth Design & Floor Layout</b></span></a></li>
+      <li><a href="#activity"><span class="no">3</span><span><b>Activities & Giveaways</b></span></a></li>
+      <li><a href="#staff"><span class="no">4</span><span><b>On-site Roles, Staffing & Tasks</b></span></a></li>
+      <li><a href="#brochure"><span class="no">5</span><span><b>Company Brochure & FollowGame Video</b></span></a></li>
+      <li><a href="#remind"><span class="no">6</span><span><b>Reminders</b></span></a></li>
+    </ol>
+  </div>
+</header>
+
+<style>
+.bx .sec{padding:clamp(44px,7vw,80px) 0}
+.bx .sec.alt{background:var(--panel)}
+.bx .sec h2{font-size:clamp(26px,3.4vw,38px);font-weight:900;letter-spacing:.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.bx .sub-h{margin:38px 0 0;font-size:clamp(17px,1.6vw,20px)}
+.bx .panel h3.script-h{font-size:clamp(22px,2.4vw,30px);font-weight:900;margin-bottom:10px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.bx .sub-h.slot-h{font-size:clamp(26px,3vw,36px);font-weight:900;letter-spacing:.12em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.bx .grid2{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:18px}
+.bx .grid3{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:18px}
+.bx .panel{background:var(--panel-2);border:1px solid var(--hair);border-radius:18px;padding:clamp(18px,2.2vw,26px)}
+.bx .sec.alt .panel{background:#26122f}
+.bx .panel h3{font-size:clamp(16px,1.5vw,19px)}
+.bx .panel h3.hl-title{font-size:clamp(22px,2.2vw,28px);font-weight:900;letter-spacing:.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;margin-bottom:14px}
+.bx .panel .sub{color:var(--dim);font-size:12.5px;margin:4px 0 12px}
+.bx .list{margin:0;padding-left:20px;color:var(--mute);font-size:14.5px;line-height:1.75}
+.bx .list li{margin-bottom:6px}
+.bx .list b{color:#fff}
+.bx .tbl-wrap{overflow-x:auto;margin-top:6px}
+.bx table{width:100%;border-collapse:collapse;font-size:14px}
+.bx th{text-align:left;color:var(--gold);font-size:12.5px;font-weight:800;padding:9px 10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.bx td{padding:10px;border-bottom:1px solid rgba(255,255,255,.07);color:var(--soft);vertical-align:top}
+.bx td.t{font-variant-numeric:tabular-nums;white-space:nowrap;color:#fff;font-weight:700}
+.bx td.k{color:var(--mute);white-space:nowrap;width:9em}
+.bx tr.hi td{background:rgba(254,193,62,.1)}
+.bx .tbd{display:grid;place-content:center;text-align:center;min-height:220px;border:1.5px dashed rgba(255,255,255,.3);border-radius:16px;color:var(--dim);font-size:15px;padding:20px;background:rgba(255,255,255,.02)}
+.bx .tbd b{display:block;color:var(--mute);font-size:16px;margin-bottom:4px}
+.bx .tbd.tall{min-height:340px}
+.bx .tag{display:inline-block;font-size:12px;font-weight:800;padding:1px 10px;border-radius:999px;margin-left:6px;background:rgba(243,157,45,.15);color:var(--amber);border:1px solid rgba(243,157,45,.55);vertical-align:2px;white-space:nowrap}
+@media(max-width:600px){.bx table{font-size:13px}.bx .stack thead{display:none}.bx .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--hair)}.bx .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;white-space:normal;width:auto}.bx .stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--dim);font-weight:600}}
+</style>
+<section class="sec alt" id="info">
+  <div class="wrap">
+    <p class="eyebrow">01 · Exhibition Information</p>
+    <h2>Exhibition Information</h2>
+    <div class="grid2">
+      <div class="panel">
+        <h3>ICE Barcelona 2027</h3>
+        <p class="sub">Exhibition</p>
+        <div class="tbl-wrap"><table>
+          <tbody>
+            <tr><td class="k">Venue</td><td>Fira Barcelona Gran Via</td></tr>
+            <tr><td class="k">Venue Address</td><td><a class="addr" href="https://maps.app.goo.gl/vKAqzkU1BbkcrVnz8" target="_blank" rel="noopener noreferrer">Av. Joan Carles I, 64, 08908 L'Hospitalet de Llobregat, Barcelona, Spain</a><br><a class="jump" href="https://maps.app.goo.gl/vKAqzkU1BbkcrVnz8" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></td></tr>
+            <tr><td class="k">JDB Gaming Booth</td><td>2G25, Hall 2</td></tr>
+            <tr><td class="k">Booth Size</td><td>10 × 6 m = 60 m²</td></tr>
+            <tr><td class="k">Booth Specs</td><td>Open on two sides; no double-decker (island stands only); max hanging height 7 m from the floor (incl. truss)</td></tr>
+            <tr><td class="k">Show-day Access</td><td>Exhibitors may enter from 08:00 daily and must leave by 20:00</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="panel">
+        <h3>Time Table</h3>
+        <p class="sub">Build Up timetable in 2027</p>
+        <div class="tbl-wrap"><table class="stack">
+          <thead><tr><th>Date</th><th>Time</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td class="t">1/13 (Wed)</td><td class="t">09:00~</td><td>Stand builder arrives and starts building the JDB booth</td></tr>
+            <tr><td class="t">1/14 (Thu)</td><td class="t">08:00–22:00</td><td>Build-up<br><span class="dim">Organiser rule: all rigging must be flown by 1/14 12:00</span></td></tr>
+            <tr><td class="t">1/15 (Fri)</td><td class="t">08:00–22:00</td><td></td></tr>
+            <tr><td class="t">1/16 (Sat)</td><td class="t">08:00–22:00<br>13:30~</td><td>Structural work complete by 16:00<br>SBM arrive at 13:30 for setup and equipment testing</td></tr>
+            <tr class="hi"><td class="t">1/17 (Sun)</td><td class="t">09:00~<br>13:30~</td><td>SBM arrive (09:00)<br>Other JDB staff arrive (13:30)<br><span class="dim">The hall is still a construction site, so PPE is required; only stand dressing and cleaning are allowed that day</span></td></tr>
+          </tbody>
+        </table></div>
+        <p class="sub" style="margin-top:18px">Show Open Timetable in 2027</p>
+        <div class="tbl-wrap"><table class="stack">
+          <thead><tr><th>Date</th><th>Time</th><th>Access</th></tr></thead>
+          <tbody>
+            <tr><td class="t">1/18 (Mon)</td><td class="t">10:00–18:00</td><td>Exhibitor Only access from 8:00am</td></tr>
+            <tr><td class="t">1/19 (Tue)</td><td class="t">10:00–18:00</td><td>Exhibitor Only access from 8:00am</td></tr>
+            <tr><td class="t">1/20 (Wed)</td><td class="t">10:00–16:00</td><td>Exhibitor Only access from 8:00am</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Badge Collection</h3>
+    <div class="grid2">
+      <div class="panel"><h3>Pre-Event Registration</h3><p class="sub">Handled centrally by Coco</p><ul class="list"><li>Coco will register everyone and apply for badges, then email each person their badge QR code</li><li>When you receive it, check that your name is correct and keep the email</li></ul></div>
+      <div class="panel"><h3>Badge Collection</h3><p class="sub">At the show</p><ul class="list"><li><b>Location: </b>South Access</li><li><b>Time: </b>From 12:00 on 1/17 (Sun)</li><li><b>Bring: </b>the QR code from your email, and exchange it for your badge at the collection desk</li></ul><p class="dim" style="margin-top:12px">We recommend printing your QR code in advance in case of network issues on site.</p></div>
+    </div>
+
+    <div style="margin-top:18px">
+      <div class="panel">
+        <h3 class="hl-title">Breakdown</h3>
+        <p class="sub">During breakdown the halls are open 08:00–22:00 daily</p>
+        <ul class="list">
+          <li><b>1/20 (Wed): </b>No structural breakdown; products may be removed. Contractors may not enter before 19:00; 19:00–22:00 is product removal only</li>
+          <li><b>1/21 (Thu): </b>Vehicles over 7.5 t may not load before 10:00 (unless approved in advance by the organiser)</li>
+          <li><b>1/23 (Sat) 15:00: </b>Stands must be fully dismantled, cleared and handed back</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Getting There & Entry Route</h3>
+    <div class="grid2">
+      <div class="panel">
+        <h3>Transport</h3>
+        <p class="sub">Per ICE official travel information</p>
+        <ul class="list">
+          <li><b>Metro L9 Sud (orange line): </b>to Fira station, then a short walk</li>
+          <li><b>Metro L1 (red line): </b>to Espanya, then bus H12 to Gran Via - Fira</li>
+          <li><b>Bus: </b>H12 stops at Gran Via - Fira; 79 stops at Av. Joan Carles I - Gran Via</li>
+          <li><b>Taxi: </b>about 15 minutes from the airport</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Entry Route: From Arrival to 2G25</h3>
+        <p class="sub">Per the organiser's floor plan (2026-12-07 version)</p>
+        <ol class="list">
+          <li><b>Arrive: </b>Metro L9 Sud to Fira station</li>
+          <li><b>Collect badge: </b>South Access, from 12:00 on 1/17; show the QR code from your email</li>
+          <li><b>Walk along L'Avenida between Hall 1 and Hall 2: </b>the nearest entry is the Visitor Entrance at the west end; turn right and walk a few steps</li>
+          <li><b>Enter Hall 2 through the first entrance: </b>turn left and walk west along the front aisle by the wall</li>
+          <li><b>Arrive at JDB 2G25: </b>in front of Playson, to the right of Joker, opposite SmartSoft</li>
+        </ol>
+      </div>
+    </div>
+
+    <style>
+    .bx .plan{display:grid;gap:18px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin-top:18px;align-items:start}
+    @media(max-width:900px){.bx .plan{grid-template-columns:minmax(0,1fr)}}
+    .bx .shot{margin:0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--hair)}
+    .bx .shot img{display:block;width:100%;height:auto}
+    .bx .shot figcaption{background:var(--panel-2);color:var(--mute);font-size:13px;padding:10px 14px}
+    </style>
+    <h3 class="sub-h">Floor Plan: JDB stand number (2G25, Hall 2)</h3>
+    <div class="plan">
+      <figure class="shot"><img src="img/venue.jpg" alt="ICE 2027 floor plan: red box marks JDB 2G25 in Hall 2; orange line shows the route from the Visitor Entrance"><figcaption>Floor plan: the red box is JDB 2G25; the orange line is the route from the nearest Visitor Entrance</figcaption></figure>
+      <div>
+        <figure class="shot"><img src="img/hall2.jpg" alt="Hall 2 close-up: JDB Gaming 2G25 is in front of Playson, to the right of Joker"><figcaption>Hall 2 close-up</figcaption></figure>
+        <ul class="list" style="margin-top:14px">
+          <li><b>Position: </b>south-west Hall 2, in front of Playson (2G30), to the right of Joker (2G20)</li>
+          <li><b>Front: </b>faces the main aisle, opposite 2G10 (Flows / ProgressPlay) and 2G12 (Bigpot Gaming)</li>
+          <li><b>Right: </b>open side, SmartSoft (2H30) across a 3 m aisle</li>
+          <li><b>Nearest entrance: </b>Visitor Entrance at the west end of L'Avenida between Hall 1 and Hall 2</li>
+          <li><b>Nearest exit: </b>Emergency exit 2.6, across the main aisle to the left (not necessarily a regular exit)</li>
+        </ul>
+        <p class="dim" style="margin-top:8px">The floor plan may still change; follow on-site signage and the latest official floor plan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bx .renders{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:18px}
+.bx .renders .shot{background:#000}
+.bx .shot.dark{background:#111}
+</style>
+<section class="sec" id="design">
+  <div class="wrap">
+    <p class="eyebrow">02 · Booth design and floor layout</p>
+    <h2>Booth Design & Floor Layout</h2>
+    <figure class="shot" style="margin-top:18px;background:#000"><video src="img/booth_motion.mp4" poster="img/booth_motion_poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="display:block;width:100%;height:auto" aria-label="JDB booth motion preview: hanging sphere and LED screen effects"></video><figcaption>Motion preview | Hanging sphere and LED screen effects (12-second loop)</figcaption></figure>
+    <div class="renders">
+      <figure class="shot"><img src="img/design1.jpg" alt="JDB booth front 3D render: PLAY, EVOLVED ring overhead, counter and FollowGame on the left, JackpotDouble leaderboard in the centre, fish game touchscreen on the right" loading="lazy"><figcaption>Front view</figcaption></figure>
+      <figure class="shot"><img src="img/design2.jpg" alt="JDB booth side 3D render: FollowGame vertical screens and counter" loading="lazy"><figcaption>Side view</figcaption></figure>
+      <figure class="shot"><img src="img/design3.jpg" alt="JackpotDouble leaderboard and touchscreen 3D render" loading="lazy"><figcaption>JackpotDouble area</figcaption></figure>
+      <figure class="shot"><img src="img/design4.jpg" alt="FollowGame area 3D render: two vertical touchscreens and ON AIR light box" loading="lazy"><figcaption>FollowGame area</figcaption></figure>
+    </div>
+    <figure class="shot dark" style="margin-top:16px"><img src="img/layout.jpg" alt="JDB ICE 2027 booth layout plan" loading="lazy"><figcaption>Layout Plan | A Reception counter + gift station · B FollowGame · C Fish Gaming · D JackpotDouBle · E LED sphere · F LED screens · G VP discussion area · H Storage room · I FollowGame vertical screen · J VP iPad display</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.bx .acts{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:18px}
+.bx .act{border-radius:18px;padding:20px 22px;color:#fff}
+.bx .act.a1{background:#8f1200}.bx .act.a2{background:#8f5a1c}.bx .act.a3{background:#9a4713}
+.bx .act h3{font-size:18px}
+.bx .act ol,.bx .act ul{margin:12px 0 0;padding-left:20px;font-size:14.5px;line-height:1.75}
+.bx .steps{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:18px}
+@media(max-width:1000px){.bx .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.bx .steps{grid-template-columns:minmax(0,1fr)}}
+.bx .step{border-radius:18px;padding:18px 20px;background:var(--panel-2);border:1px solid rgba(254,193,62,.28)}
+.bx .step .n{display:inline-grid;place-content:center;width:44px;height:44px;border-radius:12px;background:var(--grad);color:#210B29;font-size:22px;font-weight:900}
+.bx .step .se{display:block;margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+.bx .step h4{font-size:clamp(18px,1.6vw,21px)}
+.bx .who{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.bx .who span{font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:999px;background:rgba(126,212,206,.12);color:var(--mint);border:1px solid rgba(126,212,206,.5)}
+.bx .step ul{margin:0;padding-left:18px;color:var(--soft);font-size:14.5px;line-height:1.7}
+.bx .panel h3.day-h{font-size:clamp(30px,3.2vw,40px);font-weight:900;letter-spacing:.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;margin:2px 0 4px}
+.bx .day-arr{display:block;font-size:14px;font-weight:700;color:var(--soft)}
+.bx .who-p{display:block;margin-top:6px}
+.bx .who-p .pill{font-size:11.5px;margin-bottom:0}
+.bx .role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+@media (max-width:900px){.bx .role-grid{grid-template-columns:1fr}}
+.bx .role-card{background:rgba(255,255,255,.025);border:1px solid var(--hair);border-radius:14px;padding:16px 18px}
+.bx .role-hd{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.bx .role-hd .pill{font-size:15px;padding:3px 14px;margin:0}
+.bx .role-n{font-size:13px;color:var(--dim);font-weight:700}
+.bx .role-tl{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.bx .role-tl li{display:grid;grid-template-columns:104px 1fr;gap:8px;font-size:13.5px;line-height:1.55;color:var(--soft)}
+.bx .role-tl .wz{font-weight:800;color:#fff;font-size:12.5px}
+.bx .day-tl{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.bx .day-tl li{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:14px;line-height:1.55;color:var(--soft);padding-bottom:10px;border-bottom:1px solid var(--hair)}
+.bx .day-tl li:last-child{border-bottom:0;padding-bottom:0}
+.bx .day-tl .tm{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+.bx .day-tl b{color:#fff}
+.bx .panel.day.hi{border-color:var(--gold)}
+.bx a.addr{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.bx a.addr:hover{color:var(--gold)}
+.bx a.jump{display:inline-block;margin-top:10px;padding:7px 14px;border-radius:999px;border:1px solid var(--gold);color:var(--gold);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.bx a.jump:hover{background:var(--gold);color:#1a0a00}
+.bx a.jump:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#jd-steps{scroll-margin-top:90px}
+.bx .sub-h.remind-h{letter-spacing:.06em}
+.bx .gifts.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:860px){.bx .gifts.g4{grid-template-columns:repeat(2,1fr)}}
+.bx .gift-grp{margin:22px 0 0;font-weight:800;font-size:15px;color:var(--gold);letter-spacing:.06em}
+.bx .gifts{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:18px}
+.bx .gift{margin:0;border-radius:18px;overflow:hidden;background:var(--panel-2);border:1px solid var(--hair);display:flex;flex-direction:column}
+.bx .gift .ph{position:relative;aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}
+.bx .gift img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.bx .gift figcaption{flex:1;display:flex;flex-direction:column;justify-content:center}
+.bx .gift .gk.muted{color:var(--dim)}
+.bx .gift .ph.none{background:transparent;border-bottom:1.5px dashed rgba(255,255,255,.3);color:var(--dim);font-size:14px}
+.bx .gift figcaption{padding:14px 16px 16px}
+.bx .gq{display:block;font-size:13px;color:var(--dim);margin-top:2px}
+.bx .gk{display:block;font-size:16px;font-weight:800;margin-bottom:2px;color:var(--gold)}
+.bx .gift h4{font-size:16px;line-height:1.4}
+.bx .gift p{margin:4px 0 0;color:var(--mute);font-size:13.5px;line-height:1.6}
+.bx .gift.top{border-color:rgba(254,193,62,.6)}
+.bx .theme-k{display:block;font-size:13px;font-weight:900;letter-spacing:.08em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px}
+.bx .theme-p{margin:8px 0 0;color:var(--mute);font-size:14.5px;line-height:1.7}
+.bx .zone dl{margin:10px 0 0;display:grid;grid-template-columns:3em 1fr;column-gap:12px}
+.bx .zone dt{padding:8px 0 0;font-size:13px;font-weight:800;color:var(--dim)}
+.bx .zone dd{margin:0;padding:6px 0 8px;border-bottom:1px solid rgba(255,255,255,.07);color:var(--soft);font-size:14.5px;line-height:1.6}
+.bx .zone dd:last-of-type{border-bottom:0}
+.bx .core .theme-k{font-size:20px;letter-spacing:.1em;margin-bottom:8px;text-align:center}
+.bx .core h3{font-size:22px;text-align:center;margin-bottom:6px}
+.bx .zone .theme-k{font-size:20px;letter-spacing:.12em;margin-bottom:6px}
+.bx .pill{display:inline-block;font-size:12.5px;font-weight:800;padding:1px 10px;border-radius:999px;margin:0 6px 4px 0;background:rgba(254,193,62,.12);color:var(--gold);border:1px solid rgba(254,193,62,.45);white-space:nowrap}
+.bx .pill.r-all{background:rgba(255,255,255,.08);color:#F3F3F3;border-color:rgba(255,255,255,.35)}
+.bx .pill.r-sbm{background:rgba(90,169,255,.14);color:#8EC5FF;border-color:rgba(90,169,255,.55)}
+.bx .pill.r-po{background:rgba(74,222,128,.13);color:#7EE8A6;border-color:rgba(74,222,128,.5)}
+.bx .pill.r-sg{background:rgba(244,114,182,.14);color:#F9A8D4;border-color:rgba(244,114,182,.55)}
+.bx .pill.r-mc{background:rgba(167,139,250,.15);color:#C4B5FD;border-color:rgba(167,139,250,.55)}
+.bx .pill.r-ni{background:rgba(34,211,238,.13);color:#67E8F9;border-color:rgba(34,211,238,.5)}
+</style>
+<section class="sec alt" id="activity">
+  <div class="wrap">
+    <p class="eyebrow">03 · Event activities and giveaway items</p>
+    <h2>Activities & Giveaways</h2>
+    <h3 class="sub-h">Core Theme: PLAY, EVOLVED</h3>
+    <p class="kicker">Built on Classics. Driven by Innovation. Connected through Play.</p>
+    <div class="grid3 core">
+      <div class="panel"><span class="theme-k">THE CLASSIC</span><h3>Fish Gaming Arena</h3><p class="theme-p">JDB's signature classic: rich underwater scenes, a wide variety of fish and a satisfying shooting rhythm. Easy to pick up, yet challenging.</p></div>
+      <div class="panel"><span class="theme-k">INNOVATING</span><h3>FollowGame Live Play Arena</h3><p class="theme-p">With JDB's integrated interactive system, players follow the streamer, bet and interact in real time while watching, turning passive viewing into shared play.</p></div>
+      <div class="panel"><span class="theme-k">THE CONNECTION</span><h3>JDB Play Lab – JackpotDouBle</h3><p class="theme-p">A 90-second challenge with a live leaderboard (top 10 shown, prize for No.1) uses competition and rewards to draw crowds and get players talking after a deeper experience.</p></div>
+    </div>
+    <h3 class="sub-h">On-Site Activity</h3>
+    <div class="acts">
+      <div class="act a1"><h3>Fish Gaming Arena &amp; Follow Games Area</h3>
+        <ol><li>Scan Badge</li><li>Experience Cai Shen Fishing &amp; Follow Games</li><li>Listen to the full introduction (Follow Games)</li><li>Receive a gift!</li></ol></div>
+      <div class="act a2"><h3>JackpotDouBle Challenge</h3>
+        <ul><li>Play 90 sec · No.1 on the leaderboard wins a Caishen Figure (20 per day)</li><li>11:00–16:00 (Day 3 until 13:30)</li></ul></div>
+      <div class="act a3"><h3>Day 3 Grand Prize Draw</h3>
+        <ul><li>1/20 14:00 · Nintendo Switch Lite (Hyrule Edition)</li><li>Winner must be present</li></ul></div>
+    </div>
+
+    <h3 class="sub-h" id="jd-steps">JackpotDouBle Challenge: Four Steps</h3>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><span class="se">ATTRACT</span><h4>Attract</h4><div class="who"><span>MC</span><span>SG</span></div>
+        <ul><li>The leaderboard screen shows the top 10 to make passers-by stop</li><li>The MC draws a crowd and builds the competitive mood</li><li>SGs manage the queue and encourage groups of three to battle</li><li>When the queue is long, guide visitors to Follow Games or the fish game first</li></ul></div>
+      <div class="step"><span class="n">2</span><span class="se">CHECK-IN</span><h4>Check-in</h4><div class="who"><span>SG</span></div>
+        <ul><li>Scan the visitor's badge to record the contact</li><li>Ask visitors to scan the QR code on the handheld board to subscribe to JDB's YouTube</li></ul></div>
+      <div class="step"><span class="n">3</span><span class="se">PLAY</span><h4>90-sec Challenge</h4><div class="who"><span>PO</span><span>SBM</span></div>
+        <ul><li>PO explains how to play</li><li>Players enter their name and pick a game (Mahjong God / Pinata / CyberBounty)</li><li>Scores settle automatically after 90 seconds; gift-code holders get a bonus multiplier before going on the leaderboard</li></ul></div>
+      <div class="step"><span class="n">4</span><span class="se">REWARD</span><h4>Reward</h4><div class="who"><span>PO</span><span>SBM</span></div>
+        <ul><li>PO checks whether the player reached No.1 on the leaderboard</li><li>Hand out a giveaway and a Day 3 draw ticket</li><li>No.1 also receives a Caishen figure (20 per day)</li><li>Reminder: winners must be present at the 1/20 14:00 draw</li></ul></div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h3>Key Rules</h3><ul class="list">
+        <li><b>Caishen figure: </b>The leaderboard shows the top 10; a player who reaches No.1 (TOP1) after settlement receives a Caishen figure. Limited to 20 per day while stocks last</li>
+        <li><b>Daily leaderboard reset: </b>Reset the leaderboard before opening each day, then staff play several rounds to fill it, so No.1 is not too easy to reach early on</li>
+        <li><b>Caishen figure limit: </b>one per person for the whole show</li>
+        <li><b>3-player live battle: </b>sign up with booth staff; once three players are ready they press START together. One battle per person for the whole show. The winner gets a laptop sleeve and the other two get a mesh pouch. Battle scores count on the leaderboard, so a winner who also reaches No.1 gets both</li>
+        <li><b>Gift-code cards: </b>handed out by Showgirls around the hall outside the booth</li>
+        <li><b>While stocks last: </b>all gifts depend on on-site stock</li></ul></div>
+      <div class="panel"><h3>Day 3 Grand Prize Draw</h3><p class="sub">1/20 (Wed) 14:00 · Booth 2G25</p><ul class="list">
+        <li><b>Prize: </b>Nintendo Switch Lite (Hyrule Edition)</li>
+        <li><b>Eligibility: </b>600 tickets in total; only stubs placed in the draw box count</li>
+        <li><b>Claiming: </b>the winner must be present; if no one responds after 10 calls, a new winner is drawn</li></ul></div>
+    </div>
+
+    <h3 class="sub-h">Giveaways</h3>
+    <p class="gift-grp">General giveaway</p>
+    <div class="gifts g4">
+      <figure class="gift"><div class="ph"><img src="img/pouch.jpg" alt="JDB black mesh pouch" loading="lazy"></div><figcaption><span class="gk">General giveaway</span><h4>Mesh pouch / small drawstring bag</h4><span class="gq">Qty 400</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/wovenbag.jpg" alt="JDB laminated woven bag with 40 cm handles" loading="lazy"></div><figcaption><span class="gk">General giveaway</span><h4>Laminated woven bag</h4><span class="gq">Qty 440</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/pen.jpg" alt="JDB rose-gold ballpoint pen" loading="lazy"></div><figcaption><span class="gk">General giveaway</span><h4>Ballpoint pen</h4><span class="gq">Qty 500</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/chips.jpg" alt="JDB fortune chips: Fa chip, JDB reverse side and Cai chip" loading="lazy"></div><figcaption><span class="gk">General giveaway</span><h4>Fortune chips</h4><span class="gq">Qty 500</span></figcaption></figure>
+    </div>
+    <p class="gift-grp">Game experience gifts</p>
+    <div class="gifts g4">
+      <figure class="gift"><div class="ph"><img src="img/mirror.jpg" alt="JDB pocket mirror, designs A and B" loading="lazy"></div><figcaption><span class="gk">Fish game gift</span><h4>Round pocket mirror</h4><span class="gq">Qty 200</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/towel.jpg" alt="Lucky-bag shaped hand towel" loading="lazy"></div><figcaption><span class="gk">Fish game gift</span><h4>Shaped hand towel</h4><span class="gq">Qty 200</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/coaster.jpg" alt="JDB bottle-opener coasters in black and grey" loading="lazy"></div><figcaption><span class="gk">Slot game gift</span><h4>Leather bottle-opener coaster</h4><span class="gq">Qty 336</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/sleeve.jpg" alt="JDB laptop sleeve, front and back" loading="lazy"></div><figcaption><span class="gk">JackpotDouBle 3-player battle winner</span><h4>Tyvek laptop sleeve (portrait / landscape)</h4><span class="gq">Qty 250</span></figcaption></figure>
+    </div>
+    <p class="gift-grp">Draw · VIP · Business meeting gifts</p>
+    <div class="gifts g4">
+      <figure class="gift top"><div class="ph"><img src="img/switch.jpg" alt="Nintendo Switch Lite Hyrule Edition" loading="lazy"></div><figcaption><span class="gk">Day 3 draw</span><h4>Nintendo Switch Lite (Hyrule Edition)</h4><span class="gq">Qty 1</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/caishen.jpg" alt="Caishen figure with JDB red gift box" loading="lazy"></div><figcaption><span class="gk">TOP1 prize / Business meeting gift</span><h4>Caishen figure</h4><span class="gq">Qty 110</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/pillow.jpg" alt="JDB neck pillow and pouch" loading="lazy"></div><figcaption><span class="gk">Business meeting gift</span><h4>Neck pillow</h4><span class="gq">Qty 24</span></figcaption></figure>
+      <figure class="gift"><div class="ph"><img src="img/dice.jpg" alt="JDB dice set: five translucent black dice and a JDB velvet drawstring bag" loading="lazy"></div><figcaption><span class="gk">Business meeting gift</span><h4>Dice set</h4><span class="gq">Qty 50</span></figcaption></figure>
+    </div>
+      </div>
+</section>
+
+<style>
+.bx .script{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:14px}
+.bx .script p{margin:0 0 10px;color:var(--soft);font-size:14.5px;line-height:1.7}
+.bx .script b{color:#fff}
+.bx .script h4{font-size:15px;color:var(--gold);margin-bottom:8px}
+</style>
+<section class="sec" id="staff">
+  <div class="wrap">
+    <p class="eyebrow">04 · On-site roles and staffing arrangements</p>
+    <h2>On-site Roles, Staffing & Tasks</h2>
+    <h3 class="sub-h">Booth Zones & Positions</h3>
+    <figure class="shot dark" style="margin-top:14px"><img src="img/staff_map.jpg" alt="Booth staffing map: FollowGame Live Play Arena NI1×1, SG×1; JDB Play Lab – JackpotDouBle Challenge PO×3, SBM×2, SG×2, MC×1; Fish Shooting Game Arena PO×1, SG×1; also marks Counter, Meeting Area, Storage" loading="lazy"><figcaption>Staff positions | FollowGame NI1×1 · SG×1   JackpotDouBle PO×3 · SBM×2 · SG×2 · MC×1   Fish Shooting PO×1 · SG×1</figcaption></figure>
+    <div class="grid3" style="margin-top:18px">
+      <div class="panel zone"><span class="theme-k">THE CLASSIC</span><h3>Fish Shooting Game Arena</h3><dl>
+        <dt>Staff</dt><dd><span class="pill r-po">PO × 1</span><span class="pill r-sg">SG × 1</span></dd>
+        <dt>Equipment</dt><dd>40-inch touchscreen</dd>
+        <dt>Flow</dt><dd>Scan badge → Play → Collect gift</dd>
+        <dt>Rewards</dt><dd>General giveaway</dd></dl></div>
+      <div class="panel zone"><span class="theme-k">INNOVATING</span><h3>FollowGame Live Play Arena</h3><dl>
+        <dt>Staff</dt><dd><span class="pill r-ni">NI1 × 1</span><span class="pill r-sg">SG × 1</span></dd>
+        <dt>Equipment</dt><dd>2 vertical touchscreens (one fish game stream, one slot stream); brand video on the outer large screen</dd>
+        <dt>Flow</dt><dd>Scan badge → Play → Hear the full introduction → Collect gift</dd>
+        <dt>Rewards</dt><dd>General giveaway</dd></dl></div>
+      <div class="panel zone"><span class="theme-k">THE CONNECTION</span><h3>JDB Play Lab – JackpotDouBle Challenge</h3><dl>
+        <dt>Staff</dt><dd><span class="pill r-po">PO × 3</span><span class="pill r-sbm">SBM × 2</span><span class="pill r-sg">SG × 2</span><span class="pill r-mc">MC × 1</span></dd>
+        <dt>Equipment</dt><dd>3 vertical touchscreens, 1 leaderboard screen</dd>
+        <dt>Flow</dt><dd>Attract → Scan badge, subscribe on YouTube → Pick a game, play 90 sec, get ranked → Collect giveaway and draw ticket (No.1 also gets a Caishen figure)<a class="jump" href="#jd-steps">See the four steps ↑</a></dd>
+        <dt>Roles</dt><dd>PO: explain the game, scan the badge again at sign-up, confirm ranking; SBM: record accounts, hand out prizes; SG: scan badges, manage the queue; MC: draw crowds, drive 3-player battles</dd>
+        <dt>Rewards</dt><dd>Giveaway + draw ticket; Caishen figure (No.1 on the leaderboard, 20 per day); laptop sleeve (3-player battle winner)</dd></dl></div>
+    </div>
+    <p class="dim" style="margin-top:10px">Other areas: open meeting area (4 tables, 3 chairs each), counter + gift display, storage room (lockable, full-length mirror).</p>
+    <h3 class="sub-h" id="daily">Daily Schedule</h3>
+    <p class="dim" style="margin-top:6px">On Day 1, please arrive at the booth by 08:30 to check equipment and gifts; on Days 2 and 3, arrive by 09:30. Important updates will be posted in the TG group.</p>
+    <div class="grid3" style="margin-top:14px">
+      <div class="panel day hi"><span class="day-arr">1/18 (Mon) · Arrive 08:30</span><h3 class="day-h">DAY 1</h3><ul class="day-tl"><li><span class="tm">08:30</span><span><b>Arrive at the booth</b>: check the equipment at your position (power, touch, network, volume) and the gift items and quantities; report anything missing to Peter right away<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">09:00</span><span>Reset the leaderboard and play a few rounds to fill it before opening<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>Show opens<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">11:00</span><span>JackpotDouBle Challenge starts<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">Midday</span><span>Take meal breaks in turns, never leaving a zone empty; please eat away from the booth <span class="tag">Suggested</span><span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">16:00</span><span>Challenge ends<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">18:00</span><span>Show closes: report the day's gift count to Peter, restock for tomorrow, power off and secure equipment<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">By 20:00</span><span>Leave the hall<span class="who-p"><span class="pill r-all">All staff</span></span></span></li></ul></div>
+      <div class="panel day"><span class="day-arr">1/19 (Tue) · Arrive 09:30</span><h3 class="day-h">DAY 2</h3><ul class="day-tl"><li><span class="tm">09:30</span><span><b>Arrive at the booth</b>: power on and test equipment, check gift quantities<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">Before opening</span><span>Reset and fill the leaderboard<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>Show opens<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">11:00–16:00</span><span>JackpotDouBle Challenge<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">Midday</span><span>Meal breaks in turns <span class="tag">Suggested</span><span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">18:00</span><span>Show closes: report the day's gift count, power off and secure equipment<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">By 20:00</span><span>Leave the hall<span class="who-p"><span class="pill r-all">All staff</span></span></span></li></ul></div>
+      <div class="panel day"><span class="day-arr">1/20 (Wed) · Arrive 09:30</span><h3 class="day-h">DAY 3</h3><ul class="day-tl"><li><span class="tm">09:30</span><span><b>Arrive at the booth</b>: power on and test equipment, check gift quantities<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">Before opening</span><span>Reset and fill the leaderboard<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>Show opens<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">11:00–13:30</span><span>JackpotDouBle Challenge (ends early)<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">14:00</span><span>Grand prize draw: help keep order; the winner must be present<span class="who-p"><span class="pill r-mc">MC</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span></span></span></li><li><span class="tm">16:00</span><span>Show closes: count remaining gifts, report quantities given out, pack personal items<span class="who-p"><span class="pill r-all">All staff</span></span></span></li><li><span class="tm">After 16:00</span><span>Remove products as directed by SBM<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li></ul></div>
+    </div>
+    <div class="panel" style="margin-top:24px">
+      <h3>Show-day Task Assignments</h3>
+      <p class="sub">By role · Show hours Day 1–2 10:00–18:00, Day 3 10:00–16:00</p>
+      <div class="role-grid">
+        <div class="role-card r-sbm"><div class="role-hd"><span class="pill r-sbm">SBM</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">Before opening</span><span>Reset the leaderboard and play a few rounds to fill it</span></li><li><span class="wz">Counter</span><span>Welcome visitors, answer questions and restock gifts on the counter</span></li><li><span class="wz">JackpotDouBle</span><span>Support the 90-sec challenge: record player details, confirm ranking</span></li><li><span class="wz">Reward</span><span>Check whether the player reached No.1; hand out a giveaway + Day 3 draw ticket; No.1 also gets a Caishen figure (20 per day)</span></li><li><span class="wz">Floater</span><span>Restock gifts and handle on-site issues</span></li><li><span class="wz">Day 3 14:00</span><span>Support the grand prize draw</span></li><li><span class="wz">Day 3 breakdown</span><span>Remove products and count remaining gifts</span></li></ul></div>
+        <div class="role-card r-po"><div class="role-hd"><span class="pill r-po">PO</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">Fish game area ×1</span><span>Scan the badge, introduce Cai Shen Fishing, then give the fish game gift after play</span></li><li><span class="wz">JackpotDouBle ×3</span><span>Explain the game → player enters name and picks a game (Mahjong God / Pinata / CyberBounty) → 90-sec settlement, auto-ranked</span></li><li><span class="wz">JackpotDouBle sign-up scan</span><span>When a player signs up, scan their badge again: open the link below and sign in with your company account<br><a class="jump" href="https://script.google.com/a/macros/cheerstech.com.tw/s/AKfycbxItk5ooDruRkTQO9fBwdsGBjdw-jSH_MghO780LT6rFQIjZ_tLERs1cD0QiemwEvuX/exec" target="_blank" rel="noopener noreferrer">Open badge scan page ↗</a></span></li><li><span class="wz">Reward</span><span>Check whether the player reached No.1 and help hand out prizes</span></li></ul></div>
+        <div class="role-card r-sg"><div class="role-hd"><span class="pill r-sg">SG</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">Fish game area ×1</span><span>Scan badges and guide visitors to play</span></li><li><span class="wz">Follow Games ×1</span><span>Scan badges and guide visitors to play</span></li><li><span class="wz">JackpotDouBle ×2</span><span>Scan badges, ask players to scan the handheld-board QR to subscribe to JDB YouTube; manage the queue, encourage 3-player battles</span></li><li><span class="wz">Roaming</span><span>Hand out gift-code cards around the hall outside the booth</span></li><li><span class="wz">Day 3 14:00</span><span>Support the grand prize draw and keep order</span></li></ul></div>
+        <div class="role-card r-mc"><div class="role-hd"><span class="pill r-mc">MC</span><span class="role-n">× 1</span></div><ul class="role-tl"><li><span class="wz">JackpotDouBle</span><span>Draw crowds, build the competitive mood, encourage 3-player battles; when the queue is long, guide visitors to Follow Games / the fish game</span></li><li><span class="wz">Day 3 14:00</span><span>Host the grand prize draw: the winner must be present; redraw if no one responds after 10 calls</span></li></ul></div>
+        <div class="role-card r-ni"><div class="role-hd"><span class="pill r-ni">NI1</span><span class="role-n">× 1</span></div><ul class="role-tl"><li><span class="wz">Follow Games</span><span>Scan the badge, introduce the game, and give a giveaway after the full introduction</span></li></ul></div>
+        <div class="role-card r-all"><div class="role-hd"><span class="pill r-all">All staff</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">Arrive at the booth</span><span>Day 1 08:30, Days 2–3 09:30; check the equipment and gifts at your position</span></li><li><span class="wz">Show close</span><span>Report the day's gift count to Peter, power off and secure equipment</span></li><li><span class="wz">Challenge hours</span><span>11:00–16:00 (Day 3 until 13:30)</span></li></ul></div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Booth Game Experience</h3>
+    <div class="panel" style="margin-top:14px;padding-top:0;overflow:hidden">
+      <img src="img/caishenfishing.jpg" alt="Cai Shen Fishing Supreme Upgrade key visual: Brand new fish species make the upgraded Cai Shen more exciting with massive nonstop prizes!" loading="lazy" style="display:block;width:calc(100% + 2*clamp(18px,2.2vw,26px));max-width:none;margin:0 calc(-1*clamp(18px,2.2vw,26px)) 18px">
+      <h3 class="script-h">Caishen Fish Shooting Game</h3>
+      <div class="script">
+        <div><h4>New to fish games</h4>
+          <p>Hi! Welcome! This is a <b>Fish Shooting Game</b>.</p>
+          <p>It looks like a skill game, but it’s <b>pure RNG gambling</b>.</p>
+          <p>The logic is easy: <b>1 shot = 1 spin</b>, with <b>96% to 97% RTP</b>.</p>
+          <p>It features an <b>Eastern Caishen theme</b>—shooting the God of Wealth gives players a chance to win <b>up to 126,600x</b>!</p>
+          <p>It’s fast, super fun, with <b>amazing visual effects</b>, and attracts younger players easily!</p>
+          <p><b>Would you like to try a few shots right now?</b></p></div>
+        <div><h4>Familiar with fish games</h4>
+          <p>Ah, so you know Fish Shooting Games!</p>
+          <p>This one is special. First, it’s a <b>market-proven title</b> that has been super hot in Asia for over 10 years.</p>
+          <p>Second, it’s an <b>Eastern Caishen theme</b> with massive payouts! Players can shoot the God of Wealth for a chance to hit a <b>126,600x multiplier</b>!</p>
+          <p>Plus, we added a <b>Jackpot system</b> for huge extra wins and much higher retention. It takes classic fish shooting to a whole new level!</p>
+          <p><b>Would you like to try a few shots right now?</b></p></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:16px;padding-top:0;overflow:hidden">
+      <img src="img/followgame_kv.jpg" alt="Follow Game key visual: Follow the stream, enter the game. Redefining engagement with next-gen Follow Game." loading="lazy" style="display:block;width:calc(100% + 2*clamp(18px,2.2vw,26px));max-width:none;margin:0 calc(-1*clamp(18px,2.2vw,26px)) 18px">
+      <h3 class="script-h">Follow Games</h3>
+      <div class="script">
+        <div>
+          <p>It's a super slick console built for live gaming—streamers can go live with slots and fish shooting games in seconds, drive real-time co-play, and collect gifts. And when human streamers take a break, our 24/7 AI Streamers step in as the ultimate backup to keep the traffic going!</p>
+          <h4>1. Instant Setup</h4><p>This system is built for speed—streamers log in, pick a game, connect OBS, and hit <b>‘Go Live’</b> in under a minute.</p>
+        </div>
+        <div>
+          <h4>2. Multi-Genre Games</h4><p>It supports a wide range of game types—from <b>Fish Shooting to Slots and Arcade titles</b>—giving creators total flexibility.</p>
+          <h4>3. All-in-One Console</h4><p>Everything happens on one screen: <b>live preview, gameplay, player chat, and real-time gifts</b>—no need to jump between windows.</p>
+          <h4>4. 24/7 AI Streamers</h4><p>Best of all, when human streamers go offline, <b>AI Streamers take over 24/7</b> across global languages to keep your traffic running.</p>
+        </div>
+      </div>
+    </div>
+    <h3 class="sub-h slot-h">SLOT</h3>
+    <div class="grid3">
+      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/mahjonggod.jpg" alt="Mahjong God Wild Lock key visual: Hit Wild Lock, win again and again!" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>Mahjong God</h3><p class="dim" style="margin-top:6px">TBC: game overview</p></div></div>
+      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/pinata.jpg" alt="Pinata BON! key visual: Non-stop cascading wins with 100X multipliers, win up to 6800X" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>Pinata BON!</h3><p class="dim" style="margin-top:6px">TBC: game overview</p></div></div>
+      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/cyberbounty.jpg" alt="Cyber Bounty JackpotDouBle key visual: Power up with JackpotDouBle! Flip! Double! Win massive jackpots!" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>CyberBounty</h3><p class="dim" style="margin-top:6px">TBC: game overview</p></div></div>
+    </div>
+    <p class="dim" style="margin-top:10px">Each game overview should cover the theme, key features, RTP and max multiplier.</p>
+  </div>
+</section>
+
+<section class="sec alt" id="brochure">
+  <div class="wrap">
+    <p class="eyebrow">05 · Brochure, Follow Games Video</p>
+    <h2>Company Brochure & FollowGame Video</h2>
+    <div class="grid2">
+      <figure class="shot dark"><img src="img/bro_covers.jpg" alt="Brochure front and back: INNOVATE THE NEXT CLASSIC, WHY JDB and certifications, social QR codes" loading="lazy"><figcaption>Brochure: front and back cover</figcaption></figure>
+      <figure class="shot dark"><img src="img/bro_spread.jpg" alt="Brochure inside spread: CLASSIC INNOVATION CONNECTION, PROUD PARTNERSHIPS, INNOVATE THE NEXT CLASSIC" loading="lazy"><figcaption>Brochure: inside cover spread</figcaption></figure>
+    </div>
+    <figure class="shot dark" style="margin-top:16px"><img src="img/bro_inner.jpg" alt="Brochure inside pages: Fish Shooting Game, Follow Game, Slot Game, Arcade Game" loading="lazy"><figcaption>Brochure: inside pages (Fish Shooting / Follow Game / Slot / Arcade)</figcaption></figure>
+    <h3 class="sub-h">Follow Games Demo Video</h3>
+    <figure class="shot dark" style="margin-top:14px;background:#000"><video src="img/followgame.mp4" poster="img/followgame_poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto;aspect-ratio:16/9" aria-label="FollowGame introduction video"></video><figcaption>FollowGame video (about 1 min 8 sec, with sound)</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.bx .remind{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.bx .remind li{display:flex;gap:14px;align-items:flex-start;background:var(--panel-2);border:1px solid var(--hair);border-radius:16px;padding:16px 18px}
+.bx .remind .dot{flex:none;width:26px;height:26px;border-radius:50%;background:var(--grad);margin-top:2px}
+.bx .remind b{display:block;font-size:15.5px;color:#fff;font-weight:700}
+.bx .remind span.en{display:block;color:var(--mute);font-size:14px;line-height:1.6}
+.bx .tee{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;margin-top:14px}
+@media(max-width:760px){.bx .tee{grid-template-columns:minmax(0,1fr)}}
+.bx .foot-note{padding:28px 0;text-align:center;color:var(--dim);font-size:12.5px;border-top:1px solid var(--hair);line-height:1.7}
+</style>
+<section class="sec" id="remind">
+  <div class="wrap">
+    <p class="eyebrow">06 · Important reminders</p>
+    <h2>Reminders</h2>
+    <h3 class="sub-h">Staff Dress Code</h3>
+    <div class="tee">
+      <figure class="shot"><img src="img/tshirt.jpg" alt="Staff black T-shirt, front and back design" loading="lazy"></figure>
+      <div>
+        <figure class="shot"><img src="img/lanyard.jpg" alt="JDB lanyard" loading="lazy"></figure>
+        <p style="color:var(--soft);margin:14px 0 0">Wear dark trousers; switch to the JDB lanyard on site</p>
+      </div>
+    </div>
+
+    <p class="gift-grp" style="margin-top:32px">Badge & Access</p>
+    <ul class="remind" style="margin-top:12px">
+      <li><span class="dot"></span><div><b>Please carry your exhibitor badge with you at all times. You will need it to enter and move around the venue, and replacing a lost badge takes considerable time.</b></div></li>
+      <li><span class="dot"></span><div><b>Please arrive at the booth by 08:30 on Day 1 and by 09:30 on Days 2 and 3. See the Daily Schedule for details.</b></div></li>
+      <li><span class="dot"></span><div><b>All exhibitors must leave the hall by 20:00 each evening. Please power off and secure equipment after the show closes.</b></div></li>
+    </ul>
+    <p class="gift-grp">Visitor Reception</p>
+    <ul class="remind" style="margin-top:12px">
+      <li><span class="dot"></span><div><b>Hand out giveaways according to each zone's rules, one at a time. If an item runs out, contact Peter, and record the quantity given out each day.</b></div></li>
+      <li><span class="dot"></span><div><b>Scan every visitor's badge before they start the experience.</b></div></li>
+      <li><span class="dot"></span><div><b>If there are any on-site issues, please feel free to contact Peter for assistance.</b></div></li>
+    </ul>
+    <p class="gift-grp">Booth Upkeep</p>
+    <ul class="remind" style="margin-top:12px">
+      <li><span class="dot"></span><div><b>Keep the counters tidy. Store personal items, cups and bags in the storage room; leave only display items and giveaways on the counters.</b></div></li>
+      <li><span class="dot"></span><div><b>Report any equipment issue (machine freeze, leaderboard not updating, network down) to Peter immediately. Do not restart or change settings yourself.</b></div></li>
+      <li><span class="dot"></span><div><b>Due to the limited space at the JDB booth, please have your meals and take breaks in other designated areas instead of at the booth.</b></div></li>
+    </ul>
+    <p class="gift-grp">Personal Safety</p>
+    <ul class="remind" style="margin-top:12px">
+      <li><span class="dot"></span><div><b>Beware of pickpockets on the Barcelona metro and at tourist spots. Keep phones, wallets and passports out of outer pockets, and lock valuables in the booth storage room.</b></div></li>
+      <li><span class="dot"></span><div><b>You will be standing for all three show days, so please wear comfortable, appropriate shoes.</b></div></li>
+    </ul>
+
+    <h3 class="sub-h">Show Goals & Feedback</h3>
+    <p class="kicker">Help target clients understand JDB's strengths in fish games and our new products, spark interest through hands-on play, and create partnership leads that can be handed over and followed up.</p>
+    <div class="grid2">
+      <div class="panel"><h3>On site, please</h3><ul class="list">
+        <li><b>Scan badges: </b>scan every visitor who comes to the booth to record the contact</li>
+        <li><b>Full experience: </b>walk visitors through the product flow and features so they really understand them</li></ul></div>
+      <div class="panel"><h3>Post-show Google Form</h3><p class="sub">Every staff member</p><ul class="list">
+        <li><b>Basics: </b>team, name, visiting and working times</li>
+        <li><b>Product: </b>specific product feedback and suggestions</li>
+        <li><b>Visitors: </b>visitor questions, pain points, partnership needs</li>
+        <li><b>Takeaways: </b>overall thoughts on the show</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<div class="foot-note"><div class="wrap">Sources: ICE Barcelona 2027 Exhibition Planning deck (Peter Hsiao), <a href="https://www.icegaming.com/contractor-zone/timetable-access" target="_blank" rel="noopener noreferrer" style="color:inherit">ICE official Timetable &amp; Access</a>, organiser floor plan (2026-12-07), Design B – R2. Layout based on the 2026 SBC Lisbon briefing; dashed boxes are TBC.</div></div>
+</div>
+<script>
+{
+  const label = () => {
+    for (const c of document.querySelectorAll('.stack td:not([data-l])')) {
+      const t = c.closest('table'); const head = t.tHead ? t.tHead.rows[0] : null;
+      let i = 0, p = c; while (p = p.previousElementSibling) i += p.colSpan;
+      c.dataset.l = head && head.cells[i] ? head.cells[i].textContent : '';
+    }
+  };
+  label();
+}
+</script>
+</body>
+</html>
