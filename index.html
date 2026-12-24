@@ -37,7 +37,7 @@ html,body{margin:0;background:#0c0710}
 .bx .brand{font-weight:800;letter-spacing:.08em;font-size:13px;color:var(--soft);white-space:nowrap}
 .bx .links{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .bx .links a{color:var(--mute);text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
-.bx .links a:hover,.bx .links a:focus-visible{background:rgba(255,255,255,.08);color:#fff}
+@media (min-width:761px){.bx .links{gap:2px}.bx .links a{padding:6px 9px}} .bx .links a:hover,.bx .links a:focus-visible{background:rgba(255,255,255,.08);color:#fff}
 .bx section{scroll-margin-top:64px}
 @media (max-width:760px){.bx .nav-in{flex-direction:column;align-items:stretch;gap:4px;padding:8px 0}.bx .brand{font-size:11px}.bx .links{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}.bx .links::-webkit-scrollbar{display:none}.bx .links a{flex:none;padding:5px 10px}.bx section{scroll-margin-top:92px}}
 </style>
@@ -47,10 +47,12 @@ html,body{margin:0;background:#0c0710}
     <span class="brand">2027 ICE BARCELONA · PRE-EVENT BRIEFING</span>
     <div class="links">
       <a href="#info">基本資訊</a>
+      <a href="#badge">報到換證</a>
       <a href="#design">展位設計</a>
       <a href="#activity">活動與禮贈品</a>
       <a href="#staff">人力分工事項安排</a>
-      <a href="#brochure">型錄與影片</a>
+      <a href="#roles">開展工作分配</a>
+      <a href="#brochure">型錄與影片與禮物碼小卡</a>
       <a href="#remind">注意事項</a>
     </div>
     <a class="lang" href="en.html" lang="en" aria-label="Switch to English" onclick="this.href='en.html'+location.hash">EN</a>
@@ -87,11 +89,11 @@ html,body{margin:0;background:#0c0710}
       <p class="by">Peter</p>
     </div>
     <ol class="toc">
-      <li><a href="#info"><span class="no">1</span><span><b>展會基本資訊</b><small>Exhibition Information</small></span></a></li>
-      <li><a href="#design"><span class="no">2</span><span><b>展位設計與平面配置</b><small>Booth design and floor layout</small></span></a></li>
-      <li><a href="#activity"><span class="no">3</span><span><b>活動規劃和禮贈品</b><small>Event activities and giveaway items</small></span></a></li>
-      <li><a href="#staff"><span class="no">4</span><span><b>現場分工人力安排、工作事項</b><small>On-site roles and staffing arrangements</small></span></a></li>
-      <li><a href="#brochure"><span class="no">5</span><span><b>公司型錄、FollowGame 介紹影片</b><small>Brochure, Follow Games Video</small></span></a></li>
+      <li><a href="#info"><span class="no">1</span><span><b>基本資訊</b><small>Exhibition Information</small></span></a></li>
+      <li><a href="#design"><span class="no">2</span><span><b>展位設計</b><small>Booth design and floor layout</small></span></a></li>
+      <li><a href="#activity"><span class="no">3</span><span><b>活動與禮贈品</b><small>Event activities and giveaway items</small></span></a></li>
+      <li><a href="#staff"><span class="no">4</span><span><b>人力分工事項安排</b><small>Staff Assignments</small></span></a></li>
+      <li><a href="#brochure"><span class="no">5</span><span><b>型錄與影片與禮物碼小卡</b><small>Brochure, Follow Games Video, Gift Code Card</small></span></a></li>
       <li><a href="#remind"><span class="no">6</span><span><b>注意事項</b><small>Important reminders</small></span></a></li>
     </ol>
   </div>
@@ -156,7 +158,7 @@ html,body{margin:0;background:#0c0710}
             <tr><td class="t">1/14 (Thu)</td><td class="t">08:00–22:00</td><td>佈展<br><span class="dim">大會規定：所有吊掛須於 1/14 12:00 前完成</span></td></tr>
             <tr><td class="t">1/15 (Fri)</td><td class="t">08:00–22:00</td><td></td></tr>
             <tr><td class="t">1/16 (Sat)</td><td class="t">08:00–22:00<br>13:30~</td><td>結構工程 16:00 前完成<br>SBM 13:30 前往進場、設備測試</td></tr>
-            <tr class="hi"><td class="t">1/17 (Sun)</td><td class="t">09:00~<br>13:30~</td><td>SBM 進場（09:00）<br>JDB 其他工作人員進場（13:30）<br><span class="dim">館內仍屬施工區，須穿安全防護裝備；當天只能布置與清潔</span></td></tr>
+            <tr class="hi"><td class="t">1/17 (Sun)</td><td class="t">09:00~<br>13:00~<br>14:00~</td><td>SBM 進場（09:00）<br>PO／STK／NI1 進場協助遊戲設定（13:00）<br>BD／AM 可於 14:00 前往（14:00）<br><span class="dim">館內仍屬施工區，須穿安全防護裝備；當天只能布置與清潔</span></td></tr>
           </tbody>
         </table></div>
         <p class="sub" style="margin-top:18px">Show Open Timetable in 2027</p>
@@ -171,56 +173,6 @@ html,body{margin:0;background:#0c0710}
       </div>
     </div>
 
-    <h3 class="sub-h">報到換證 Badge Collection</h3>
-    <div class="grid2">
-      <div class="panel"><h3>展前註冊 Pre-Event Registration</h3><p class="sub">由 Coco 統一辦理</p><ul class="list"><li>Coco 會幫大家完成註冊與換證申請，並將參展證 QR Code 寄到每個人的 email</li><li>收到後請確認姓名正確，並妥善保存該封 email</li></ul></div>
-      <div class="panel"><h3>換證 Badge Collection</h3><p class="sub">展會時段</p><ul class="list"><li><b>地點：</b>South Access 南入口</li><li><b>時間：</b>1/17（日）12:00 起</li><li><b>攜帶：</b>email 中的 QR Code，到換證區換取參展證</li></ul><p class="dim" style="margin-top:12px">建議提前將 QR Code 列印出來，避免現場因網路或突發狀況影響換證流程。</p></div>
-    </div>
-
-    <div style="margin-top:18px">
-      <div class="panel">
-        <h3 class="hl-title">撤展 Breakdown</h3>
-        <p class="sub">撤展期間場館每日 08:00–22:00 開放</p>
-        <ul class="list">
-          <li><b>1/20（三）：</b>不可拆除結構，可撤出展品；19:00 前承包商不得進場，19:00–22:00 只能撤展品</li>
-          <li><b>1/21（四）：</b>7.5 噸以上車輛 10:00 前不得裝貨（除非事先獲大會核准）</li>
-          <li><b>1/23（六）15:00：</b>攤位須全部拆除清空並交還</li>
-        </ul>
-      </div>
-    </div>
-
-    <h3 class="sub-h">交通與入場動線</h3>
-    <div class="grid2">
-      <div class="panel">
-        <h3>交通方式</h3>
-        <p class="sub">依 ICE 官方交通資訊</p>
-        <ul class="list">
-          <li><b>地鐵 L9 Sud（橘線）：</b>到「Fira」站，步行即可抵達</li>
-          <li><b>地鐵 L1（紅線）：</b>到「Espanya」站轉公車 H12，到「Gran Via - Fira」</li>
-          <li><b>公車：</b>H12 直達「Gran Via - Fira」；79 停「Av. Joan Carles I - Gran Via」</li>
-          <li><b>計程車：</b>機場到場館約 15 分鐘</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>入場動線：從抵達到 2G25</h3>
-        <p class="sub">依大會 Floor Plan（2026-12-07 版）</p>
-        <ol class="list">
-          <li><b>抵達場館：</b>地鐵 L9 Sud 到 Fira 站</li>
-          <li><b>領取參展證：</b>南入口（South Access），1/17 12:00 起，出示 email 中的 QR Code 換證</li>
-          <li><b>走 Hall 1 與 Hall 2 之間的 L'Avenida：</b>最近入口是西端的 Visitor Entrance，進來後往右走幾步</li>
-          <li><b>從第一個入口進 Hall 2：</b>進館後左轉，沿靠牆的前排走道往西走</li>
-          <li><b>抵達 JDB 2G25：</b>Playson 前方、Joker 右側，對面是 SmartSoft</li>
-        </ol>
-      </div>
-    </div>
-
-    <style>
-    .bx .plan{display:grid;gap:18px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin-top:18px;align-items:start}
-    @media(max-width:900px){.bx .plan{grid-template-columns:minmax(0,1fr)}}
-    .bx .shot{margin:0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--hair)}
-    .bx .shot img{display:block;width:100%;height:auto}
-    .bx .shot figcaption{background:var(--panel-2);color:var(--mute);font-size:13px;padding:10px 14px}
-    </style>
     <h3 class="sub-h">平面圖 Floor Plan：JDB 攤位編號（2G25, Hall 2）</h3>
     <div class="plan">
       <figure class="shot"><img src="img/venue.jpg" alt="ICE 2027 展場平面圖，紅框標示 Hall 2 的 JDB 2G25，橘線為從 Visitor Entrance 到攤位的動線"><figcaption>大會平面圖：紅框為 JDB 2G25，橘線為從最近的 Visitor Entrance 走到攤位的動線</figcaption></figure>
@@ -236,6 +188,66 @@ html,body{margin:0;background:#0c0710}
         <p class="dim" style="margin-top:8px">平面圖仍可能變動，以大會現場指標與最新官方平面圖為準。</p>
       </div>
     </div>
+
+    <h3 class="sub-h">交通：Uber 定位處</h3>
+    <div class="grid2" style="grid-template-columns:1fr">
+      <div class="tbd" style="min-height:140px"><b>Uber 上下車定位處</b>待補：確認後放上定位地點</div>
+    </div>
+
+    <h3 class="sub-h">展前進場 Pre-show Setup</h3>
+    <p class="dim" style="margin-top:6px">1/16 由 SBM 負責電腦與硬體設備、櫃檯內禮贈品；1/17 13:00 由 PO／STK／NI1 協助各區遊戲設定。1/17 館內仍屬施工區，須穿安全防護裝備，當天只能布置與清潔。</p>
+    <h4 class="pre-day">1/16（六）13:30 SBM 進場：硬體設置、櫃檯佈置</h4>
+    <div class="panel" style="margin-top:14px"><div class="tbl-wrap"><table class="stack pre-tbl">
+          <thead><tr><th>工作項目</th><th>說明</th><th>PIC</th><th>聯繫窗口／備註</th></tr></thead>
+          <tbody>
+            <tr><td class="wk">物流貨物</td><td><ol class="olist"><li>物流抵達現場：1/15（五）15:00</li></ol></td><td>Peter</td><td>聯繫物流商</td></tr>
+            <tr><td class="wk">攤位點交</td><td><ol class="olist"><li>與 GLOBEZ 點交攤位</li><li>確認燈光、電力插座、網路線、桌椅、LED 動畫、音響、機台、飲品、輸出物</li></ol></td><td>Peter</td><td>GLOBEZ 窗口：Kelvin</td></tr>
+            <tr><td class="wk">電腦及硬體設備設置</td><td><ol class="olist"><li>連接 GLOBEZ 電腦、網路測試</li><li>Cai Shen Fishing 機台連接喇叭、確認聲音大小</li><li>JackpotDouBle 3 台直立觸控與排行榜螢幕開機、網路測試</li><li>Follow Games 筆電、網路線、電力、防盜裝置手機 ×1</li></ol></td><td>Peter</td><td></td></tr>
+            <tr><td class="wk">櫃檯平板設置</td><td><ol class="olist"><li>確認 VP iPad 展示位置（櫃檯上方末端）</li><li>防盜裝置</li><li>網路線、電力</li></ol></td><td>Coco</td><td></td></tr>
+            <tr><td class="wk">櫃檯內禮贈品設置</td><td><ol class="olist"><li>禮贈品裝袋</li><li>商務洽談禮（財神公仔、頸枕、骰子組）搬至儲物間</li></ol></td><td>Lily/Sharon</td><td>各區各品項先點出 150 組，作為第一天體驗禮數量；裝袋內容待確認</td></tr>
+            
+            <tr><td class="wk">大禮包裝配</td><td><ol class="olist"><li>覆膜編織袋內裝原子筆、Brochure</li></ol></td><td>SBM 共同</td><td>數量 250 組</td></tr>
+            <tr><td class="wk">飲用水</td><td><ol class="olist"><li>飲用水貼 LOGO 貼紙</li><li>擺放於櫃檯，其餘放在儲物間</li></ol></td><td>Lily/Sharon</td><td>將現有飲用水全部貼完；1/16 未完成可於 1/17 繼續</td></tr>
+            <tr><td class="wk">摸彩箱</td><td><ol class="olist"><li>1/16 進場時將摸彩箱放置於櫃檯處，供玩家投入 Day 3 抽獎券存根</li></ol></td><td>Peter</td><td>Day 3 14:00 抽獎前不開箱</td></tr>
+          </tbody>
+        </table></div></div>
+    <h4 class="pre-day">1/17（日）13:00 遊戲設定、禮贈品區佈置</h4>
+    <div class="panel" style="margin-top:14px"><div class="tbl-wrap"><table class="stack pre-tbl">
+          <thead><tr><th>工作項目</th><th>說明</th><th>PIC</th><th>聯繫窗口／備註</th></tr></thead>
+          <tbody>
+            <tr><td class="wk">JackpotDouBle 遊戲設定</td><td><ol class="olist"><li>單機系統：三款遊戲入口、排行榜更新、禮物碼 Bonus</li><li>確認遊戲流程可正常運作</li></ol></td><td>PO</td><td></td></tr>
+            <tr><td class="wk">Cai Shen Fishing 遊戲設定</td><td><ol class="olist"><li>機台遊戲設定與測試</li><li>熟悉展位</li></ol></td><td>STK</td><td></td></tr>
+            <tr><td class="wk">Follow Games 遊戲設定</td><td><ol class="olist"><li>遊戲設定、開播測試</li></ol></td><td>NI1</td><td></td></tr>
+            <tr><td class="wk">禮贈品區佈置</td><td><ol class="olist"><li>佈置櫃檯禮贈品展示區，禮贈品擺放於櫃檯展示</li><li>確認各項禮贈品擺放與數量</li></ol></td><td>VP</td><td>1/17 進場</td></tr>
+          </tbody>
+        </table></div></div>
+    <p style="margin-top:12px"><span class="hlw">午餐：展期若不需訂購或有特殊需求，請前一天在群組內提出</span></p>
+
+    <h3 class="sub-h slot-h remind-h" id="badge">報到換證 Badge Collection</h3>
+    <div class="grid2" style="grid-template-columns:1fr">
+      <div class="panel"><h3>換證 Badge Collection</h3><p class="sub">展會時段</p><ul class="list"><li><b>地點：</b>South Access 南入口（即場館地址 Av. Joan Carles I, 64 的入口）</li><li><b>時間：</b>1/17（日）12:00 起</li><li><b>攜帶：</b>email 中的 QR Code，到換證區換取參展證</li></ul><p class="dim" style="margin-top:12px">建議提前將 QR Code 列印出來，避免現場因網路或突發狀況影響換證流程。</p><a href="img/south_entrance.jpg" target="_blank" rel="noopener" style="display:block;margin-top:14px"><img src="img/south_entrance.jpg" alt="Fira Gran Via 場館鳥瞰圖：南入口換證區位置" style="width:100%;height:auto;display:block;border-radius:10px;background:#fff"></a><p class="dim" style="margin-top:6px;font-size:13px">紅圈為南入口 South Access（Av. Joan Carles I 側，Hall 1 與 Hall 2 之間）。底圖取自 Fira Barcelona 官方交通圖，點圖可放大。</p><p style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px"><a class="jump" style="margin-top:0" href="https://www.google.com/maps/search/?api=1&amp;query=Fira+Gran+Via+South+Access" target="_blank" rel="noopener noreferrer">在 Google 地圖查看南入口 ↗</a><a class="jump" style="margin-top:0" href="https://guestevents.firabarcelona.com/app/uploads/2026/07/gv-howtogethere-overall-2021_01.07.26-2.pdf" target="_blank" rel="noopener noreferrer">Fira 官方場館地圖（PDF）↗</a></p></div>
+    </div>
+
+    <div style="margin-top:18px">
+      <div class="panel">
+        <h3 class="hl-title">撤展 Breakdown</h3>
+        <p class="sub">撤展期間場館每日 08:00–22:00 開放</p>
+        <ul class="list">
+          <li><b>1/20（三）：</b>不可拆除結構，可撤出展品；19:00 前承包商不得進場，19:00–22:00 只能撤展品</li>
+          <li><b>1/21（四）：</b>7.5 噸以上車輛 10:00 前不得裝貨（除非事先獲大會核准）</li>
+          <li><b>1/23（六）15:00：</b>攤位須全部拆除清空並交還</li>
+        </ul>
+        <p class="dim" style="margin-top:12px">註：撤場工作依當天撤場狀況即時分配。</p>
+      </div>
+    </div>
+
+    <style>
+    .bx .plan{display:grid;gap:18px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin-top:18px;align-items:start}
+    @media(max-width:900px){.bx .plan{grid-template-columns:minmax(0,1fr)}}
+    .bx .shot{margin:0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--hair)}
+    .bx .shot img{display:block;width:100%;height:auto}
+    .bx .shot figcaption{background:var(--panel-2);color:var(--mute);font-size:13px;padding:10px 14px}
+    </style>
   </div>
 </section>
 
@@ -296,10 +308,16 @@ html,body{margin:0;background:#0c0710}
 .bx .panel.day.hi{border-color:var(--gold)}
 .bx a.addr{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 .bx a.addr:hover{color:var(--gold)}
+.bx .pre-tbl td{vertical-align:top}
+.bx .pre-tbl td.wk{font-weight:800;color:#fff;white-space:nowrap}
+.bx .pre-tbl th:nth-child(3),.bx .pre-tbl td:nth-child(3){width:70px}
+.bx .olist{margin:0;padding-left:20px}
+.bx .olist li{margin:2px 0}
+.bx .hlw{background:rgba(254,193,62,.16);color:#FEC13E;padding:1px 4px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .bx a.jump{display:inline-block;margin-top:10px;padding:7px 14px;border-radius:999px;border:1px solid var(--gold);color:var(--gold);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
 .bx a.jump:hover{background:var(--gold);color:#1a0a00}
 .bx a.jump:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-#jd-steps{scroll-margin-top:90px}
+#jd-steps,#badge{scroll-margin-top:90px}
 .bx .sub-h.remind-h{letter-spacing:.06em}
 .bx .gifts.g4{grid-template-columns:repeat(4,1fr)}
 @media (max-width:860px){.bx .gifts.g4{grid-template-columns:repeat(2,1fr)}}
@@ -323,6 +341,11 @@ html,body{margin:0;background:#0c0710}
 .bx .zone dt{padding:8px 0 0;font-size:13px;font-weight:800;color:var(--dim)}
 .bx .zone dd{margin:0;padding:6px 0 8px;border-bottom:1px solid rgba(255,255,255,.07);color:var(--soft);font-size:14.5px;line-height:1.6}
 .bx .zone dd:last-of-type{border-bottom:0}
+.bx .shift{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px;font-size:14px}
+.bx .shift b{color:#fff;grid-row:span 2;font-variant-numeric:tabular-nums}
+.bx .shift b:not(:first-child){margin-top:6px}
+.bx .shift b:not(:first-child)+span{margin-top:6px}
+.bx .shift.g3 b{grid-row:span 3}
 .bx .core .theme-k{font-size:20px;letter-spacing:.1em;margin-bottom:8px;text-align:center}
 .bx .core h3{font-size:22px;text-align:center;margin-bottom:6px}
 .bx .zone .theme-k{font-size:20px;letter-spacing:.12em;margin-bottom:6px}
@@ -332,7 +355,7 @@ html,body{margin:0;background:#0c0710}
 .bx .pill.r-po{background:rgba(74,222,128,.13);color:#7EE8A6;border-color:rgba(74,222,128,.5)}
 .bx .pill.r-sg{background:rgba(244,114,182,.14);color:#F9A8D4;border-color:rgba(244,114,182,.55)}
 .bx .pill.r-mc{background:rgba(167,139,250,.15);color:#C4B5FD;border-color:rgba(167,139,250,.55)}
-.bx .pill.r-ni{background:rgba(34,211,238,.13);color:#67E8F9;border-color:rgba(34,211,238,.5)}
+.bx .pill.r-am{background:rgba(251,146,60,.14);color:#FDBA74;border-color:rgba(251,146,60,.55)} .bx .pill.r-vp{background:rgba(254,193,62,.14);color:#FDE68A;border-color:rgba(254,193,62,.6)} .bx .pill.r-stk{background:rgba(163,230,53,.13);color:#BEF264;border-color:rgba(163,230,53,.5)} .bx h4.pre-day{margin:22px 0 0;font-size:17px;font-weight:700;color:#FEC13E} .bx .role-card.sbm-wide{grid-column:1/-1} .bx .sbm-ppl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px} @media (max-width:900px){.bx .sbm-ppl{grid-template-columns:1fr}} .bx .sbm-p{background:rgba(90,169,255,.06);border:1px solid rgba(90,169,255,.25);border-radius:12px;padding:12px 14px} .bx .sbm-p h5{margin:0 0 8px;font-size:15px;font-weight:800;color:#8EC5FF} .bx .sbm-p .role-tl li{grid-template-columns:1fr;gap:2px} .bx .sbm-all{margin-top:12px;padding-top:12px;border-top:1px dashed var(--hair)} .bx .sbm-all h5{margin:0 0 8px;font-size:13px;color:var(--dim);font-weight:800} .bx .pill.r-ni{background:rgba(34,211,238,.13);color:#67E8F9;border-color:rgba(34,211,238,.5)}
 </style>
 <section class="sec alt" id="activity">
   <div class="wrap">
@@ -350,21 +373,22 @@ html,body{margin:0;background:#0c0710}
       <div class="act a1"><h3>Fish Gaming Arena &amp; Follow Games Area</h3>
         <ol><li>Scan Badge</li><li>Experience Cai Shen Fishing &amp; Follow Games</li><li>Listen to the full introduction (Follow Games)</li><li>Receive a gift!</li></ol></div>
       <div class="act a2"><h3>JackpotDouBle Challenge</h3>
-        <ul><li>Play 90 sec · No.1 on the leaderboard wins a Caishen Figure (20 per day)</li><li>11:00–16:00（Day 3 至 13:30）</li></ul></div>
+        <ul><li>Play 90 sec · No.1 on the leaderboard wins a Caishen Figure (20 per day)</li><li>11:00–16:00（Day 3 至 14:00）</li></ul></div>
       <div class="act a3"><h3>Day 3 Grand Prize Draw</h3>
         <ul><li>1/20 14:00 · Nintendo Switch Lite (Hyrule Edition)</li><li>Winner must be present</li></ul></div>
     </div>
 
     <h3 class="sub-h" id="jd-steps">JackpotDouBle Challenge：體驗四步驟</h3>
+    <p class="kicker" style="font-size:clamp(18px,1.9vw,23px);font-weight:700;color:var(--soft)"><b style="color:#fff">活動時段：</b>每日 11:00–16:00；Day 3 為 11:00–14:00</p>
     <div class="steps">
       <div class="step"><span class="n">1</span><span class="se">ATTRACT</span><h4>吸引停留</h4><div class="who"><span>MC</span><span>SG</span></div>
-        <ul><li>排行榜螢幕顯示前 10 名，吸引路過訪客駐足</li><li>MC 主持聚客、帶動競賽氣氛</li><li>SG 引導排隊，鼓勵揪人組成三人對戰</li><li>排隊較久時，引導先到 Follow Games 或魚機區體驗</li></ul></div>
-      <div class="step"><span class="n">2</span><span class="se">CHECK-IN</span><h4>資料留存</h4><div class="who"><span>SG</span></div>
-        <ul><li>掃描訪客 Badge，留下接觸紀錄</li><li>請訪客掃手拿板 QR code 訂閱 JDB 官方 YouTube</li></ul></div>
+        <ul><li>排行榜螢幕顯示前 10 名，吸引路過訪客駐足</li><li>MC 主持聚客、帶動競賽氣氛</li><li>SG 引導排隊，鼓勵揪人組成三人對戰</li><li>排隊較久時，引導先到 Follow Games 或魚機區體驗</li><li>SG 提供手拿板，請與會者掃描並追蹤 JDB 社群</li></ul></div>
+      <div class="step"><span class="n">2</span><span class="se">CHECK-IN</span><h4>資料留存</h4><div class="who"><span>PO</span></div>
+        <ul><li>掃描訪客 Badge，留下接觸紀錄</li></ul></div>
       <div class="step"><span class="n">3</span><span class="se">PLAY</span><h4>90 秒挑戰</h4><div class="who"><span>PO</span><span>SBM</span></div>
-        <ul><li>PO 說明玩法</li><li>玩家輸入名字、選遊戲（雀神／Pinata／CyberBounty）</li><li>90 秒自動結算；持禮物碼者轉 Bonus 加成後上排行榜</li></ul></div>
+        <ul><li>PO 掃描玩家 Badge</li><li>PO 說明玩法</li><li>玩家輸入流水號、選遊戲（雀神／Pinata／CyberBounty）</li><li>90 秒自動結算；持禮物碼者轉 Bonus 加成後上排行榜</li></ul></div>
       <div class="step"><span class="n">4</span><span class="se">REWARD</span><h4>領取獎品</h4><div class="who"><span>PO</span><span>SBM</span></div>
-        <ul><li>PO 協助確認是否登上排行榜第一名</li><li>發放廣發禮與 Day 3 抽獎券</li><li>登上第一名加贈財神公仔（每日限額 20 名）</li><li>提醒：1/20 14:00 抽獎須本人在場</li></ul></div>
+        <ul><li>PO 協助確認是否登上排行榜第一名</li><li>發放廣發禮與 Day 3 抽獎券</li><li>體驗遊戲後，請玩家將抽獎券存根投入摸彩箱</li><li>登上第一名加贈財神公仔（每日限額 20 名）</li><li>提醒：1/20 14:00 抽獎須本人在場</li></ul></div>
     </div>
     <div class="grid2">
       <div class="panel"><h3>規則重點</h3><ul class="list">
@@ -376,8 +400,8 @@ html,body{margin:0;background:#0c0710}
         <li><b>送完為止：</b>所有贈品依現場庫存</li></ul></div>
       <div class="panel"><h3>Day 3 大獎抽獎</h3><p class="sub">1/20（三）14:00 · 2G25 攤位</p><ul class="list">
         <li><b>獎品：</b>Nintendo Switch Lite（海拉魯版）</li>
-        <li><b>資格：</b>抽獎券共 600 張，存根投入抽獎箱才算數</li>
-        <li><b>領獎：</b>得獎者須本人在場；唱名 10 次未出面即當場重抽</li></ul></div>
+        <li><b>資格：</b>抽獎券共 1000 張，存根投入摸彩箱才算數</li>
+        <li><b>領獎：</b>得獎者須本人在場；唱名 3 次未出面即當場重抽</li></ul></div>
     </div>
 
     <h3 class="sub-h">禮贈品 Giveaway</h3>
@@ -419,40 +443,48 @@ html,body{margin:0;background:#0c0710}
     <figure class="shot dark" style="margin-top:14px"><img src="img/staff_map.jpg" alt="攤位人力站位圖：FollowGame Live Play Arena NI1×1、SG×1；JDB Play Lab – JackpotDouBle Challenge PO×3、SBM×2、SG×2、MC×1；Fish Shooting Game Arena PO×1、SG×1；另標示 Counter、Meeting Area、Storage" loading="lazy"><figcaption>人力站位標示｜FollowGame NI1×1・SG×1　JackpotDouBle PO×3・SBM×2・SG×2・MC×1　Fish Shooting PO×1・SG×1</figcaption></figure>
     <div class="grid3" style="margin-top:18px">
       <div class="panel zone"><span class="theme-k">經典</span><h3>Fish Shooting Game Arena</h3><dl>
-        <dt>人力</dt><dd><span class="pill r-po">PO × 1</span><span class="pill r-sg">SG × 1</span></dd>
+        <dt>人力</dt><dd><span class="pill r-stk">STK × 1</span><span class="pill r-sg">SG × 1</span></dd>
         <dt>設備</dt><dd>40 吋觸控螢幕</dd>
-        <dt>流程</dt><dd>掃 Badge → 體驗遊戲 → 領獎</dd>
-        <dt>獎項</dt><dd>廣發禮</dd></dl></div>
+        <dt>流程</dt><dd>SG 請訪客掃手拿板訂閱 JDB 社群（YouTube 或 LinkedIn）→ JDB 工作人員掃 Badge → 體驗遊戲 → 領獎</dd>
+        <dt>分工</dt><dd>STK：介紹 Cai Shen Fishing、帶玩家體驗、發體驗禮；SG：招攬、掃 Badge</dd>
+        <dt>輪班</dt><dd><div class="shift"><b>1/18</b><span>上午：Ryan、Nick</span><span>下午：Webber、Mark</span><b>1/19</b><span>上午：Webber、Ryan</span><span>下午：Nick、Mark</span><b>1/20</b><span>上午：Webber、Mark</span><span>下午：Ryan、Nick</span></div></dd>
+        <dt>獎項</dt><dd>廣發禮：網紗小袋／小束口袋、覆膜編織袋、原子筆、發財籌碼</dd></dl></div>
       <div class="panel zone"><span class="theme-k">創新</span><h3>FollowGame Live Play Arena</h3><dl>
         <dt>人力</dt><dd><span class="pill r-ni">NI1 × 1</span><span class="pill r-sg">SG × 1</span></dd>
         <dt>設備</dt><dd>直立觸控螢幕 × 2（一台魚機直播、一台 Slot 直播）；攤位外側大螢幕播形象影片</dd>
-        <dt>流程</dt><dd>掃 Badge → 體驗遊戲 → 聽完完整說明 → 領獎</dd>
-        <dt>獎項</dt><dd>廣發禮</dd></dl></div>
+        <dt>流程</dt><dd>SG 請訪客掃手拿板訂閱 JDB 社群（YouTube 或 LinkedIn）→ JDB 工作人員掃 Badge → 體驗遊戲 → 領獎</dd>
+        <dt>分工</dt><dd>SG：招攬、掃 Badge；NI1：提供說明與介紹</dd>
+        <dt>輪班</dt><dd>Greta、Kay</dd>
+        <dt>獎項</dt><dd>廣發禮：網紗小袋／小束口袋、覆膜編織袋、原子筆、發財籌碼</dd></dl></div>
       <div class="panel zone"><span class="theme-k">共感</span><h3>JDB Play Lab – JackpotDouBle Challenge</h3><dl>
         <dt>人力</dt><dd><span class="pill r-po">PO × 3</span><span class="pill r-sbm">SBM × 2</span><span class="pill r-sg">SG × 2</span><span class="pill r-mc">MC × 1</span></dd>
         <dt>設備</dt><dd>直立觸控螢幕 × 3、排行榜螢幕 × 1</dd>
-        <dt>流程</dt><dd>吸引停留 → 掃 Badge、訂閱 YouTube → 選遊戲挑戰 90 秒、結算上榜 → 領廣發禮與抽獎券（第一名加贈財神公仔）<a class="jump" href="#jd-steps">查看體驗四步驟 ↑</a></dd>
-        <dt>分工</dt><dd>PO：說明玩法、玩家報名時再掃一次 Badge、確認上榜；SBM：記錄帳號、發獎；SG：掃 Badge、引導排隊；MC：主持聚客、帶動三人對戰</dd>
+        <dt>流程</dt><dd>吸引停留 → SG 請訪客掃手拿板訂閱 JDB 社群（YouTube 或 LinkedIn） → JDB 工作人員掃 Badge → 選遊戲挑戰 90 秒、結算上榜 → 領廣發禮與抽獎券（第一名加贈財神公仔） → 抽獎券存根投入摸彩箱<a class="jump" href="#jd-steps">查看體驗四步驟 ↑</a></dd>
+        <dt>輪班</dt><dd><div class="shift g3"><b>1/18</b><span>上午：彥佑、佳瑋、Mose</span><span>下午：Lucy、Michael、Janice</span><span>下午：Amo</span><b>1/19</b><span>上午：彥佑、佳瑋、Mose</span><span>下午：Lucy、Michael、Janice</span><span>下午：Amo</span><b>1/20</b><span>上午：彥佑、佳瑋、Michael</span><span>下午：Lucy、Mose、Janice</span><span>下午：Amo</span></div></dd>
+        <dt>分工</dt><dd>PO：說明玩法、玩家報名時再掃一次 Badge、記錄玩家資料、確認上榜；SBM：發獎；SG：掃 Badge、引導排隊；MC：主持聚客、帶動三人對戰</dd>
         <dt>獎項</dt><dd>廣發禮＋抽獎券；財神公仔（排行榜第一名，每日限額 20 名）；筆電內膽包（三人對戰勝出）</dd></dl></div>
     </div>
-    <p class="dim" style="margin-top:10px">其他區域：開放式商談區（洽談桌 4 組，每桌 3 椅）、櫃檯＋贈品展示區、儲物間（門鎖、全身鏡）。</p>
+    <p class="dim" style="margin-top:10px">其他區域：開放式商談區（洽談桌 4 組，每桌 3 椅）、櫃檯＋贈品展示區（AM 站位、VP 負責佈置）、儲物間（門鎖、全身鏡）。</p>
     <h3 class="sub-h" id="daily">每日工作時程 Daily Schedule</h3>
-    <p class="dim" style="margin-top:6px">第一天請於 08:30 到達攤位並完成設備與贈品檢查；第二、三天 09:30 到達攤位即可。如有重大事項，會在 TG 群組公告與分享。</p>
+    <p class="dim" style="margin-top:6px">三天皆請於 09:30 全員到齊，完成設備與贈品檢查；第一天機台測試人員 09:00 先進場。如有重大事項，會在 TG 群組公告與分享。</p>
     <div class="grid3" style="margin-top:14px">
-      <div class="panel day hi"><span class="day-arr">1/18 (Mon) · 08:30 到達</span><h3 class="day-h">DAY 1</h3><ul class="day-tl"><li><span class="tm">08:30</span><span><b>到達攤位</b>：確認自己站位的設備（開機、觸控、網路、音量）與贈品品項、數量是否有問題，有缺漏立即告知 Peter<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">09:00</span><span>重置排行榜，開展前先遊玩數輪填滿<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>開展<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">11:00</span><span>JackpotDouBle Challenge 開始<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">午間</span><span>輪流用餐休息，同一區不同時離開，請到攤位外用餐 <span class="tag">建議</span><span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">16:00</span><span>Challenge 結束<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">18:00</span><span>閉展：回報當日贈品發放數量給 Peter、補齊隔日贈品、設備關機收好<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">20:00 前</span><span>離館<span class="who-p"><span class="pill r-all">全員</span></span></span></li></ul></div>
-      <div class="panel day"><span class="day-arr">1/19 (Tue) · 09:30 到達</span><h3 class="day-h">DAY 2</h3><ul class="day-tl"><li><span class="tm">09:30</span><span><b>到達攤位</b>：設備開機測試、確認贈品數量<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">開展前</span><span>重置排行榜並填榜<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>開展<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">11:00–16:00</span><span>JackpotDouBle Challenge<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">午間</span><span>輪流用餐休息 <span class="tag">建議</span><span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">18:00</span><span>閉展：回報當日贈品發放數量、設備關機收好<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">20:00 前</span><span>離館<span class="who-p"><span class="pill r-all">全員</span></span></span></li></ul></div>
-      <div class="panel day"><span class="day-arr">1/20 (Wed) · 09:30 到達</span><h3 class="day-h">DAY 3</h3><ul class="day-tl"><li><span class="tm">09:30</span><span><b>到達攤位</b>：設備開機測試、確認贈品數量<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">開展前</span><span>重置排行榜並填榜<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>開展<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">11:00–13:30</span><span>JackpotDouBle Challenge（提早結束）<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">14:00</span><span>大獎抽獎：協助維持秩序，得獎者須本人在場<span class="who-p"><span class="pill r-mc">MC</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span></span></span></li><li><span class="tm">16:00</span><span>閉展：盤點剩餘贈品、回報發放數量、整理個人物品<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">16:00 後</span><span>依 SBM 指示撤出展品<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li></ul></div>
+      <div class="panel day hi"><span class="day-arr">1/18 (Mon) · 09:30 到達</span><h3 class="day-h">DAY 1</h3><ul class="day-tl"><li><span class="tm">08:30</span><span>佈置禮贈品區、確認擺放與數量（各區各品項第一天 150 組）<span class="who-p"><span class="pill r-sbm">SBM</span><span class="pill r-vp">VP</span></span></span></li><li><span class="tm">09:00</span><span><b>機台測試人員進場</b>：機台開機與測試<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">09:00</span><span>SG 到達：事前教育訓練、換裝<span class="who-p"><span class="pill r-sg">SG</span></span></span></li><li><span class="tm">09:00</span><span>重置排行榜，開展前先遊玩數輪填滿（Peter、Coco）<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">09:30</span><span><b>全員到齊、配戴 Lanyard</b>；確認自己站位的設備（開機、觸控、網路、音量）與贈品品項、數量是否有問題，有缺漏立即告知 Peter<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">10:00</span><span>開展；AM 櫃檯區站位接待<span class="who-p"><span class="pill r-all">全員</span><span class="pill r-am">AM</span></span></span></li><li><span class="tm">11:00</span><span>JackpotDouBle Challenge 開始<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">午間</span><span>輪流用餐休息，同一區不同時離開，請到攤位外用餐 <span class="tag">建議</span><span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">16:00</span><span>Challenge 結束<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">18:00</span><span>閉展：回報當日贈品發放數量給 Peter、補齊隔日贈品、設備關機收好<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">20:00 前</span><span>離館<span class="who-p"><span class="pill r-all">全員</span></span></span></li></ul></div>
+      <div class="panel day"><span class="day-arr">1/19 (Tue) · 09:30 到達</span><h3 class="day-h">DAY 2</h3><ul class="day-tl"><li><span class="tm">09:30</span><span><b>到達攤位</b>：設備開機測試、確認贈品數量<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">開展前</span><span>整理禮贈品區、補齊展示品項<span class="who-p"><span class="pill r-vp">VP</span></span></span></li><li><span class="tm">開展前</span><span>重置排行榜並填榜（Peter、Coco）<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>開展；AM 櫃檯區站位接待<span class="who-p"><span class="pill r-all">全員</span><span class="pill r-am">AM</span></span></span></li><li><span class="tm">11:00–16:00</span><span>JackpotDouBle Challenge<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">午間</span><span>輪流用餐休息 <span class="tag">建議</span><span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">18:00</span><span>閉展：回報當日贈品發放數量、設備關機收好<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">20:00 前</span><span>離館<span class="who-p"><span class="pill r-all">全員</span></span></span></li></ul></div>
+      <div class="panel day"><span class="day-arr">1/20 (Wed) · 09:30 到達</span><h3 class="day-h">DAY 3</h3><ul class="day-tl"><li><span class="tm">09:30</span><span><b>到達攤位</b>：設備開機測試、確認贈品數量<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">開展前</span><span>整理禮贈品區、補齊展示品項<span class="who-p"><span class="pill r-vp">VP</span></span></span></li><li><span class="tm">開展前</span><span>重置排行榜並填榜（Peter、Coco）<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li><li><span class="tm">10:00</span><span>開展；AM 櫃檯區站位接待<span class="who-p"><span class="pill r-all">全員</span><span class="pill r-am">AM</span></span></span></li><li><span class="tm">11:00–14:00</span><span>JackpotDouBle Challenge（提早結束）<span class="who-p"><span class="pill r-po">PO</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span><span class="pill r-mc">MC</span></span></span></li><li><span class="tm">14:00</span><span>大獎抽獎：協助維持秩序，得獎者須本人在場<span class="who-p"><span class="pill r-mc">MC</span><span class="pill r-sbm">SBM</span><span class="pill r-sg">SG</span></span></span></li><li><span class="tm">16:00</span><span>閉展：盤點剩餘贈品、回報發放數量、整理個人物品<span class="who-p"><span class="pill r-all">全員</span></span></span></li><li><span class="tm">16:00 後</span><span>協助撤出展品<span class="who-p"><span class="pill r-sbm">SBM</span></span></span></li></ul></div>
     </div>
-    <div class="panel" style="margin-top:24px">
+    <div class="panel" id="roles" style="margin-top:24px;scroll-margin-top:90px">
       <h3>開展活動工作分配</h3>
       <p class="sub">依單位拆分 · 展期每天 Day 1–2 10:00–18:00、Day 3 10:00–16:00</p>
       <div class="role-grid">
-        <div class="role-card r-sbm"><div class="role-hd"><span class="pill r-sbm">SBM</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">開展前</span><span>重置排行榜，先遊玩數輪填滿</span></li><li><span class="wz">櫃檯區</span><span>接待客戶詢問、補充檯面上禮贈品</span></li><li><span class="wz">JackpotDouBle</span><span>協助 90 秒挑戰：記錄玩家資料、確認上榜</span></li><li><span class="wz">領取獎品</span><span>確認是否登上第一名；發廣發禮＋Day 3 抽獎券；第一名加贈財神公仔（每日限額 20 名）</span></li><li><span class="wz">機動組</span><span>補充禮贈品、排除現場狀況</span></li><li><span class="wz">Day 3 14:00</span><span>協助大獎抽獎</span></li><li><span class="wz">Day 3 撤展</span><span>撤出展品、清點剩餘禮贈品</span></li></ul></div>
-        <div class="role-card r-po"><div class="role-hd"><span class="pill r-po">PO</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">魚機體驗區 ×1</span><span>掃 Badge 後介紹 Cai Shen Fishing，體驗後贈魚機體驗禮</span></li><li><span class="wz">JackpotDouBle ×3</span><span>說明玩法 → 玩家輸入名字、選遊戲（雀神胡了／Pinata／CyberBounty）→ 90 秒結算、自動上榜</span></li><li><span class="wz">JackpotDouBle 報名掃描</span><span>玩家報名遊玩時，請再掃一次玩家的 Badge：開啟下方連結並登入公司帳號後掃描<br><a class="jump" href="https://script.google.com/a/macros/cheerstech.com.tw/s/AKfycbxItk5ooDruRkTQO9fBwdsGBjdw-jSH_MghO780LT6rFQIjZ_tLERs1cD0QiemwEvuX/exec" target="_blank" rel="noopener noreferrer">開啟 Badge 掃描頁面 ↗</a></span></li><li><span class="wz">領取獎品</span><span>確認是否登上第一名，協助發獎</span></li></ul></div>
-        <div class="role-card r-sg"><div class="role-hd"><span class="pill r-sg">SG</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">魚機體驗區 ×1</span><span>掃 Badge、引導訪客體驗</span></li><li><span class="wz">Follow Games ×1</span><span>掃 Badge、引導訪客體驗</span></li><li><span class="wz">JackpotDouBle ×2</span><span>掃 Badge、請玩家掃手拿板 QR 訂閱 JDB YouTube；引導排隊、鼓勵揪三人對戰</span></li><li><span class="wz">繞場</span><span>於攤位外繞場發放禮物碼小牌</span></li><li><span class="wz">Day 3 14:00</span><span>協助大獎抽獎、維持秩序</span></li></ul></div>
-        <div class="role-card r-mc"><div class="role-hd"><span class="pill r-mc">MC</span><span class="role-n">× 1</span></div><ul class="role-tl"><li><span class="wz">JackpotDouBle</span><span>主持聚客、帶動競賽氣氛、鼓勵揪三人對戰；排隊久時引導至 Follow Games／魚機區</span></li><li><span class="wz">Day 3 14:00</span><span>主持大獎抽獎：得獎者須本人在場，唱名 10 次未出面當場重抽</span></li></ul></div>
-        <div class="role-card r-ni"><div class="role-hd"><span class="pill r-ni">NI1</span><span class="role-n">× 1</span></div><ul class="role-tl"><li><span class="wz">Follow Games</span><span>掃 Badge 後介紹遊戲，聽完完整說明後贈廣發禮</span></li></ul></div>
-        <div class="role-card r-all"><div class="role-hd"><span class="pill r-all">全員</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">到達攤位</span><span>Day 1 08:30、Day 2–3 09:30；確認自己站位的設備與贈品品項、數量</span></li><li><span class="wz">閉展</span><span>回報當日贈品發放數量給 Peter、設備關機收好</span></li><li><span class="wz">Challenge 時段</span><span>11:00–16:00（Day 3 至 13:30）</span></li></ul></div>
+        <div class="role-card r-sbm sbm-wide"><div class="role-hd"><span class="pill r-sbm">SBM</span><span class="role-n">× 4</span></div><div class="sbm-ppl"><div class="sbm-p"><h5>Peter</h5><ul class="role-tl"><li><span class="wz">1/16 展前</span><span>電腦及硬體設備設置；摸彩箱放置於櫃檯處</span></li><li><span class="wz">每日開展前</span><span>重置排行榜，先遊玩數輪填滿</span></li><li><span class="wz">機動組</span><span>補充禮贈品、水、DM；訂工作人員午餐；排除現場狀況</span></li><li><span class="wz">Day 3 撤展</span><span>硬體裝箱交給 GLOBEZ</span></li></ul></div><div class="sbm-p"><h5>Coco</h5><ul class="role-tl"><li><span class="wz">1/16 展前</span><span>櫃檯平板設置</span></li><li><span class="wz">每日開展前</span><span>重置排行榜，先遊玩數輪填滿</span></li><li><span class="wz">繞場</span><span>帶 SG 於攤位外繞場發放禮物碼小牌</span></li></ul></div><div class="sbm-p"><h5>Lily</h5><ul class="role-tl"><li><span class="wz">1/16 展前</span><span>櫃檯內禮贈品：各區各品項先點出 150 組，作為第一天體驗禮；現有飲用水全部貼 LOGO，擺放於櫃檯（1/16 未完成可於 1/17 繼續）</span></li><li><span class="wz">JackpotDouBle</span><span>協助 90 秒挑戰：確認上榜</span></li><li><span class="wz">領取獎品</span><span>確認是否登上第一名；發廣發禮＋Day 3 抽獎券；第一名加贈財神公仔（每日限額 20 名）；請玩家將抽獎券存根投入摸彩箱</span></li></ul></div><div class="sbm-p"><h5>Sharon</h5><ul class="role-tl"><li><span class="wz">1/16 展前</span><span>櫃檯內禮贈品：各區各品項先點出 150 組，作為第一天體驗禮；現有飲用水全部貼 LOGO，擺放於櫃檯（1/16 未完成可於 1/17 繼續）</span></li><li><span class="wz">JackpotDouBle</span><span>協助 90 秒挑戰：確認上榜</span></li><li><span class="wz">領取獎品</span><span>確認是否登上第一名；發廣發禮＋Day 3 抽獎券；第一名加贈財神公仔（每日限額 20 名）；請玩家將抽獎券存根投入摸彩箱</span></li></ul></div></div><div class="sbm-all"><h5>4 人共同</h5><ul class="role-tl"><li><span class="wz">1/16 展前</span><span>大禮包裝配：覆膜編織袋裝原子筆、Brochure，共 250 組</span></li><li><span class="wz">Day 3 14:00</span><span>協助大獎抽獎</span></li><li><span class="wz">Day 3 撤展</span><span>撤出展品、清點剩餘禮贈品</span></li></ul></div></div>
+        <div class="role-card r-am"><div class="role-hd"><span class="pill r-am">AM</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">櫃檯區站位</span><span>接待客戶詢問、補充檯面上禮贈品；與會者 follow JDB 社群即可送發財籌碼</span></li></ul></div>
+        <div class="role-card r-vp"><div class="role-hd"><span class="pill r-vp">VP</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">1/17 展前</span><span>佈置櫃檯禮贈品展示區，確認各項禮贈品擺放與數量</span></li><li><span class="wz">櫃檯 iPad 投放內容</span><span>準備並確認櫃檯 VP iPad 的投放內容；平板硬體設置由 Coco 負責</span></li></ul></div>
+        <div class="role-card r-stk"><div class="role-hd"><span class="pill r-stk">STK</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">1/17 13:00 展前</span><span>協助 Cai Shen Fishing 遊戲設定</span></li><li><span class="wz">魚機體驗區 ×1</span><span>掃 Badge 後介紹 Cai Shen Fishing，體驗後贈魚機體驗禮</span></li></ul></div>
+        <div class="role-card r-po"><div class="role-hd"><span class="pill r-po">PO</span><span class="role-n">× 3</span></div><ul class="role-tl"><li><span class="wz">1/17 13:00 展前</span><span>協助 JackpotDouBle 遊戲設定</span></li><li><span class="wz">JackpotDouBle ×3</span><span>說明玩法 → 玩家輸入流水號、選遊戲（雀神胡了／Pinata／CyberBounty）→ 90 秒結算、自動上榜；記錄玩家資料</span></li><li><span class="wz">JackpotDouBle 報名掃描</span><span>玩家報名遊玩時，請再掃一次玩家的 Badge：開啟下方連結並登入公司帳號後掃描<br><a class="jump" href="https://script.google.com/a/macros/cheerstech.com.tw/s/AKfycbxItk5ooDruRkTQO9fBwdsGBjdw-jSH_MghO780LT6rFQIjZ_tLERs1cD0QiemwEvuX/exec" target="_blank" rel="noopener noreferrer">開啟 Badge 掃描頁面 ↗</a></span></li><li><span class="wz">領取獎品</span><span>確認是否登上第一名，協助發獎</span></li></ul></div>
+        <div class="role-card r-sg"><div class="role-hd"><span class="pill r-sg">SG</span><span class="role-n">× 4</span></div><ul class="role-tl"><li><span class="wz">魚機體驗區 ×1</span><span>玩家排隊體驗前，拿社群牌請玩家加入 JDB 社群並掃 Badge；引導訪客體驗</span></li><li><span class="wz">Follow Games ×1</span><span>玩家排隊體驗前，拿社群牌請玩家加入 JDB 社群並掃 Badge；引導訪客體驗</span></li><li><span class="wz">JackpotDouBle ×2</span><span>掃 Badge、請玩家掃手拿板 QR 訂閱 JDB YouTube；引導排隊、鼓勵揪三人對戰</span></li><li><span class="wz">繞場</span><span>由 Coco 帶隊，於攤位外繞場發放禮物碼小牌</span></li><li><span class="wz">Day 3 14:00</span><span>協助大獎抽獎、維持秩序</span></li></ul></div>
+        <div class="role-card r-mc"><div class="role-hd"><span class="pill r-mc">MC</span><span class="role-n">× 1</span></div><ul class="role-tl"><li><span class="wz">JackpotDouBle</span><span>主持聚客、帶動競賽氣氛、鼓勵揪三人對戰；排隊久時引導至 Follow Games／魚機區</span></li><li><span class="wz">Day 3 14:00</span><span>主持大獎抽獎：得獎者須本人在場，唱名 3 次未出面當場重抽</span></li></ul></div>
+        <div class="role-card r-ni"><div class="role-hd"><span class="pill r-ni">NI1</span><span class="role-n">× 1</span></div><ul class="role-tl"><li><span class="wz">1/17 13:00 展前</span><span>協助 Follow Games 遊戲設定</span></li><li><span class="wz">Follow Games</span><span>掃 Badge 後介紹遊戲，聽完完整說明後贈廣發禮</span></li></ul></div>
+        <div class="role-card r-all"><div class="role-hd"><span class="pill r-all">全員</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">到達攤位</span><span>Day 1–3 09:30 全員到齊（Day 1 機台測試人員 09:00）；確認自己站位的設備與贈品品項、數量</span></li><li><span class="wz">閉展</span><span>回報當日贈品發放數量給 Peter、設備關機收好</span></li><li><span class="wz">Challenge 時段</span><span>11:00–16:00（Day 3 至 14:00）</span></li></ul></div>
       </div>
     </div>
 
@@ -493,18 +525,17 @@ html,body{margin:0;background:#0c0710}
     </div>
     <h3 class="sub-h slot-h">SLOT</h3>
     <div class="grid3">
-      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/mahjonggod.jpg" alt="雀神胡了 Mahjong God Wild Lock 主視覺：Hit Wild Lock, win again and again!" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>雀神胡了 Mahjong God</h3><p class="dim" style="margin-top:6px">待補：遊戲內容介紹</p></div></div>
-      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/pinata.jpg" alt="Pinata BON! 主視覺：Non-stop cascading wins with 100X multipliers, win up to 6800X" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>Pinata BON!</h3><p class="dim" style="margin-top:6px">待補：遊戲內容介紹</p></div></div>
-      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/cyberbounty.jpg" alt="Cyber Bounty JackpotDouBle 主視覺：Power up with JackpotDouBle! Flip! Double! Win massive jackpots!" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>CyberBounty</h3><p class="dim" style="margin-top:6px">待補：遊戲內容介紹</p></div></div>
+      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/mahjonggod.jpg" alt="雀神胡了 Mahjong God Wild Lock 主視覺：Hit Wild Lock, win again and again!" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>雀神胡了 Mahjong God</h3></div></div>
+      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/pinata.jpg" alt="Pinata BON! 主視覺：Non-stop cascading wins with 100X multipliers, win up to 6800X" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>Pinata BON!</h3></div></div>
+      <div class="panel" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><img src="img/cyberbounty.jpg" alt="Cyber Bounty JackpotDouBle 主視覺：Power up with JackpotDouBle! Flip! Double! Win massive jackpots!" loading="lazy" style="display:block;width:100%;aspect-ratio:2000/718;object-fit:cover"><div style="padding:16px 20px 20px"><h3>CyberBounty</h3></div></div>
     </div>
-    <p class="dim" style="margin-top:10px">遊戲內容介紹需包含主題、特色玩法、RTP、最高倍數。</p>
   </div>
 </section>
 
 <section class="sec alt" id="brochure">
   <div class="wrap">
-    <p class="eyebrow">05 · Brochure, Follow Games Video</p>
-    <h2>公司型錄、FollowGame 介紹影片</h2>
+    <p class="eyebrow">05 · Brochure, Follow Games Video, Gift Code Card</p>
+    <h2>公司型錄、FollowGame 介紹影片、禮物碼小牌</h2>
     <div class="grid2">
       <figure class="shot dark"><img src="img/bro_covers.jpg" alt="Brochure 封面與封底：INNOVATE THE NEXT CLASSIC、WHY JDB 與認證、社群 QR code" loading="lazy"><figcaption>公司型錄：封面＋封底</figcaption></figure>
       <figure class="shot dark"><img src="img/bro_spread.jpg" alt="Brochure 內頁跨頁：CLASSIC INNOVATION CONNECTION、PROUD PARTNERSHIPS 合作夥伴、INNOVATE THE NEXT CLASSIC" loading="lazy"><figcaption>公司型錄：內封跨頁</figcaption></figure>
@@ -512,6 +543,11 @@ html,body{margin:0;background:#0c0710}
     <figure class="shot dark" style="margin-top:16px"><img src="img/bro_inner.jpg" alt="Brochure 內頁：Fish Shooting Game、Follow Game、Slot Game、Arcade Game 介紹" loading="lazy"><figcaption>公司型錄：內頁（Fish Shooting／Follow Game／Slot／Arcade）</figcaption></figure>
     <h3 class="sub-h">FollowGame 介紹影片 Follow Games Demo Video</h3>
     <figure class="shot dark" style="margin-top:14px;background:#000"><video src="img/followgame.mp4" poster="img/followgame_poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto;aspect-ratio:16/9" aria-label="FollowGame 介紹影片"></video><figcaption>FollowGame 介紹影片（約 1 分 8 秒，含聲音）</figcaption></figure>
+    <h3 class="sub-h">禮物碼小牌 Gift Code Card</h3>
+    <div class="grid2" style="margin-top:14px;align-items:center">
+      <figure class="shot dark"><img src="img/giftcode_card.jpg" alt="禮物碼小牌示意：正面印禮物碼與 Switch 視覺，背面印 JDB 攤位號 Hall 2 2G25" loading="lazy"><figcaption>禮物碼小牌示意：正面禮物碼、背面攤位號</figcaption></figure>
+      <div class="panel"><p class="sub">宣傳製作物</p><ul class="list"><li><b>數量：</b>2,000 張</li><li><b>發放：</b>Coco 帶 SG 繞場發放</li><li><b>用途：</b>與會者在 JackpotDouBle 體驗的最後輸入禮物碼，可增加賠率，影響排行榜排名</li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -523,6 +559,7 @@ html,body{margin:0;background:#0c0710}
 .bx .remind span.en{display:block;color:var(--mute);font-size:14px;line-height:1.6}
 .bx .tee{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;margin-top:14px}
 @media(max-width:760px){.bx .tee{grid-template-columns:minmax(0,1fr)}}
+.bx .kicker.goal{font-size:clamp(16px,1.4vw,19px);font-weight:600;color:var(--soft);line-height:1.8;max-width:60em}
 .bx .foot-note{padding:28px 0;text-align:center;color:var(--dim);font-size:12.5px;border-top:1px solid var(--hair);line-height:1.7}
 </style>
 <section class="sec" id="remind">
@@ -531,22 +568,22 @@ html,body{margin:0;background:#0c0710}
     <h2>注意事項</h2>
     <h3 class="sub-h">工作人員服裝</h3>
     <div class="tee">
-      <figure class="shot"><img src="img/tshirt.jpg" alt="工作人員黑色 T-Shirt 正面與背面設計" loading="lazy"></figure>
+      <figure class="shot"><img src="img/tshirt_mock.jpg" alt="工作人員黑色 T-Shirt 實穿示意：正面與背面" loading="lazy"></figure>
       <div>
         <figure class="shot"><img src="img/lanyard.jpg" alt="JDB Lanyard 掛繩" loading="lazy"></figure>
-        <p style="color:var(--soft);margin:14px 0 0">下半身搭配深色褲裝、現場換 JDB Lanyard</p>
+        <p style="color:var(--soft);margin:14px 0 0">下半身搭配深色服裝、現場換 JDB Lanyard</p>
       </div>
     </div>
 
     <p class="gift-grp" style="margin-top:32px">證件與進出</p>
     <ul class="remind" style="margin-top:12px">
-      <li><span class="dot"></span><div><b>參展證請隨身攜帶：進出場館與在館內都需要用到參展證，遺失須至大會補辦，相當耗時</b><span class="en">Please carry your exhibitor badge with you at all times. You will need it to enter and move around the venue, and replacing a lost badge takes considerable time.</span></div></li>
-      <li><span class="dot"></span><div><b>每日到場時間：第一天 08:30、第二、三天 09:30 到達攤位，詳見「每日工作時程」</b><span class="en">Please arrive at the booth by 08:30 on Day 1 and by 09:30 on Days 2 and 3. See the Daily Schedule for details.</span></div></li>
+      <li><span class="dot"></span><div><b>參展證請隨身攜帶：進出場館與在館內都需要用到參展證，遺失須至大會補辦</b><span class="en">Please carry your exhibitor badge with you at all times. You will need it to enter and move around the venue, and a lost badge must be replaced through the organiser.</span></div></li>
+      <li><span class="dot"></span><div><b>每日到場時間：三天皆 09:30 全員到齊（第一天機台測試人員 09:00 進場），詳見<a class="addr" href="#daily">「每日工作時程」</a></b><span class="en">All staff should be at the booth by 09:30 every day (machine test staff arrive at 09:00 on Day 1). See the Daily Schedule for details.</span></div></li>
       <li><span class="dot"></span><div><b>閉展後收整設備：大會規定每晚 20:00 前須離館，閉展後請將設備關機、收好</b><span class="en">All exhibitors must leave the hall by 20:00 each evening. Please power off and secure equipment after the show closes.</span></div></li>
     </ul>
     <p class="gift-grp">現場接待</p>
     <ul class="remind" style="margin-top:12px">
-      <li><span class="dot"></span><div><b>禮贈品依規則發放：照各區規則發放，不一次給多份；數量發完請找 Peter 協助，並記錄每天的發放數量</b><span class="en">Hand out giveaways according to each zone's rules, one at a time. If an item runs out, contact Peter, and record the quantity given out each day.</span></div></li>
+      <li><span class="dot"></span><div><b>禮贈品依規則發放：照各區規則發放，不一次給多份；數量發完請找 Peter 協助</b><span class="en">Hand out giveaways according to each zone's rules, one at a time. If an item runs out, contact Peter.</span></div></li>
       <li><span class="dot"></span><div><b>先掃 Badge 再體驗：每位訪客都要先掃描</b><span class="en">Scan every visitor's badge before they start the experience.</span></div></li>
       <li><span class="dot"></span><div><b>如果現場有任何問題，歡迎隨時找 Peter 協助</b><span class="en">If there are any on-site issues, please feel free to contact Peter for assistance.</span></div></li>
     </ul>
@@ -562,16 +599,12 @@ html,body{margin:0;background:#0c0710}
       <li><span class="dot"></span><div><b>照顧好自己的體力：展期三天都需久站，建議穿舒適合宜的鞋</b><span class="en">You will be standing for all three show days, so please wear comfortable, appropriate shoes.</span></div></li>
     </ul>
 
-    <h3 class="sub-h">展會目標與回饋</h3>
-    <p class="kicker">讓目標客戶理解 JDB 的魚機優勢與創新產品，透過現場體驗產生興趣，形成可交接、可持續追蹤的合作機會。</p>
+    <h3 class="sub-h slot-h remind-h">展會目標與回饋</h3>
+    <p class="kicker goal">讓目標客戶理解 JDB 的魚機優勢與創新產品，透過現場體驗產生興趣，形成可交接、可持續追蹤的合作機會。</p>
     <div class="grid2">
-      <div class="panel"><h3>現場請大家留意</h3><ul class="list">
-        <li><b>掃 Badge：</b>訪客來攤位就先掃描，作為接觸紀錄</li>
-        <li><b>完整體驗：</b>帶訪客走完產品流程與功能說明，確實讓對方了解產品特色</li></ul></div>
       <div class="panel"><h3>展後回填 Google 表單</h3><p class="sub">每位參展人員</p><ul class="list">
         <li><b>基本：</b>單位、姓名、觀展與參展時間</li>
-        <li><b>產品：</b>具體的產品回饋與改善建議</li>
-        <li><b>訪客：</b>訪客提問、體驗障礙、合作需求</li>
+        <li><b>訪客：</b>整體訪客產品體驗回饋、訪客常見提問、體驗障礙、合作需求</li>
         <li><b>心得：</b>對這次展覽的整體感想</li></ul></div>
     </div>
   </div>
