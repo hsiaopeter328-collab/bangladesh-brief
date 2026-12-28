@@ -37,7 +37,7 @@ html,body{margin:0;background:#0c0710}
 .bx .brand{font-weight:800;letter-spacing:.08em;font-size:13px;color:var(--soft);white-space:nowrap}
 .bx .links{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .bx .links a{color:var(--mute);text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
-@media (min-width:761px){.bx .links{gap:2px}.bx .links a{padding:6px 9px}} .bx .links a:hover,.bx .links a:focus-visible{background:rgba(255,255,255,.08);color:#fff}
+@media (min-width:761px){.bx .links{gap:2px}.bx .links a{padding:6px 9px}} .bx .nd{position:relative;display:flex} .bx .nd-m{display:none;position:absolute;top:100%;left:0;min-width:200px;padding:8px;margin-top:4px;background:rgba(20,12,26,.97);border:1px solid var(--hair);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.45);z-index:30} .bx .nd-m::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px} .bx .nd:hover>.nd-m,.bx .nd:focus-within>.nd-m{display:block} .bx .nd.closed>.nd-m{display:none} .bx .links .nd-m a{display:block;border-radius:8px;padding:7px 10px;font-weight:500;white-space:nowrap} .bx .nd:last-child .nd-m{left:auto;right:0} @media (max-width:760px){.bx .nd-m{display:none!important}} .bx [id]{scroll-margin-top:92px} .bx .links a:hover,.bx .links a:focus-visible{background:rgba(255,255,255,.08);color:#fff}
 .bx section{scroll-margin-top:64px}
 @media (max-width:760px){.bx .nav-in{flex-direction:column;align-items:stretch;gap:4px;padding:8px 0}.bx .brand{font-size:11px}.bx .links{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}.bx .links::-webkit-scrollbar{display:none}.bx .links a{flex:none;padding:5px 10px}.bx section{scroll-margin-top:92px}}
 </style>
@@ -46,14 +46,14 @@ html,body{margin:0;background:#0c0710}
   <div class="wrap nav-in">
     <span class="brand">2027 ICE BARCELONA · PRE-EVENT BRIEFING</span>
     <div class="links">
-      <a href="#info">Info</a>
-      <a href="#badge">Badge Collection</a>
-      <a href="#design">Booth</a>
-      <a href="#activity">Activity & Gifts</a>
-      <a href="#staff">Staff Assignments</a>
-      <a href="#roles">Task Assignments</a>
-      <a href="#brochure">Brochure, Video & Gift-code Cards</a>
-      <a href="#remind">Reminders</a>
+      <div class="nd has"><a href="#info">Info</a><div class="nd-m"><a href="#info">Exhibition info</a><a href="#floor">Floor plan</a><a href="#uber">Uber pickup point</a><a href="#presetup">Pre-show setup</a></div></div>
+      <div class="nd has"><a href="#badge">Badge Collection</a><div class="nd-m"><a href="#badge">Badge collection</a><a href="#breakdown">Breakdown</a></div></div>
+      <div class="nd has"><a href="#design">Booth</a><div class="nd-m"><a href="#motion">Motion preview</a><a href="#renders">3D views</a><a href="#layout">Layout plan</a></div></div>
+      <div class="nd has"><a href="#activity">Activity & Gifts</a><div class="nd-m"><a href="#theme">Core theme</a><a href="#onsite">On-site activity</a><a href="#jd-steps">JackpotDouBle four steps</a><a href="#rules">Key rules</a><a href="#draw">Day 3 grand prize draw</a><a href="#gifts">Giveaways</a></div></div>
+      <div class="nd has"><a href="#staff">Staff Assignments</a><div class="nd-m"><a href="#zones">Booth zones & positions</a><a href="#daily">Daily schedule</a><a href="#roles">Task assignments</a><a href="#games">Booth game experience</a></div></div>
+      <div class="nd"><a href="#roles">Task Assignments</a></div>
+      <div class="nd has"><a href="#brochure">Brochure, Video & Gift-code Cards</a><div class="nd-m"><a href="#brochure">Company brochure</a><a href="#fgvideo">FollowGame video</a><a href="#giftcard">Gift code card</a></div></div>
+      <div class="nd has"><a href="#remind">Reminders</a><div class="nd-m"><a href="#dress">Staff dress code</a><a href="#remind">Reminders</a><a href="#goals">Show goals & feedback</a></div></div>
     </div>
     <a class="lang" href="index.html" lang="zh-Hant" aria-label="切換為中文" onclick="this.href='index.html'+location.hash">中文</a>
   </div>
@@ -173,7 +173,7 @@ html,body{margin:0;background:#0c0710}
       </div>
     </div>
 
-    <h3 class="sub-h">Floor Plan: JDB stand number (2G25, Hall 2)</h3>
+    <h3 class="sub-h" id="floor">Floor Plan: JDB stand number (2G25, Hall 2)</h3>
     <div class="plan">
       <figure class="shot"><img src="img/venue.jpg" alt="ICE 2027 floor plan: red box marks JDB 2G25 in Hall 2; orange line shows the route from the Visitor Entrance"><figcaption>Floor plan: the red box is JDB 2G25; the orange line is the route from the nearest Visitor Entrance</figcaption></figure>
       <div>
@@ -189,12 +189,12 @@ html,body{margin:0;background:#0c0710}
       </div>
     </div>
 
-    <h3 class="sub-h">Getting There: Uber Pickup Point</h3>
+    <h3 class="sub-h" id="uber">Getting There: Uber Pickup Point</h3>
     <div class="grid2" style="grid-template-columns:1fr">
-      <div class="tbd" style="min-height:140px"><b>Uber pickup / drop-off point</b>TBC: location to be added once confirmed</div>
+      <div class="panel"><h3>Uber pickup / drop-off point</h3><ul class="list"><li><b>Meeting point: </b>Hampton by Hilton Barcelona Fira Gran Via</li><li><b>Address: </b>Plaza de Europa 33, 08908 L'Hospitalet de Llobregat</li><li><b>When booking: </b>enter the hotel name in Uber; get picked up and dropped off at the hotel entrance, across from Fira Gran Via</li></ul><p style="margin-top:12px"><a class="jump" style="margin-top:0" href="https://www.google.com/maps/search/?api=1&amp;query=Hampton+by+Hilton+Barcelona+Fira+Gran+Via" target="_blank" rel="noopener noreferrer">Open the pickup point in Google Maps ↗</a></p></div>
     </div>
 
-    <h3 class="sub-h">Pre-show Setup</h3>
+    <h3 class="sub-h" id="presetup">Pre-show Setup</h3>
     <p class="dim" style="margin-top:6px">On 1/16, SBM set up computers and hardware and the counter gifts; at 13:00 on 1/17, PO / STK / NI1 set up the games in each zone. On 1/17 the hall is still a construction site: PPE is required and only stand dressing and cleaning are allowed.</p>
     <h4 class="pre-day">1/16 (Sat) 13:30 SBM arrive: hardware and counter setup</h4>
     <div class="panel" style="margin-top:14px"><div class="tbl-wrap"><table class="stack pre-tbl">
@@ -230,7 +230,7 @@ html,body{margin:0;background:#0c0710}
 
     <div style="margin-top:18px">
       <div class="panel">
-        <h3 class="hl-title">Breakdown</h3>
+        <h3 class="hl-title" id="breakdown">Breakdown</h3>
         <p class="sub">During breakdown the halls are open 08:00–22:00 daily</p>
         <ul class="list">
           <li><b>1/20 (Wed): </b>No structural breakdown; products may be removed. Contractors may not enter before 19:00; 19:00–22:00 is product removal only</li>
@@ -260,14 +260,14 @@ html,body{margin:0;background:#0c0710}
   <div class="wrap">
     <p class="eyebrow">02 · Booth design and floor layout</p>
     <h2>Booth Design & Floor Layout</h2>
-    <figure class="shot" style="margin-top:18px;background:#000"><video src="img/booth_motion.mp4" poster="img/booth_motion_poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="display:block;width:100%;height:auto" aria-label="JDB booth motion preview: hanging sphere and LED screen effects"></video><figcaption>Motion preview | Hanging sphere and LED screen effects (12-second loop)</figcaption></figure>
-    <div class="renders">
+    <figure class="shot" style="margin-top:18px;background:#000" id="motion"><video src="img/booth_motion.mp4" poster="img/booth_motion_poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="display:block;width:100%;height:auto" aria-label="JDB booth motion preview: hanging sphere and LED screen effects"></video><figcaption>Motion preview | Hanging sphere and LED screen effects (12-second loop)</figcaption></figure>
+    <div class="renders" id="renders">
       <figure class="shot"><img src="img/design1.jpg" alt="JDB booth front 3D render: PLAY, EVOLVED ring overhead, counter and FollowGame on the left, JackpotDouble leaderboard in the centre, fish game touchscreen on the right" loading="lazy"><figcaption>Front view</figcaption></figure>
       <figure class="shot"><img src="img/design2.jpg" alt="JDB booth side 3D render: FollowGame vertical screens and counter" loading="lazy"><figcaption>Side view</figcaption></figure>
       <figure class="shot"><img src="img/design3.jpg" alt="JackpotDouble leaderboard and touchscreen 3D render" loading="lazy"><figcaption>JackpotDouble area</figcaption></figure>
       <figure class="shot"><img src="img/design4.jpg" alt="FollowGame area 3D render: two vertical touchscreens and ON AIR light box" loading="lazy"><figcaption>FollowGame area</figcaption></figure>
     </div>
-    <figure class="shot dark" style="margin-top:16px"><img src="img/layout.jpg" alt="JDB ICE 2027 booth layout plan" loading="lazy"><figcaption>Layout Plan | A Reception counter + gift station · B FollowGame · C Fish Gaming · D JackpotDouBle · E LED sphere · F LED screens · G VP discussion area · H Storage room · I FollowGame vertical screen · J VP iPad display</figcaption></figure>
+    <figure class="shot dark" style="margin-top:16px" id="layout"><img src="img/layout.jpg" alt="JDB ICE 2027 booth layout plan" loading="lazy"><figcaption>Layout Plan | A Reception counter + gift station · B FollowGame · C Fish Gaming · D JackpotDouBle · E LED sphere · F LED screens · G VP discussion area · H Storage room · I FollowGame vertical screen · J VP iPad display</figcaption></figure>
   </div>
 </section>
 
@@ -361,14 +361,14 @@ html,body{margin:0;background:#0c0710}
   <div class="wrap">
     <p class="eyebrow">03 · Event activities and giveaway items</p>
     <h2>Activities & Giveaways</h2>
-    <h3 class="sub-h">Core Theme: PLAY, EVOLVED</h3>
+    <h3 class="sub-h" id="theme">Core Theme: PLAY, EVOLVED</h3>
     <p class="kicker">Built on Classics. Driven by Innovation. Connected through Play.</p>
     <div class="grid3 core">
       <div class="panel"><span class="theme-k">THE CLASSIC</span><h3>Fish Gaming Arena</h3><p class="theme-p">JDB's signature classic: rich underwater scenes, a wide variety of fish and a satisfying shooting rhythm. Easy to pick up, yet challenging.</p></div>
       <div class="panel"><span class="theme-k">INNOVATING</span><h3>FollowGame Live Play Arena</h3><p class="theme-p">With JDB's integrated interactive system, players follow the streamer, bet and interact in real time while watching, turning passive viewing into shared play.</p></div>
       <div class="panel"><span class="theme-k">THE CONNECTION</span><h3>JDB Play Lab – JackpotDouBle</h3><p class="theme-p">A 90-second challenge with a live leaderboard (top 10 shown, prize for No.1) uses competition and rewards to draw crowds and get players talking after a deeper experience.</p></div>
     </div>
-    <h3 class="sub-h">On-Site Activity</h3>
+    <h3 class="sub-h" id="onsite">On-Site Activity</h3>
     <div class="acts">
       <div class="act a1"><h3>Fish Gaming Arena &amp; Follow Games Area</h3>
         <ol><li>Scan Badge</li><li>Experience Cai Shen Fishing &amp; Follow Games</li><li>Listen to the full introduction (Follow Games)</li><li>Receive a gift!</li></ol></div>
@@ -391,20 +391,20 @@ html,body{margin:0;background:#0c0710}
         <ul><li>PO checks whether the player reached No.1 on the leaderboard</li><li>Hand out a giveaway and a Day 3 draw ticket</li><li>After playing, players drop the ticket stub into the draw box</li><li>No.1 also receives a Caishen figure (20 per day)</li><li>Reminder: winners must be present at the 1/20 14:00 draw</li></ul></div>
     </div>
     <div class="grid2">
-      <div class="panel"><h3>Key Rules</h3><ul class="list">
+      <div class="panel" id="rules"><h3>Key Rules</h3><ul class="list">
         <li><b>Caishen figure: </b>The leaderboard shows the top 10; a player who reaches No.1 (TOP1) after settlement receives a Caishen figure. Limited to 20 per day while stocks last</li>
         <li><b>Daily leaderboard reset: </b>Reset the leaderboard before opening each day, then staff play several rounds to fill it, so No.1 is not too easy to reach early on</li>
         <li><b>Caishen figure limit: </b>one per person for the whole show</li>
         <li><b>3-player live battle: </b>sign up with booth staff; once three players are ready they press START together. One battle per person for the whole show. The winner gets a laptop sleeve and the other two get a mesh pouch. Battle scores count on the leaderboard, so a winner who also reaches No.1 gets both</li>
         <li><b>Gift-code cards: </b>handed out by Showgirls around the hall outside the booth</li>
         <li><b>While stocks last: </b>all gifts depend on on-site stock</li></ul></div>
-      <div class="panel"><h3>Day 3 Grand Prize Draw</h3><p class="sub">1/20 (Wed) 14:00 · Booth 2G25</p><ul class="list">
+      <div class="panel" id="draw"><h3>Day 3 Grand Prize Draw</h3><p class="sub">1/20 (Wed) 14:00 · Booth 2G25</p><ul class="list">
         <li><b>Prize: </b>Nintendo Switch Lite (Hyrule Edition)</li>
         <li><b>Eligibility: </b>1,000 tickets in total; only stubs placed in the draw box count</li>
         <li><b>Claiming: </b>the winner must be present; if no one responds after 3 calls, a new winner is drawn</li></ul></div>
     </div>
 
-    <h3 class="sub-h">Giveaways</h3>
+    <h3 class="sub-h" id="gifts">Giveaways</h3>
     <p class="gift-grp">General giveaway</p>
     <div class="gifts g4">
       <figure class="gift"><div class="ph"><img src="img/pouch.jpg" alt="JDB black mesh pouch" loading="lazy"></div><figcaption><span class="gk">General giveaway</span><h4>Mesh pouch / small drawstring bag</h4><span class="gq">Qty 400</span></figcaption></figure>
@@ -439,7 +439,7 @@ html,body{margin:0;background:#0c0710}
   <div class="wrap">
     <p class="eyebrow">04 · On-site roles and staffing arrangements</p>
     <h2>On-site Roles, Staffing & Tasks</h2>
-    <h3 class="sub-h">Booth Zones & Positions</h3>
+    <h3 class="sub-h" id="zones">Booth Zones & Positions</h3>
     <figure class="shot dark" style="margin-top:14px"><img src="img/staff_map.jpg" alt="Booth staffing map: FollowGame Live Play Arena NI1×1, SG×1; JDB Play Lab – JackpotDouBle Challenge PO×3, SBM×2, SG×2, MC×1; Fish Shooting Game Arena PO×1, SG×1; also marks Counter, Meeting Area, Storage" loading="lazy"><figcaption>Staff positions | FollowGame NI1×1 · SG×1   JackpotDouBle PO×3 · SBM×2 · SG×2 · MC×1   Fish Shooting PO×1 · SG×1</figcaption></figure>
     <div class="grid3" style="margin-top:18px">
       <div class="panel zone"><span class="theme-k">THE CLASSIC</span><h3>Fish Shooting Game Arena</h3><dl>
@@ -476,7 +476,7 @@ html,body{margin:0;background:#0c0710}
       <h3>Show-day Task Assignments</h3>
       <p class="sub">By role · Show hours Day 1–2 10:00–18:00, Day 3 10:00–16:00</p>
       <div class="role-grid">
-        <div class="role-card r-sbm sbm-wide"><div class="role-hd"><span class="pill r-sbm">SBM</span><span class="role-n">× 4</span></div><div class="sbm-ppl"><div class="sbm-p"><h5>Peter</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Computer and hardware setup; place the draw box at the counter</span></li><li><span class="wz">Before opening daily</span><span>Reset the leaderboard and play a few rounds to fill it</span></li><li><span class="wz">Floater</span><span>Restock gifts, water and brochures; order staff lunches; handle on-site issues</span></li><li><span class="wz">Day 3 breakdown</span><span>Pack hardware and hand it to GLOBEZ</span></li></ul></div><div class="sbm-p"><h5>Coco</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Counter tablet setup</span></li><li><span class="wz">Before opening daily</span><span>Reset the leaderboard and play a few rounds to fill it</span></li><li><span class="wz">Roaming</span><span>Lead the SGs handing out gift-code cards around the hall outside the booth</span></li></ul></div><div class="sbm-p"><h5>Lily</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Counter gifts: count out 150 sets of each item for each zone as Day 1 experience gifts; logo stickers on all drinking water on hand, placed on the counter (anything unfinished can continue on 1/17)</span></li><li><span class="wz">JackpotDouBle</span><span>Support the 90-sec challenge: confirm ranking</span></li><li><span class="wz">Reward</span><span>Check whether the player reached No.1; hand out a giveaway + Day 3 draw ticket; No.1 also gets a Caishen figure (20 per day); ask players to drop the ticket stub into the draw box</span></li></ul></div><div class="sbm-p"><h5>Sharon</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Counter gifts: count out 150 sets of each item for each zone as Day 1 experience gifts; logo stickers on all drinking water on hand, placed on the counter (anything unfinished can continue on 1/17)</span></li><li><span class="wz">JackpotDouBle</span><span>Support the 90-sec challenge: confirm ranking</span></li><li><span class="wz">Reward</span><span>Check whether the player reached No.1; hand out a giveaway + Day 3 draw ticket; No.1 also gets a Caishen figure (20 per day); ask players to drop the ticket stub into the draw box</span></li></ul></div></div><div class="sbm-all"><h5>All 4 together</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Gift pack assembly: pen and brochure in a laminated woven bag, 250 sets</span></li><li><span class="wz">Day 3 14:00</span><span>Support the grand prize draw</span></li><li><span class="wz">Day 3 breakdown</span><span>Remove products, count remaining gifts</span></li></ul></div></div>
+        <div class="role-card r-sbm sbm-wide"><div class="role-hd"><span class="pill r-sbm">SBM</span><span class="role-n">× 4</span></div><div class="sbm-ppl"><div class="sbm-p"><h5>Peter</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Computer and hardware setup; place the draw box at the counter</span></li><li><span class="wz">Before opening daily</span><span>Reset the leaderboard and play a few rounds to fill it</span></li><li><span class="wz">Floater</span><span>Restock gifts, water and brochures; order staff lunches; handle on-site issues</span></li><li><span class="wz">Day 3 breakdown</span><span>Pack the hardware; SBM bring it back themselves</span></li></ul></div><div class="sbm-p"><h5>Coco</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Counter tablet setup</span></li><li><span class="wz">Before opening daily</span><span>Reset the leaderboard and play a few rounds to fill it</span></li><li><span class="wz">Roaming</span><span>Lead the SGs handing out gift-code cards around the hall outside the booth</span></li></ul></div><div class="sbm-p"><h5>Lily</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Counter gifts: count out 150 sets of each item for each zone as Day 1 experience gifts; logo stickers on all drinking water on hand, placed on the counter (anything unfinished can continue on 1/17)</span></li><li><span class="wz">JackpotDouBle</span><span>Support the 90-sec challenge: confirm ranking</span></li><li><span class="wz">Reward</span><span>Check whether the player reached No.1; hand out a giveaway + Day 3 draw ticket; No.1 also gets a Caishen figure (20 per day); ask players to drop the ticket stub into the draw box</span></li></ul></div><div class="sbm-p"><h5>Sharon</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Counter gifts: count out 150 sets of each item for each zone as Day 1 experience gifts; logo stickers on all drinking water on hand, placed on the counter (anything unfinished can continue on 1/17)</span></li><li><span class="wz">JackpotDouBle</span><span>Support the 90-sec challenge: confirm ranking</span></li><li><span class="wz">Reward</span><span>Check whether the player reached No.1; hand out a giveaway + Day 3 draw ticket; No.1 also gets a Caishen figure (20 per day); ask players to drop the ticket stub into the draw box</span></li></ul></div></div><div class="sbm-all"><h5>All 4 together</h5><ul class="role-tl"><li><span class="wz">1/16 pre-show</span><span>Gift pack assembly: pen and brochure in a laminated woven bag, 250 sets</span></li><li><span class="wz">Day 3 14:00</span><span>Support the grand prize draw</span></li><li><span class="wz">Day 3 breakdown</span><span>Remove products, count remaining gifts</span></li></ul></div></div>
         <div class="role-card r-am"><div class="role-hd"><span class="pill r-am">AM</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">Counter position</span><span>Answer client questions and restock the gifts on the counter; attendees who follow JDB social get fortune chips</span></li></ul></div>
         <div class="role-card r-vp"><div class="role-hd"><span class="pill r-vp">VP</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">1/17 pre-show</span><span>Set up the counter gift display and check the placement and quantity of each gift</span></li><li><span class="wz">Counter iPad content</span><span>Prepare and check the content shown on the counter VP iPad; Coco handles the tablet hardware setup</span></li></ul></div>
         <div class="role-card r-stk"><div class="role-hd"><span class="pill r-stk">STK</span><span class="role-n"></span></div><ul class="role-tl"><li><span class="wz">1/17 13:00 pre-show</span><span>Set up the Cai Shen Fishing game</span></li><li><span class="wz">Fish game area ×1</span><span>Scan the badge, introduce Cai Shen Fishing, then give the fish game gift after play</span></li></ul></div>
@@ -488,7 +488,7 @@ html,body{margin:0;background:#0c0710}
       </div>
     </div>
 
-    <h3 class="sub-h">Booth Game Experience</h3>
+    <h3 class="sub-h" id="games">Booth Game Experience</h3>
     <div class="panel" style="margin-top:14px;padding-top:0;overflow:hidden">
       <img src="img/caishenfishing.jpg" alt="Cai Shen Fishing Supreme Upgrade key visual: Brand new fish species make the upgraded Cai Shen more exciting with massive nonstop prizes!" loading="lazy" style="display:block;width:calc(100% + 2*clamp(18px,2.2vw,26px));max-width:none;margin:0 calc(-1*clamp(18px,2.2vw,26px)) 18px">
       <h3 class="script-h">Caishen Fish Shooting Game</h3>
@@ -541,9 +541,9 @@ html,body{margin:0;background:#0c0710}
       <figure class="shot dark"><img src="img/bro_spread.jpg" alt="Brochure inside spread: CLASSIC INNOVATION CONNECTION, PROUD PARTNERSHIPS, INNOVATE THE NEXT CLASSIC" loading="lazy"><figcaption>Brochure: inside cover spread</figcaption></figure>
     </div>
     <figure class="shot dark" style="margin-top:16px"><img src="img/bro_inner.jpg" alt="Brochure inside pages: Fish Shooting Game, Follow Game, Slot Game, Arcade Game" loading="lazy"><figcaption>Brochure: inside pages (Fish Shooting / Follow Game / Slot / Arcade)</figcaption></figure>
-    <h3 class="sub-h">Follow Games Demo Video</h3>
+    <h3 class="sub-h" id="fgvideo">Follow Games Demo Video</h3>
     <figure class="shot dark" style="margin-top:14px;background:#000"><video src="img/followgame.mp4" poster="img/followgame_poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto;aspect-ratio:16/9" aria-label="FollowGame introduction video"></video><figcaption>FollowGame video (about 1 min 8 sec, with sound)</figcaption></figure>
-    <h3 class="sub-h">Gift Code Card</h3>
+    <h3 class="sub-h" id="giftcard">Gift Code Card</h3>
     <div class="grid2" style="margin-top:14px;align-items:center">
       <figure class="shot dark"><img src="img/giftcode_card.jpg" alt="Gift code card mockup: gift code and Switch visual on the front, JDB booth Hall 2 2G25 on the back" loading="lazy"><figcaption>Gift code card mockup: gift code on the front, booth number on the back</figcaption></figure>
       <div class="panel"><p class="sub">Promotional item</p><ul class="list"><li><b>Quantity: </b>2,000 cards</li><li><b>Distribution: </b>Coco leads the SGs handing them out around the show floor</li><li><b>Use: </b>Attendees enter the gift code at the end of the JackpotDouBle experience to boost their multiplier, which affects their leaderboard ranking</li></ul></div>
@@ -566,7 +566,7 @@ html,body{margin:0;background:#0c0710}
   <div class="wrap">
     <p class="eyebrow">06 · Important reminders</p>
     <h2>Reminders</h2>
-    <h3 class="sub-h">Staff Dress Code</h3>
+    <h3 class="sub-h" id="dress">Staff Dress Code</h3>
     <div class="tee">
       <figure class="shot"><img src="img/tshirt_mock.jpg" alt="Staff black T-shirt mockup, front and back" loading="lazy"></figure>
       <div>
@@ -599,7 +599,7 @@ html,body{margin:0;background:#0c0710}
       <li><span class="dot"></span><div><b>You will be standing for all three show days, so please wear comfortable, appropriate shoes.</b></div></li>
     </ul>
 
-    <h3 class="sub-h slot-h remind-h">Show Goals & Feedback</h3>
+    <h3 class="sub-h slot-h remind-h" id="goals">Show Goals & Feedback</h3>
     <p class="kicker goal">Help target clients understand JDB's strengths in fish games and our new products, spark interest through hands-on play, and create partnership leads that can be handed over and followed up.</p>
     <div class="grid2">
       <div class="panel"><h3>Post-show Google Form</h3><p class="sub">Every staff member</p><ul class="list">
@@ -624,5 +624,6 @@ html,body{margin:0;background:#0c0710}
   label();
 }
 </script>
+<script>document.querySelectorAll(".nd-m a,.nd>a").forEach(function(a){a.addEventListener("click",function(){var e=this;setTimeout(function(){e.blur();var m=e.closest(".nd");if(m){m.classList.add("closed");setTimeout(function(){m.classList.remove("closed")},400)}},0)})});</script>
 </body>
 </html>
